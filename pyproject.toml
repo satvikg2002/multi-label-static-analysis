@@ -40,20 +40,13 @@ source-include = [
     "src/multi-label-static-analysis/configs/**",
     "src/multi-label-static-analysis/notebooks/**",
     "src/multi-label-static-analysis/tests/**",
-    "src/multi-label-static-analysis/results/historical/**",
 ]
 source-exclude = [
     "**/data/**",
     "**/artifacts/**",
     "**/__pycache__/**",
     "**/.DS_Store",
-    "src/multi-label-static-analysis/results/primary_analysis/**",
-    "src/multi-label-static-analysis/results/repository_baseline/**",
-    "src/multi-label-static-analysis/results/logit_benchmark/**",
-    "src/multi-label-static-analysis/results/holdout_comparison/**",
-    "src/multi-label-static-analysis/results/lightgbm_tuning/**",
-    "src/multi-label-static-analysis/results/classifier_chains/**",
-    "src/multi-label-static-analysis/results/feature_objective_study/**",
+    "**/results/**",
 ]
 wheel-exclude = ["**/data/**", "**/__pycache__/**", "**/.DS_Store"]
 

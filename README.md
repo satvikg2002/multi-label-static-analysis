@@ -6,9 +6,11 @@ The root `pyproject.toml` and `uv.lock` configure the existing uv/Python 3.14 en
 
 ```sh
 uv sync --locked
-uv run --locked multi-label-static-analysis run
-uv run --locked multi-label-static-analysis verify
-uv run --locked multi-label-static-analysis baseline-scores
+uv run --locked multi-label-static-analysis verify-logit
+uv run --locked multi-label-static-analysis verify-holdouts
+uv run --locked multi-label-static-analysis verify-lgbm-tuning
+uv run --locked multi-label-static-analysis verify-chains
+uv run --locked multi-label-static-analysis verify-feature-objectives
 uv run --locked python -m unittest discover -s src/multi-label-static-analysis/tests -v
 ```
 
@@ -26,7 +28,7 @@ Open [the executed primary-analysis notebook](src/multi-label-static-analysis/no
 10. Fitting-to-validation feature drift.
 11. Historical baseline reference and questions for the next proposal milestone.
 
-`run --interactive` pauses after each small code step. The 11 analysis sections now contain named, commented cells (at most 27 lines each), with shorter markdown and contained plotting helpers. The acquisition notebook has six short steps. Builders preserve this layout on regeneration. `build --output path/to/new.ipynb` generates a new unexecuted analysis notebook; replacing an existing notebook requires `--force`. The old `--baseline` training flag is deliberately unavailable. `baseline-scores` only reads the historical comparison table.
+`run --interactive` pauses after each small code step. The 11 analysis sections contain named, commented cells (at most 27 lines each), with shorter markdown and contained plotting helpers. The acquisition notebook has six short steps. Builders preserve this layout on regeneration. `build --output path/to/new.ipynb` generates a new unexecuted analysis notebook; replacing an existing notebook requires `--force`. The original analysis `run`/`verify` and legacy `baseline-scores` commands still require the old historical reference files, which are currently absent. The executed analysis and its feature statistics remain preserved; the current benchmark verification commands above use the available studies.
 
 ## Current data, rather than the earlier experiment
 
@@ -38,14 +40,15 @@ The initial representation intentionally examines the **696 shared static inputs
 
 ## Repository baseline notebook
 
-Open [the separate baseline notebook](src/multi-label-static-analysis/notebooks/ember2024_repository_baseline.ipynb). Eight sections cover provenance, re-ingestion, vector-cache alignment and labels, binary training, behavior OvR training, threshold freezing, evaluation, and visualization. All code cells have short comments and at most 35 lines.
+Open [the separate baseline notebook](src/multi-label-static-analysis/notebooks/ember2024_repository_baseline.ipynb). Eight sections cover provenance, re-ingestion, vector-cache alignment and labels, binary training, behavior OvR training, threshold freezing, evaluation, and visualization. All code cells have short comments and at most 27 lines.
 
 ```sh
 uv run --locked multi-label-static-analysis run-baseline
-uv run --locked multi-label-static-analysis verify-baseline
 ```
 
 `run-baseline --interactive` pauses after each code step. `build-baseline --output path/to/new.ipynb` regenerates an unexecuted notebook; `--force` is required to replace one.
+
+The legacy `verify-baseline` command also expects the missing historical comparison. Current baseline CSVs and their original checksums are checked by the test suite and later comparison studies; cleanup does not recreate deleted historical scores.
 
 The detector uses the pinned upstream 500-round LightGBM configuration. Each native behavior tag with at least ten fitting positives gets an independent LightGBM head, up to 100 rounds with ten-round validation-AUC patience. Tags absent from validation use the full 100 rounds, explicitly recorded. Inputs retain **all 696 columns**, including the constant, with no scaling, selection or PCA. The native tag vocabulary is learned only from fitting data; it differs from the proposal's seven mapped categories. This repository reference is separate from the proposal's later logistic-regression baseline and broader pipeline search.
 
@@ -59,14 +62,14 @@ Empty behavior lists are treated as zeros to match upstream encoding. Because an
 
 - [Findings](src/multi-label-static-analysis/results/primary_analysis/findings.md), [summary](src/multi-label-static-analysis/results/primary_analysis/analysis_summary.json), and [figures](src/multi-label-static-analysis/results/primary_analysis/figures).
 - `results/primary_analysis/`: source/label audits, feature dictionary/statistics, correlation pairs, rankings, candidate subsets, PCA tables and validation drift.
-- `results/historical/ember2024_baseline_comparison.csv`: the earlier mixed-format comparison. Its folder disappeared after analysis execution; the table was restored from the verbatim earlier CSV report recorded in this chat and checked against the table embedded in the executed notebook. The manifest records this recovery. Older supporting score reports are no longer present. No scores were recomputed.
-- `artifacts/`: input matrix/cache and notebook runtime files. There are no saved classifier weights. New baseline thresholds are confined to the baseline results directory.
+- The earlier mixed-format comparison under `results/historical/` was already absent before cleanup and is not restored. Current binary and native-tag baseline evidence resides in `results/repository_baseline/`.
+- `artifacts/`: the shared `static_features.npy`, its source fingerprint, and the current release archives. Temporary runtime files and derived feature matrices are disposable. There are no saved classifier weights; thresholds remain in the corresponding results directories.
 - `multi_label_static_analysis/notebook_builders/build_analysis_notebook.py`: reviewable notebook source.
 - `multi_label_static_analysis/data_analysis.py`: tested streaming, vectorization, semantic-name and exact-ANOVA helpers.
 - `multi_label_static_analysis/repository_baseline.py`: chronological input checks, pinned configuration loading, LightGBM training, batched scoring, metrics and baseline verification.
 - `multi_label_static_analysis/notebook_builders/build_repository_baseline.py`: reproducible source for the new baseline notebook.
 
-Filter rankings and candidate top-64/128/256 subsets remain exploratory proposals. No best research pipeline or feature subset has been established. The new baseline leaves those candidates unused so later experiments can compare them against the full shared representation. A single multi-head neural network and the proposal's seven-role classifiers remain later incremental experiments.
+The primary analysis proposed filter rankings and top-64/128/256 subsets without fitting a classifier. Subsequent benchmark notebooks compare these candidates, PCA and full inputs using validation selection. The current research target is the ten native multilabel tags; the original mapped seven-role analysis is retained as an earlier milestone.
 
 Notebook readability checks compare the rerun with the original analysis: all 22 numerical CSV/JSON files and all nine rendered plots are byte-identical. Acquisition extraction/reuse is tested with offline fixtures; actual transfers are not repeated during a readability review.
 
@@ -76,7 +79,11 @@ Only active command, notebook-generation, analysis/training, acquisition, featur
 
 The dependency list contains the libraries used by those components. Notebook execution and generation dependencies are installed with the project, so its commands also work without a development dependency group. Tests use Python's built-in `unittest`.
 
-`uv build` creates a small code wheel and a source archive containing the code, tests, three notebooks, pinned configurations, lockfile and historical reference scores. Raw data, vector caches, generated analysis/baseline results, bytecode and desktop metadata are excluded from release archives. These exclusions preserve local files; acquire data and run the notebooks to regenerate outputs from a fresh source release. Running the full test suite requires the project's local data and generated reference outputs.
+`uv build` creates a small code wheel and a source archive containing the code, tests, eight notebooks, pinned configurations and lockfile. Raw data, vector caches, generated study results, bytecode and desktop metadata are excluded from release archives. Running the full local test suite and later dependent studies requires this workspace's data and earlier generated outputs.
+
+Directory cleanup keeps all seven study result folders, all eight notebooks, active Python modules, tests, source configurations, the uv environment, the 128 JSONL inputs, and the shared vector matrix. It removes the fifteen derived feature/PCA cache folders, temporary Jupyter/IPython/plotting/download caches, repeated scratch logs, bytecode, notebook checkpoints and desktop metadata. Feature-study section 2 rebuilds derived matrices when needed; original preprocessing measurements remain in the study's results. A maintenance report records removed files, reclaimed space and preservation checks. No model fitting is performed during cleanup.
+
+The maintenance audit also records a pre-existing provenance mismatch: the download notebook already differed from the checksum stored in four later study manifests. Cleanup preserves its current version and the original manifests. Those strict study verifiers report the mismatch; the maintenance checks separately verify unchanged notebook/result contents and recompute saved numerical scores. Details are in `results/maintenance/directory_cleanup.json` and `study_verification.log`.
 
 ## Top-ten multi-label logistic benchmark
 

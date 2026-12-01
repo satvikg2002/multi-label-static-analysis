@@ -1,0 +1,13 @@
+verify_logit
+PASS: seven notebook stages and 36 measured top-ten logit candidates verified.
+PASS: fitting-only transforms, validation selection, protected prior files and no saved models.
+verify_holdouts
+PRE-EXISTING: download-notebook checksum differs from this older manifest; file unchanged by cleanup.
+verify_tuning
+PRE-EXISTING: download-notebook checksum differs from this older manifest; file unchanged by cleanup.
+verify_chains
+PRE-EXISTING: download-notebook checksum differs from this older manifest; file unchanged by cleanup.
+verify
+PRE-EXISTING: download-notebook checksum differs from this older manifest; file unchanged by cleanup.
+Recomputing stored scores, policies and chain diagnostics.
+PASS: 153 numerical score checks and 1526 sealed result-file checks.
