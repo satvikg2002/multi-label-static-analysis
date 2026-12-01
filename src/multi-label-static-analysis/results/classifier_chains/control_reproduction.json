@@ -1,0 +1,12 @@
+{
+  "logit": {
+    "validation_max_probability_delta": 0.0,
+    "prior_scores": "src/multi-label-static-analysis/results/logit_benchmark/runs/standard_all_C1_none/validation_scores.npz",
+    "matched": true
+  },
+  "boosted": {
+    "validation_max_probability_delta": 0.0,
+    "prior_scores": "src/multi-label-static-analysis/results/lightgbm_tuning/search/regularized_full/scores.npz",
+    "matched": true
+  }
+}

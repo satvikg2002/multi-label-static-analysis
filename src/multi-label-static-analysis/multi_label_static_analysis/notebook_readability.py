@@ -151,3 +151,61 @@ print('PASS: both archives verified and JSONL feature files extracted; completio
     notebook.cells=cells
     notebook.metadata['readable_layout_version'] = 1
     return notebook
+
+
+def compact_notebook(notebook, code_limit=27, markdown_words=55):
+    """Split layout only; keep prior outputs on each original group's last cell.
+
+    No code is executed here. Existing execution counters refer to the original
+    cell, explicitly recorded in metadata, rather than a claim of re-execution.
+    """
+    import copy
+    import re
+    import black
+    compact = []
+    for original in notebook.cells:
+        if original.cell_type == 'markdown':
+            if len(original.source.split()) <= markdown_words:
+                compact.append(original); continue
+            sentences = re.split(r'(?<=[.!?])\s+(?=[A-Z\[])|\n\n', original.source)
+            chunks, chunk = [], []
+            for sentence in sentences:
+                if chunk and len((' '.join(chunk)+' '+sentence).split()) > markdown_words:
+                    chunks.append('\n\n'.join(chunk)); chunk=[]
+                chunk.append(sentence)
+            if chunk: chunks.append('\n\n'.join(chunk))
+            compact.extend(nbformat.v4.new_markdown_cell(s) for s in chunks)
+            continue
+        if original.cell_type != 'code' or len(original.source.splitlines()) <= code_limit:
+            compact.append(original); continue
+        nodes = ast.parse(original.source).body
+        groups, current = [], []
+        for node in nodes:
+            text = ast.get_source_segment(original.source,node)
+            trial = '\n'.join(current+[text])
+            trial = black.format_str(trial,mode=black.Mode(line_length=88)).strip()
+            if current and len(trial.splitlines()) > code_limit-3:
+                groups.append(current); current=[]
+            current.append(text)
+        if current: groups.append(current)
+        for i, group in enumerate(groups):
+            cell = copy.deepcopy(original)
+            title = original.metadata.get('title','Notebook step')
+            body = black.format_str('\n'.join(group),mode=black.Mode(line_length=88)).strip()
+            cell.source = f'# {title}\n# Part {i+1}/{len(groups)}: run in order within this step.\n\n'+body
+            if len(cell.source.splitlines()) > code_limit:
+                raise ValueError(f'Single block needs a contained helper: {title}')
+            cell.id = nbformat.v4.new_code_cell().id
+            if i < len(groups)-1: cell.outputs=[]
+            cell.metadata.stage_end = bool(original.metadata.get('stage_end')) and i==len(groups)-1
+            if original.execution_count is not None:
+                cell.metadata.original_execution_count = original.execution_count
+                cell.metadata.outputs_retained_from_original_cell = True
+            compact.append(cell)
+    for stage in dict.fromkeys(c.metadata.get('stage') for c in compact if c.cell_type=='code'):
+        group = [c for c in compact if c.cell_type=='code' and c.metadata.get('stage')==stage]
+        for i,c in enumerate(group,1): c.metadata.update(step=i,step_count=len(group))
+    notebook.cells = compact
+    notebook.metadata['compact_layout'] = {'max_code_lines':code_limit,'max_markdown_words':markdown_words,
+        'existing_outputs':'retained without re-running during layout-only changes'}
+    return notebook

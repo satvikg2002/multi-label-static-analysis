@@ -408,6 +408,8 @@ print('PASS: results interpreted with annotation and comparability limits.')
             )
             assert len(cell.source.splitlines()) <= 35, cell.metadata.title
     nb.cells = cells
+    from multi_label_static_analysis.notebook_readability import compact_notebook
+    nb = compact_notebook(nb)
     nbf.validate(nb)
     out.parent.mkdir(parents=True, exist_ok=True)
     nbf.write(nb, out)

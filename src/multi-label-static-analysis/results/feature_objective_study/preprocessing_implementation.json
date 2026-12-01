@@ -1,0 +1,9 @@
+{
+  "prepare_worker_sha256": "c124209c5215e62ad6303ed0355396149787de3dbfb79153a2adea4ae7311722",
+  "versions": {
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.9.1",
+    "lightgbm": "4.7.0"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "status": "PASS",
+  "unit_tests": 46,
+  "saved_score_records_checked": 153,
+  "all_score_checks_pass": true,
+  "validation_refit_max_delta": 0.0,
+  "new_validation_models": 78,
+  "validation_blends": 783,
+  "frozen_new_finalists": 16,
+  "all_previous_study_verifiers": "PASS",
+  "earlier_reports_unchanged": true
+}

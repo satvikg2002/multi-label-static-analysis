@@ -1,0 +1,15 @@
+{
+  "focused_tests": 10,
+  "focused_tests_returncode": 0,
+  "full_suite_tests": 38,
+  "full_suite_passed": 37,
+  "full_suite_errors": 1,
+  "full_suite_failures": 0,
+  "skipped": 0,
+  "problems": [
+    {
+      "test": "test_project.AnalysisTests.test_baseline_preserved_and_models_absent",
+      "traceback": "Traceback (most recent call last):\n  File \"/Users/satvik/Desktop/projects/multi-label-static-analysis/src/multi-label-static-analysis/tests/test_project.py\", line 40, in test_baseline_preserved_and_models_absent\n    self.assertTrue(verify_score_reference(P.historical)['files']); assert_no_models(P.artifacts)\n                    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^\n  File \"/Users/satvik/Desktop/projects/multi-label-static-analysis/src/multi-label-static-analysis/multi_label_static_analysis/data_analysis.py\", line 94, in verify_score_reference\n    manifest=json.loads((directory/'baseline_score_manifest.json').read_text())\n                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^\n  File \"/Users/satvik/.local/share/uv/python/cpython-3.14.7-macos-aarch64-none/lib/python3.14/pathlib/__init__.py\", line 787, in read_text\n    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:\n         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\n  File \"/Users/satvik/.local/share/uv/python/cpython-3.14.7-macos-aarch64-none/lib/python3.14/pathlib/__init__.py\", line 771, in open\n    return io.open(self, mode, buffering, encoding, errors, newline)\n           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^\nFileNotFoundError: [Errno 2] No such file or directory: '/Users/satvik/Desktop/projects/multi-label-static-analysis/src/multi-label-static-analysis/results/historical/baseline_score_manifest.json'\n"
+    }
+  ]
+}

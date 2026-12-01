@@ -1,0 +1,21 @@
+{
+  "quality": {
+    "id": "blend_0151",
+    "components": "[\"boosted_chain__standard_all__focal\", \"old_lgbm_efficient\"]",
+    "weights": "[0.25, 0.75]",
+    "macro_average_precision": 0.7962108616361068,
+    "combination_and_scoring_wall_s": 0.02521174994762987,
+    "component_training_wall_s": 289.9196334599401,
+    "component_pipeline_wall_s_sum": 343.0911614160286
+  },
+  "efficient": {
+    "id": "blend_0685",
+    "components": "[\"logit_independent__log_standard_all__bce\", \"old_lgbm_quality\"]",
+    "weights": "[0.1, 0.9]",
+    "macro_average_precision": 0.7896734201268213,
+    "combination_and_scoring_wall_s": 0.02781629201490432,
+    "component_training_wall_s": 283.4457367900759,
+    "component_pipeline_wall_s_sum": 315.3033728750306
+  },
+  "selection": "validation macro AP; frozen before held-out blending"
+}

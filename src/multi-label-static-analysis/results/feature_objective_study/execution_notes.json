@@ -1,0 +1,16 @@
+{
+  "solver_pilot": {
+    "gradient_tolerance": 1e-05,
+    "state": "aborted before the first model validation score",
+    "completed_heads": 7,
+    "accepted_benchmark_results": 0
+  },
+  "accepted_grid_gradient_tolerance": 0.001,
+  "reason": "match the existing logistic benchmark stopping accuracy across all objectives",
+  "feature_caches_reused": true,
+  "reporting_refresh": {
+    "scope": "Section 8 audits and figures executed in a fresh kernel after the complete training run",
+    "training_outputs": "Sections 1\u20137 retain exact full-run outputs; no training cell replayed",
+    "diagnostic_repair": "Only a missing selected-chain diagnostic may refit; all saved ordinary probabilities must remain bit-identical"
+  }
+}

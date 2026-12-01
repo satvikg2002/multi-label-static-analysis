@@ -1,0 +1,10 @@
+configuration,split,verification,status
+prior_logit__standard_all_C1_none,test,retained probabilities,PASS
+prior_logit__standard_all_C1_none,challenge,retained probabilities,PASS
+prior_logit__standard_all_C1_none,challenge_win64,retained probabilities,PASS
+prior_lightgbm_matched_top10,test,retained probabilities,PASS
+prior_lightgbm_matched_top10,challenge,retained probabilities,PASS
+prior_lightgbm_matched_top10,challenge_win64,retained probabilities,PASS
+prior_lightgbm_archived_top10,test,SHA and tag aligned retained probabilities; different fitting population,PASS
+prior_lightgbm_archived_top10,challenge,SHA and tag aligned retained probabilities; different fitting population,PASS
+prior_lightgbm_archived_top10,challenge_win64,SHA and tag aligned retained probabilities; different fitting population,PASS

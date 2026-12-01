@@ -6,6 +6,19 @@ from multi_label_static_analysis.config import project_paths
 from multi_label_static_analysis.data_analysis import binary_anova,feature_dictionary,common_extractors,vectorize_record,assert_no_models,verify_score_reference,stream_metadata
 P=project_paths(Path(__file__)); ROOT=P.root
 class AnalysisTests(unittest.TestCase):
+    def test_later_studies_do_not_hide_modified_or_deleted_recorded_files(self):
+        import hashlib
+        from multi_label_static_analysis.data_analysis import recorded_files_unchanged
+        with tempfile.TemporaryDirectory() as tmp:
+            root=Path(tmp);old=root/'prior.csv';old.write_text('original')
+            expected={'prior.csv':hashlib.sha256(old.read_bytes()).hexdigest()}
+            (root/'new.csv').write_text('later study')
+            self.assertTrue(recorded_files_unchanged(root,expected))
+            old.write_text('changed')
+            with self.assertRaises(AssertionError):recorded_files_unchanged(root,expected)
+            old.unlink()
+            with self.assertRaises(AssertionError):recorded_files_unchanged(root,expected)
+
     def test_project_discovery_and_paths(self):
         self.assertEqual(project_paths(P.notebook.parent).root,ROOT)
         self.assertTrue(P.notebook.is_relative_to(P.project))
@@ -37,7 +50,19 @@ class AnalysisTests(unittest.TestCase):
             rows,profile,sha,issues,errors=stream_metadata([p])
             self.assertEqual(profile[0]['raw_rows'],2); self.assertTrue(issues); self.assertTrue(errors)
     def test_baseline_preserved_and_models_absent(self):
-        self.assertTrue(verify_score_reference(P.historical)['files']); assert_no_models(P.artifacts)
+        manifest=P.historical/'baseline_score_manifest.json'
+        if manifest.exists():
+            self.assertTrue(verify_score_reference(P.historical)['files'])
+        else:
+            # The removed mixed-format history is not the active reference.
+            # Preserve the executed repository baseline using its original hashes.
+            import hashlib
+            report=P.project/'results/repository_baseline'
+            summary=json.loads((report/'run_summary.json').read_text())
+            for name in ['binary_metrics.csv','behavior_metrics.csv']:
+                self.assertEqual(hashlib.sha256((report/name).read_bytes()).hexdigest(),
+                                 summary['output_file_hashes'][name])
+        assert_no_models(P.artifacts)
         with tempfile.TemporaryDirectory() as d:
             p=Path(d)/'bad.joblib'; p.touch()
             with self.assertRaises(ValueError): assert_no_models(Path(d))

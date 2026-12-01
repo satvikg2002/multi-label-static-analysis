@@ -1,0 +1,55 @@
+Validated 78 full-data configurations and 783 probability blends. Quality individual: boosted_independent__standard_all__weighted_bce; efficient individual: boosted_independent__standard_all__bce. Best validation blend: blend_0151, AP 0.7962.
+
+Focal loss uses exact gradients and a positive-curvature floor for boosting. Its linear fit is nonconvex; convergence does not establish a global optimum. Feature preprocessing is fit on fitting records only. PCA inputs are continuous. Thresholds use calibration only; test/challenge remain previously inspected exploratory cohorts. Model wall time excludes shared preprocessing; standalone pipeline costs add its measured cost. Ensemble component costs are sums, not measured cold end-to-end ensemble latency.
+
+The best new individual has validation AP 0.7804 at 113.1s, versus the earlier quality reference 0.7934 at 279.0s. The best inexpensive extension reaches 0.7439 at 88.7s. Actual objective changes improve validation AP in 8/36 matched comparisons; they do not consistently improve every feature view or architecture. Consult selected_model_comparison.csv for all frozen cross-cohort comparisons. Earlier pipeline totals include metric scoring; new totals exclude it. All timings are single runs.
+
+                                  configuration           split              policy  micro_f1  macro_average_precision
+boosted_independent__standard_all__weighted_bce            test         default_0.5  0.802115                 0.701430
+boosted_independent__standard_all__weighted_bce            test calibration_per_tag  0.820470                 0.701430
+boosted_independent__standard_all__weighted_bce       challenge         default_0.5  0.193333                 0.188333
+boosted_independent__standard_all__weighted_bce       challenge calibration_per_tag  0.146853                 0.188333
+boosted_independent__standard_all__weighted_bce challenge_win64         default_0.5  0.428571                 0.366396
+boosted_independent__standard_all__weighted_bce challenge_win64 calibration_per_tag  0.347826                 0.366396
+             boosted_chain__standard_all__focal            test         default_0.5  0.808497                 0.700101
+             boosted_chain__standard_all__focal            test calibration_per_tag  0.813640                 0.700101
+             boosted_chain__standard_all__focal       challenge         default_0.5  0.114943                 0.202107
+             boosted_chain__standard_all__focal       challenge calibration_per_tag  0.149837                 0.202107
+             boosted_chain__standard_all__focal challenge_win64         default_0.5  0.261905                 0.346998
+             boosted_chain__standard_all__focal challenge_win64 calibration_per_tag  0.272727                 0.346998
+             logit_chain__log_standard_all__bce            test         default_0.5  0.717621                 0.456153
+             logit_chain__log_standard_all__bce            test calibration_per_tag  0.685162                 0.456153
+             logit_chain__log_standard_all__bce       challenge         default_0.5  0.015748                 0.172566
+             logit_chain__log_standard_all__bce       challenge calibration_per_tag  0.265734                 0.172566
+             logit_chain__log_standard_all__bce challenge_win64         default_0.5  0.052632                 0.190482
+             logit_chain__log_standard_all__bce challenge_win64 calibration_per_tag  0.046512                 0.190482
+  logit_independent__standard_all__weighted_bce            test         default_0.5  0.648882                 0.455178
+  logit_independent__standard_all__weighted_bce            test calibration_per_tag  0.687169                 0.455178
+  logit_independent__standard_all__weighted_bce       challenge         default_0.5  0.145078                 0.165739
+  logit_independent__standard_all__weighted_bce       challenge calibration_per_tag  0.109827                 0.165739
+  logit_independent__standard_all__weighted_bce challenge_win64         default_0.5  0.190476                 0.224658
+  logit_independent__standard_all__weighted_bce challenge_win64 calibration_per_tag  0.091954                 0.224658
+         boosted_independent__standard_all__bce            test         default_0.5  0.814410                 0.706293
+         boosted_independent__standard_all__bce            test calibration_per_tag  0.813039                 0.706293
+         boosted_independent__standard_all__bce       challenge         default_0.5  0.091954                 0.175539
+         boosted_independent__standard_all__bce       challenge calibration_per_tag  0.170886                 0.175539
+         boosted_independent__standard_all__bce challenge_win64         default_0.5  0.282353                 0.353514
+         boosted_independent__standard_all__bce challenge_win64 calibration_per_tag  0.382979                 0.353514
+                               old_lgbm_quality            test         default_0.5  0.818123                 0.716103
+                               old_lgbm_quality            test calibration_per_tag  0.829641                 0.716103
+                               old_lgbm_quality       challenge         default_0.5  0.114068                 0.269694
+                               old_lgbm_quality       challenge calibration_per_tag  0.174216                 0.269694
+                               old_lgbm_quality challenge_win64         default_0.5  0.318182                 0.386186
+                               old_lgbm_quality challenge_win64 calibration_per_tag  0.404255                 0.386186
+                             old_lgbm_efficient            test         default_0.5  0.823477                 0.723752
+                             old_lgbm_efficient            test calibration_per_tag  0.835995                 0.723752
+                             old_lgbm_efficient       challenge         default_0.5  0.157895                 0.255047
+                             old_lgbm_efficient       challenge calibration_per_tag  0.208333                 0.255047
+                             old_lgbm_efficient challenge_win64         default_0.5  0.430108                 0.414917
+                             old_lgbm_efficient challenge_win64 calibration_per_tag  0.460000                 0.414917
+                                     blend_0151            test         default_0.5  0.822020                 0.727155
+                                     blend_0151            test calibration_per_tag  0.840415                 0.727155
+                                     blend_0151       challenge         default_0.5  0.150376                 0.240508
+                                     blend_0151       challenge calibration_per_tag  0.217544                 0.240508
+                                     blend_0151 challenge_win64         default_0.5  0.413043                 0.412359
+                                     blend_0151 challenge_win64 calibration_per_tag  0.484848                 0.412359

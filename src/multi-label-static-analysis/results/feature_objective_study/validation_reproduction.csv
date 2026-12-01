@@ -1,0 +1,17 @@
+id,validation_refit_max_delta
+boosted_independent__standard_all__weighted_bce,0.0
+boosted_independent__log_standard_all__bce,0.0
+boosted_chain__standard_all__focal,0.0
+boosted_independent__standard_all__focal,0.0
+boosted_chain__log_standard_all__bce,0.0
+boosted_chain__standard_all__weighted_bce,0.0
+logit_chain__log_standard_all__bce,0.0
+logit_independent__standard_all__weighted_bce,0.0
+logit_independent__log_standard_all__bce,0.0
+logit_chain__standard_all__weighted_bce,0.0
+logit_chain__standard_all__focal,0.0
+logit_independent__standard_all__focal,0.0
+cheap_regular300__top_128__focal,0.0
+cheap_regular300__top_128__bce,0.0
+cheap_regular300__top_128__weighted_bce,0.0
+boosted_independent__standard_all__bce,0.0

@@ -1,0 +1,8 @@
+{
+  "best_individual": "old_lgbm_quality",
+  "best_individual_validation_macro_ap": 0.7934321384918461,
+  "frozen_quality_blend": "blend_0151",
+  "blend_macro_ap_gain_over_best_individual": 0.002778723144260642,
+  "selection_changed": false,
+  "residual_statistics_are_descriptive": true
+}

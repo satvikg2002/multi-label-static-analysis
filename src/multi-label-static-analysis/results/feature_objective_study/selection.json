@@ -1,0 +1,30 @@
+{
+  "per_family_objective": [
+    "boosted_independent__standard_all__weighted_bce",
+    "boosted_independent__log_standard_all__bce",
+    "boosted_chain__standard_all__focal",
+    "boosted_independent__standard_all__focal",
+    "boosted_chain__log_standard_all__bce",
+    "boosted_chain__standard_all__weighted_bce",
+    "logit_chain__log_standard_all__bce",
+    "logit_independent__standard_all__weighted_bce",
+    "logit_independent__log_standard_all__bce",
+    "logit_chain__standard_all__weighted_bce",
+    "logit_chain__standard_all__focal",
+    "logit_independent__standard_all__focal"
+  ],
+  "per_family": [
+    "boosted_independent__standard_all__weighted_bce",
+    "boosted_chain__standard_all__focal",
+    "logit_chain__log_standard_all__bce",
+    "logit_independent__standard_all__weighted_bce"
+  ],
+  "cheap_per_objective": [
+    "cheap_regular300__top_128__focal",
+    "cheap_regular300__top_128__bce",
+    "cheap_regular300__top_128__weighted_bce"
+  ],
+  "quality": "boosted_independent__standard_all__weighted_bce",
+  "efficient": "boosted_independent__standard_all__bce",
+  "efficiency_ap_tolerance": 0.01
+}

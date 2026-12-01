@@ -1,0 +1,71 @@
+configuration,source_study,validation_metrics,validation_probabilities,compute_recorded,holdout_metrics,holdout_probabilities,calibration_probabilities,stage_diagnostics,holdout_status
+logit_independent,classifier_chains,True,True,True,True,True,True,False,evaluated
+logit_frequency_hard,classifier_chains,True,True,True,False,False,False,True,not selected under frozen validation rule
+logit_frequency_probability,classifier_chains,True,True,True,False,False,False,True,not selected under frozen validation rule
+logit_reverse_hard,classifier_chains,True,True,True,False,False,False,True,not selected under frozen validation rule
+logit_reverse_probability,classifier_chains,True,True,True,False,False,False,True,not selected under frozen validation rule
+logit_dependency_hard,classifier_chains,True,True,True,True,True,True,True,evaluated
+logit_dependency_probability,classifier_chains,True,True,True,False,False,False,True,not selected under frozen validation rule
+boosted_independent,classifier_chains,True,True,True,True,True,True,False,evaluated
+boosted_frequency_hard,classifier_chains,True,True,True,False,False,False,True,not selected under frozen validation rule
+boosted_frequency_probability,classifier_chains,True,True,True,False,False,False,True,not selected under frozen validation rule
+boosted_reverse_hard,classifier_chains,True,True,True,False,False,False,True,not selected under frozen validation rule
+boosted_reverse_probability,classifier_chains,True,True,True,False,False,False,True,not selected under frozen validation rule
+boosted_dependency_hard,classifier_chains,True,True,True,True,True,True,True,evaluated
+boosted_dependency_probability,classifier_chains,True,True,True,False,False,False,True,not selected under frozen validation rule
+prior_logit__standard_all_C0.1_none,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__standard_all_C0.1_balanced,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__standard_all_C1_none,logit_benchmark,True,True,True,True,True,False,False,evaluated
+prior_logit__standard_all_C1_balanced,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__log_standard_all_C0.1_none,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__log_standard_all_C0.1_balanced,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__log_standard_all_C1_none,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__log_standard_all_C1_balanced,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__top_64_C0.1_none,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__top_64_C0.1_balanced,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__top_64_C1_none,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__top_64_C1_balanced,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__top_128_C0.1_none,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__top_128_C0.1_balanced,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__top_128_C1_none,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__top_128_C1_balanced,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__top_256_C0.1_none,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__top_256_C0.1_balanced,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__top_256_C1_none,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__top_256_C1_balanced,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__correlation_pruned_C0.1_none,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__correlation_pruned_C0.1_balanced,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__correlation_pruned_C1_none,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__correlation_pruned_C1_balanced,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__pca_90_C0.1_none,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__pca_90_C0.1_balanced,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__pca_90_C1_none,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__pca_90_C1_balanced,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__pca_95_C0.1_none,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__pca_95_C0.1_balanced,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__pca_95_C1_none,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__pca_95_C1_balanced,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__pca_99_C0.1_none,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__pca_99_C0.1_balanced,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__pca_99_C1_none,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_logit__pca_99_C1_balanced,logit_benchmark,True,True,True,True,False,False,False,evaluated
+prior_repo_reference,lightgbm_tuning,True,True,True,True,True,True,False,evaluated
+prior_unweighted_auc,lightgbm_tuning,True,True,True,False,False,False,False,not selected under frozen validation rule
+prior_unweighted_ap,lightgbm_tuning,True,True,True,False,False,False,False,not selected under frozen validation rule
+prior_weighted_ap,lightgbm_tuning,True,True,True,False,False,False,False,not selected under frozen validation rule
+prior_weighted_bounded_ap,lightgbm_tuning,True,True,True,False,False,False,False,not selected under frozen validation rule
+prior_regularized_full,lightgbm_tuning,True,True,True,False,False,False,False,not selected under frozen validation rule
+prior_compact_full,lightgbm_tuning,True,True,True,False,False,False,False,not selected under frozen validation rule
+prior_longer_small_steps,lightgbm_tuning,True,True,True,True,True,True,False,evaluated
+prior_larger_trees,lightgbm_tuning,True,True,True,True,True,True,False,evaluated
+prior_top_64_regularized,lightgbm_tuning,True,True,True,False,False,False,False,not selected under frozen validation rule
+prior_top_128_regularized,lightgbm_tuning,True,True,True,False,False,False,False,not selected under frozen validation rule
+prior_top_256_regularized,lightgbm_tuning,True,True,True,False,False,False,False,not selected under frozen validation rule
+prior_correlation_pruned_regularized,lightgbm_tuning,True,True,True,False,False,False,False,not selected under frozen validation rule
+prior_pca_90_regularized,lightgbm_tuning,True,True,True,False,False,False,False,not selected under frozen validation rule
+prior_pca_95_regularized,lightgbm_tuning,True,True,True,False,False,False,False,not selected under frozen validation rule
+prior_pca_99_regularized,lightgbm_tuning,True,True,True,False,False,False,False,not selected under frozen validation rule
+prior_log_counts_regularized,lightgbm_tuning,True,True,True,False,False,False,False,not selected under frozen validation rule
+prior_regularized_threads1,lightgbm_tuning,True,True,True,False,False,False,False,not selected under frozen validation rule
+prior_lightgbm_archived_top10,holdout_comparison,True,True,False,True,True,False,False,older reference; comparable validation-only CPU/RSS timing not recorded
+prior_lightgbm_matched_top10,holdout_comparison,False,False,False,True,True,False,False,older reference; comparable validation-only CPU/RSS timing not recorded

@@ -1,0 +1,23 @@
+{
+  "source_sha256": "dbe242c0a67b976abb8b35e35a4a0fdec648e11a3c3451aaa00e313896f52b16",
+  "feature_cache": {
+    "feature_cache_key": "131c7ec34335f46371af9b6efe4f750eccec6ff307bbabb06dcf12f2b8560bf2",
+    "raw_row_checks": 18,
+    "vector_purges": 3
+  },
+  "labels": [
+    "virus",
+    "coinminer",
+    "passwordstealer",
+    "stealer",
+    "downloader",
+    "spyware",
+    "encoder",
+    "selfdel",
+    "backdoor",
+    "gamehack"
+  ],
+  "fitting_rows": 298688,
+  "validation_rows": 38221,
+  "calibration_rows": 36263
+}

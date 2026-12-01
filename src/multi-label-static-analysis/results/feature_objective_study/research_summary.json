@@ -1,0 +1,18 @@
+{
+  "new_quality_configuration": "boosted_independent__standard_all__weighted_bce",
+  "new_quality_validation_macro_ap": 0.7804334685833018,
+  "new_quality_standalone_pipeline_wall_s": 113.08635954099009,
+  "earlier_quality_validation_macro_ap": 0.7934321384918461,
+  "earlier_quality_pipeline_wall_s": 279.01770662498893,
+  "new_minus_earlier_quality_validation_macro_ap": -0.012998669908544369,
+  "best_cheap_configuration": "cheap_regular300__top_128__focal",
+  "best_cheap_validation_macro_ap": 0.7439205990793669,
+  "best_cheap_standalone_pipeline_wall_s": 88.7269509160542,
+  "paired_objective_comparisons": 36,
+  "paired_objective_ap_improvements": 8,
+  "frozen_blend": "blend_0151",
+  "frozen_blend_validation_macro_ap": 0.7962108616361068,
+  "frozen_blend_test_macro_ap": 0.7271551629751482,
+  "frozen_blend_challenge_macro_ap": 0.2405077285126567,
+  "timing_scope_note": "Earlier pipeline totals include metric scoring; new totals exclude it. All timings are single runs."
+}

@@ -1,0 +1,120 @@
+test_boosted_stopping_receives_only_predicted_prefix (test_classifier_chains.ChainTests.test_boosted_stopping_receives_only_predicted_prefix) ... toy | stage 1: b, 9 iterations, 0.0s
+toy | stage 2: a, 1 iterations, 0.0s
+toy | stage 3: c, 4 iterations, 0.0s
+ok
+test_correction_preserves_source_and_ancestors (test_classifier_chains.ChainTests.test_correction_preserves_source_and_ancestors) ... toy | stage 1: b, 6 iterations, 0.0s
+toy | stage 2: a, 9 iterations, 0.0s
+toy | stage 3: c, 11 iterations, 0.0s
+ok
+test_fixed_output_reconstruction_matches_direct_rollout (test_classifier_chains.ChainTests.test_fixed_output_reconstruction_matches_direct_rollout) ... toy | stage 1: b, 6 iterations, 0.0s
+toy | stage 2: a, 9 iterations, 0.0s
+toy | stage 3: c, 11 iterations, 0.0s
+ok
+test_logit_matches_sklearn_for_both_feedback_modes (test_classifier_chains.ChainTests.test_logit_matches_sklearn_for_both_feedback_modes) ... toy | stage 1: b, 6 iterations, 0.0s
+toy | stage 2: a, 9 iterations, 0.0s
+toy | stage 3: c, 11 iterations, 0.0s
+toy | stage 1: b, 6 iterations, 0.0s
+toy | stage 2: a, 9 iterations, 0.0s
+toy | stage 3: c, 11 iterations, 0.0s
+ok
+test_metric_audit_rejects_changed_scores (test_classifier_chains.ChainTests.test_metric_audit_rejects_changed_scores) ... ok
+test_metrics_use_the_exact_archived_probability_precision (test_classifier_chains.ChainTests.test_metrics_use_the_exact_archived_probability_precision) ... PASS: toy: validation AP=0.5000, F1=0.5000; ordinary 0.0s; diagnostics 0.0s
+ok
+test_order_sampling_selection_and_notebook_contract (test_classifier_chains.ChainTests.test_order_sampling_selection_and_notebook_contract) ... /var/folders/zl/zmrb1qh14_q3gf4qz78pcrdc0000gn/T/tmputf9gqjx/chains.ipynb
+ok
+test_ordinary_worker_scores_invariant_to_heldout_labels (test_classifier_chains.ChainTests.test_ordinary_worker_scores_invariant_to_heldout_labels) ... toy | stage 1: b, 6 iterations, 0.0s
+toy | stage 2: a, 9 iterations, 0.0s
+toy | stage 3: c, 11 iterations, 0.0s
+PASS: toy: validation AP=0.9417, F1=0.8116; ordinary 0.0s; diagnostics 0.0s
+toy | stage 1: b, 6 iterations, 0.0s
+toy | stage 2: a, 9 iterations, 0.0s
+toy | stage 3: c, 11 iterations, 0.0s
+PASS: toy: validation AP=0.9417, F1=0.8116; ordinary 0.0s; diagnostics 0.0s
+toy | stage 1: b, 8 iterations, 0.0s
+toy | stage 2: a, 1 iterations, 0.0s
+toy | stage 3: c, 6 iterations, 0.0s
+PASS: toy: validation AP=0.8049, F1=0.7838; ordinary 0.0s; diagnostics 0.0s
+toy | stage 1: b, 8 iterations, 0.0s
+toy | stage 2: a, 1 iterations, 0.0s
+toy | stage 3: c, 6 iterations, 0.0s
+PASS: toy: validation AP=0.8049, F1=0.7838; ordinary 0.0s; diagnostics 0.0s
+ok
+test_prefix_effects_count_repairs_and_damage_exactly (test_classifier_chains.ChainTests.test_prefix_effects_count_repairs_and_damage_exactly) ... toy | stage 1: b, 6 iterations, 0.0s
+toy | stage 2: a, 9 iterations, 0.0s
+toy | stage 3: c, 11 iterations, 0.0s
+ok
+test_unsupported_suffix_ap_is_undefined_without_warnings (test_classifier_chains.ChainTests.test_unsupported_suffix_ap_is_undefined_without_warnings) ... toy | stage 1: b, 6 iterations, 0.0s
+toy | stage 2: a, 9 iterations, 0.0s
+toy | stage 3: c, 11 iterations, 0.0s
+ok
+test_archive_alignment_uses_sha_and_label_names (test_holdout_comparison.HoldoutTests.test_archive_alignment_uses_sha_and_label_names) ... ok
+test_compact_layout_preserves_statement_order_and_outputs (test_holdout_comparison.HoldoutTests.test_compact_layout_preserves_statement_order_and_outputs) ... PASS: done
+PASS: done
+ok
+test_evaluation_labels_cannot_change_logistic_predictions (test_holdout_comparison.HoldoutTests.test_evaluation_labels_cannot_change_logistic_predictions) ...   toy | a: 7 iterations, converged=True
+  toy | b: 5 iterations, converged=True
+toy: AP=0.8943, F1=0.8571, 0.0s, 195MB, converged=2/2
+  toy | a: 7 iterations, converged=True
+  toy | b: 5 iterations, converged=True
+toy: AP=0.3904, F1=0.1026, 0.0s, 195MB, converged=2/2
+ok
+test_every_notebook_has_primary_style_small_blocks (test_holdout_comparison.HoldoutTests.test_every_notebook_has_primary_style_small_blocks) ... ok
+test_calibration_support_and_tie_policy (test_lightgbm_tuning.TuningTests.test_calibration_support_and_tie_policy) ... ok
+test_calibration_ties_choose_the_highest_threshold (test_lightgbm_tuning.TuningTests.test_calibration_ties_choose_the_highest_threshold) ... ok
+test_grid_preserves_repository_reference (test_lightgbm_tuning.TuningTests.test_grid_preserves_repository_reference) ... ok
+test_quality_and_efficiency_are_validation_only (test_lightgbm_tuning.TuningTests.test_quality_and_efficiency_are_validation_only) ... ok
+test_worker_never_fits_evaluation_labels (test_lightgbm_tuning.TuningTests.test_worker_never_fits_evaluation_labels) ... toy | a: 1 rounds
+toy | b: 1 rounds
+toy: validation AP=1.0000, F1=0.7143, 0.0s, 199MiB
+toy | a: 1 rounds
+toy | b: 1 rounds
+toy: validation AP=1.0000, F1=0.7143, 0.0s, 199MiB
+ok
+test_isolated_worker_metrics_and_training_only_pca (test_logit_benchmark.LogitTests.test_isolated_worker_metrics_and_training_only_pca) ...   toy | a: 7 iterations, converged=True
+  toy | b: 6 iterations, converged=True
+toy: AP=1.0000, F1=0.9444, 0.0s, 199MB, converged=2/2
+ok
+test_nonconvergence_cannot_win (test_logit_benchmark.LogitTests.test_nonconvergence_cannot_win) ... ok
+test_notebook_short_contained_and_no_test_scoring (test_logit_benchmark.LogitTests.test_notebook_short_contained_and_no_test_scoring) ... /var/folders/zl/zmrb1qh14_q3gf4qz78pcrdc0000gn/T/tmpk0tod63i/logit.ipynb
+ok
+test_top_tags_use_fit_only_and_preserve_overlap (test_logit_benchmark.LogitTests.test_top_tags_use_fit_only_and_preserve_overlap) ... ok
+test_acquisition_extraction_and_reuse_without_network (test_project.AnalysisTests.test_acquisition_extraction_and_reuse_without_network) ... ok
+test_anova_matches_scipy (test_project.AnalysisTests.test_anova_matches_scipy) ... ok
+test_baseline_preserved_and_models_absent (test_project.AnalysisTests.test_baseline_preserved_and_models_absent) ... ERROR
+test_builder_analysis_only_and_overwrite_guard (test_project.AnalysisTests.test_builder_analysis_only_and_overwrite_guard) ... ok
+test_download_builder_has_short_commented_steps (test_project.AnalysisTests.test_download_builder_has_short_commented_steps) ... ok
+test_ingestion_rejects_bad_schema (test_project.AnalysisTests.test_ingestion_rejects_bad_schema) ... ok
+test_names_match_vector_layout_and_metadata_excluded (test_project.AnalysisTests.test_names_match_vector_layout_and_metadata_excluded) ... ok
+test_old_training_flag_disabled (test_project.AnalysisTests.test_old_training_flag_disabled) ... ok
+test_project_discovery_and_paths (test_project.AnalysisTests.test_project_discovery_and_paths) ... ok
+test_toml_override (test_project.AnalysisTests.test_toml_override) ... ok
+test_builder_short_cells_and_pinned_configurations (test_repository_baseline.RepositoryBaselineTests.test_builder_short_cells_and_pinned_configurations) ... ok
+test_calibration_ties_and_single_class_metrics (test_repository_baseline.RepositoryBaselineTests.test_calibration_ties_and_single_class_metrics) ... ok
+test_multilabel_reports_unsupported_auc_explicitly (test_repository_baseline.RepositoryBaselineTests.test_multilabel_reports_unsupported_auc_explicitly) ... ok
+test_ovr_scores_and_rare_validation_fallback (test_repository_baseline.RepositoryBaselineTests.test_ovr_scores_and_rare_validation_fallback) ... [1/2] signal: 1 rounds, 0.0s
+[2/2] rare: 8 rounds, 0.0s
+ok
+test_vocabulary_never_learns_heldout_tags (test_repository_baseline.RepositoryBaselineTests.test_vocabulary_never_learns_heldout_tags) ... ok
+
+======================================================================
+ERROR: test_baseline_preserved_and_models_absent (test_project.AnalysisTests.test_baseline_preserved_and_models_absent)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "/Users/satvik/Desktop/projects/multi-label-static-analysis/src/multi-label-static-analysis/tests/test_project.py", line 40, in test_baseline_preserved_and_models_absent
+    self.assertTrue(verify_score_reference(P.historical)['files']); assert_no_models(P.artifacts)
+                    ~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^
+  File "/Users/satvik/Desktop/projects/multi-label-static-analysis/src/multi-label-static-analysis/multi_label_static_analysis/data_analysis.py", line 94, in verify_score_reference
+    manifest=json.loads((directory/'baseline_score_manifest.json').read_text())
+                        ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^
+  File "/Users/satvik/.local/share/uv/python/cpython-3.14.7-macos-aarch64-none/lib/python3.14/pathlib/__init__.py", line 787, in read_text
+    with self.open(mode='r', encoding=encoding, errors=errors, newline=newline) as f:
+         ~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/satvik/.local/share/uv/python/cpython-3.14.7-macos-aarch64-none/lib/python3.14/pathlib/__init__.py", line 771, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/Users/satvik/Desktop/projects/multi-label-static-analysis/src/multi-label-static-analysis/results/historical/baseline_score_manifest.json'
+
+----------------------------------------------------------------------
+Ran 38 tests in 1.155s
+
+FAILED (errors=1)

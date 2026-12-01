@@ -34,6 +34,7 @@ build-backend = "uv_build"
 [tool.uv.build-backend]
 module-root = "src/multi-label-static-analysis"
 source-include = [
+    "AGENTS.md",
     "uv.lock",
     ".python-version",
     "src/multi-label-static-analysis/configs/**",
@@ -48,6 +49,11 @@ source-exclude = [
     "**/.DS_Store",
     "src/multi-label-static-analysis/results/primary_analysis/**",
     "src/multi-label-static-analysis/results/repository_baseline/**",
+    "src/multi-label-static-analysis/results/logit_benchmark/**",
+    "src/multi-label-static-analysis/results/holdout_comparison/**",
+    "src/multi-label-static-analysis/results/lightgbm_tuning/**",
+    "src/multi-label-static-analysis/results/classifier_chains/**",
+    "src/multi-label-static-analysis/results/feature_objective_study/**",
 ]
 wheel-exclude = ["**/data/**", "**/__pycache__/**", "**/.DS_Store"]
 

@@ -1,0 +1,17 @@
+configuration,figure_label
+old_lgbm_efficient,"Earlier LightGBM
+efficient"
+old_lgbm_quality,"Earlier LightGBM
+quality"
+blend_0151,"Selected blend
+validation quality"
+boosted_chain__standard_all__focal,"LightGBM chain
+all 696 / focal"
+boosted_independent__standard_all__bce,"LightGBM independent
+all 696 / BCE"
+boosted_independent__standard_all__weighted_bce,"LightGBM independent
+all 696 / weighted BCE"
+logit_chain__log_standard_all__bce,"logit chain
+log counts / BCE"
+logit_independent__standard_all__weighted_bce,"logit independent
+all 696 / weighted BCE"

@@ -1,0 +1,5 @@
+split,n,observed_rows,top10_positive_rows
+validation,38221,38221,7340
+test,119892,70195,8309
+challenge,6313,503,228
+challenge_win64,812,109,69

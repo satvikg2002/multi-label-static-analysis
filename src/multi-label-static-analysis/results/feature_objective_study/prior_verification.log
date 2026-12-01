@@ -1,0 +1,13 @@
+verify_logit
+PASS: seven notebook stages and 36 measured top-ten logit candidates verified.
+PASS: fitting-only transforms, validation selection, protected prior files and no saved models.
+verify_holdouts
+PASS: 36 logistic configurations and two aligned LightGBM baselines verified.
+PASS: validation reproduced, fixed selection retained, prior files preserved; no saved models.
+verify_tuning
+PASS: 18 LightGBM candidates, frozen finalists and calibration/holdout reports verified.
+PASS: repository reference reproduced; previous files unchanged; no model weights saved.
+verify_chains
+PASS: 14 candidates, matched independent controls, frozen test/challenge scores and stage interventions verified.
+PASS: prior results unchanged; target-assisted diagnostics separated; no weights serialized.
+PASS: archived probabilities reproduce metrics; 68 validation/compute configurations and 45 held-out models audited.

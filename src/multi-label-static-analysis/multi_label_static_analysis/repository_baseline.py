@@ -411,7 +411,8 @@ def verify_baseline(paths):
     assert summary["behavior_heads"] == len(
         pd.read_csv(report / "behavior_training.csv")
     )
-    assert protected_hashes(paths) == summary["protected_file_hashes"]
+    from .data_analysis import recorded_files_unchanged
+    assert recorded_files_unchanged(paths.root, summary["protected_file_hashes"])
     for name, sha in summary["output_file_hashes"].items():
         assert hashlib.sha256((report / name).read_bytes()).hexdigest() == sha, name
     assert_no_models(paths.artifacts)

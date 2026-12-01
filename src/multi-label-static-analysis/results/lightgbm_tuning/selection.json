@@ -1,0 +1,6 @@
+{
+  "quality": "longer_small_steps",
+  "efficient": "larger_trees",
+  "reference": "repo_reference",
+  "efficiency_ap_tolerance": 0.01
+}

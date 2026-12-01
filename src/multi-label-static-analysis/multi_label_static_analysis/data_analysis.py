@@ -10,6 +10,19 @@ FEATURE_GROUPS = ('general', 'histogram', 'byteentropy', 'strings')
 MODEL_SUFFIXES = {'.joblib', '.pkl', '.pickle', '.model', '.pt', '.pth', '.onnx', '.h5', '.ckpt', '.safetensors'}
 
 
+def recorded_files_unchanged(root, expected):
+    """Verify every recorded file; allow separately stored later studies.
+
+    Adding a new notebook/report must not invalidate an earlier immutable
+    experiment. Missing or changed files in that experiment still fail.
+    """
+    for name, fingerprint in expected.items():
+        path = Path(root) / name
+        if not path.is_file() or hashlib.sha256(path.read_bytes()).hexdigest() != fingerprint:
+            raise AssertionError(f"Recorded result changed or disappeared: {name}")
+    return True
+
+
 def stream_metadata(paths):
     """Read each JSONL row once, retain metadata only, and audit group schemas."""
     rows=[]; profile=[]; source_hash=hashlib.sha256(); missing=Counter(); malformed=[]

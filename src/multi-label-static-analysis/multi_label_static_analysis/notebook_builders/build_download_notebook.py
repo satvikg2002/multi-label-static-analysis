@@ -91,4 +91,5 @@ print('PASS: Win64 train/test feature schema and expected row-count coverage che
 ''','3_download_verify')
 from multi_label_static_analysis.notebook_readability import readable_notebook
 nb.cells=cells
-nb=readable_notebook(nb,kind='download'); out.parent.mkdir(parents=True,exist_ok=True); nbf.write(nb,out); print(out)
+from multi_label_static_analysis.notebook_readability import compact_notebook
+nb=readable_notebook(nb,kind='download'); nb=compact_notebook(nb); out.parent.mkdir(parents=True,exist_ok=True); nbf.write(nb,out); print(out)

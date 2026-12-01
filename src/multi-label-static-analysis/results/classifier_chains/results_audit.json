@@ -1,0 +1,22 @@
+{
+  "passed": true,
+  "chain_configurations": 14,
+  "chain_probability_cohorts_checked": 34,
+  "validation_compute_rows": 68,
+  "holdout_comparison_rows": 156,
+  "holdout_models": 45,
+  "coverage_rows": 70,
+  "prior_logit_configurations": 36,
+  "prior_lightgbm_configurations": 18,
+  "model_training_performed": false,
+  "choices_unchanged": true,
+  "prediction_archives_and_thresholds_unchanged": true,
+  "immutable_files_hash_checked": 43,
+  "control_validation_probability_max_deltas": {
+    "logit": 0.0,
+    "boosted": 0.0
+  },
+  "nonselected_prior_logit_holdout_raw_scores": "not retained by original policy; sealed per-tag and aggregate metrics checked",
+  "different_training_population": "archived original LightGBM used 400000 rows; flagged separately",
+  "excluded_targets": "binary detection and unavailable historical seven-role scores are different tasks"
+}

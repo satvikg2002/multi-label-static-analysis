@@ -1,0 +1,16 @@
+{
+  "selection": "highest free-running validation macro AP per family; converged only",
+  "features": 696,
+  "orders": [
+    "frequency",
+    "reverse",
+    "dependency"
+  ],
+  "training_prefix": "observed fitting labels (teacher forcing)",
+  "stopping_prefix": "recursively predicted validation inputs",
+  "internal_feedback_threshold": 0.5,
+  "output_threshold_calibration": "separate calibration split",
+  "diagnostic_sampling": "row-ID hash; maximum 5000 validation / 12000 test; challenge all",
+  "diagnostics_used_for_selection": false,
+  "serialized_models": 0
+}

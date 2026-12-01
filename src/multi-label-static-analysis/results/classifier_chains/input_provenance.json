@@ -1,0 +1,31 @@
+{
+  "prior_input_hashes": {
+    "search_inputs.npz": "165e66607adf67ff3c9a334150ca722f2e3451f27c11d3fdd0e39849deca00fe",
+    "evaluation_inputs.npz": "a16ea788c42a462a347e9e6f86acd97c17c41edc62a24a9b53402757fc92a142",
+    "input_audit.json": "a784b5881aa0983d770378fcaef160c6b4d1db5835e6b38fdeff69f3a2fbddda"
+  },
+  "input_audit": {
+    "source_sha256": "dbe242c0a67b976abb8b35e35a4a0fdec648e11a3c3451aaa00e313896f52b16",
+    "feature_cache": {
+      "feature_cache_key": "131c7ec34335f46371af9b6efe4f750eccec6ff307bbabb06dcf12f2b8560bf2",
+      "raw_row_checks": 18,
+      "vector_purges": 3
+    },
+    "labels": [
+      "virus",
+      "coinminer",
+      "passwordstealer",
+      "stealer",
+      "downloader",
+      "spyware",
+      "encoder",
+      "selfdel",
+      "backdoor",
+      "gamehack"
+    ],
+    "fitting_rows": 298688,
+    "validation_rows": 38221,
+    "calibration_rows": 36263
+  },
+  "representation": "all 696 shared static inputs; no selection or PCA"
+}
