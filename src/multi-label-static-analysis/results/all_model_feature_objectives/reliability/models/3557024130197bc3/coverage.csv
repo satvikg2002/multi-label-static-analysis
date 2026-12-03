@@ -1,0 +1,5 @@
+configuration,split,available,rows,observed_rows
+feature_objective_study::boosted_chain__correlation_pruned__bce,validation,True,38221,38221
+feature_objective_study::boosted_chain__correlation_pruned__bce,test,True,70195,70195
+feature_objective_study::boosted_chain__correlation_pruned__bce,challenge,True,503,503
+feature_objective_study::boosted_chain__correlation_pruned__bce,challenge_win64,True,109,109

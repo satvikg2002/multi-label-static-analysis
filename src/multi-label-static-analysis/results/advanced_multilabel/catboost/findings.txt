@@ -1,0 +1,8 @@
+catboost: 21 frozen validation candidates. Quality: catboost__standard_all__bce__d6_150, validation AP 0.7341; standalone pipeline 739.0s. Objective changes improve validation AP in 3/6 matched cases. test AP 0.6713 (n=70195, supported tags=10). challenge AP 0.2002 (n=503, supported tags=7). challenge_win64 AP 0.1911 (n=109, supported tags=6).
+
+The ten tags use sigmoid probabilities and retain observed overlap. Missing native tags are weak negatives. Selection uses validation; thresholds use reserved calibration only. Already-inspected held-outs remain exploratory. Timings are single-run measurements; no classifier weights are saved. 
+
+          split     n  micro_f1  macro_average_precision  ap_supported_labels
+           test 70195  0.790130                 0.671258                   10
+      challenge   503  0.008333                 0.200180                    7
+challenge_win64   109  0.027027                 0.191099                    6

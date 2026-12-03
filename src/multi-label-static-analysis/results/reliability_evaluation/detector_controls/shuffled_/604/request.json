@@ -1,0 +1,6 @@
+{
+  "root": "/Users/satvik/Desktop/projects/multi-label-static-analysis",
+  "output": "/Users/satvik/Desktop/projects/multi-label-static-analysis/src/multi-label-static-analysis/results/reliability_evaluation/detector_controls/shuffled_/604",
+  "shuffled": true,
+  "seed": 604
+}

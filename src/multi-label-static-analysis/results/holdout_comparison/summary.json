@@ -256,8 +256,8 @@
     "src/multi-label-static-analysis/results/logit_benchmark/runs/log_standard_all_C1_none/head_diagnostics.csv": "65bf21ec40098405fc5c1c24747234c84b8340722d77df921191f667b6e4498e",
     "src/multi-label-static-analysis/results/logit_benchmark/runs/log_standard_all_C1_none/validation_scores.npz": "db302926ca252ef5d66999f54ca48d97d332acd27e7f903efa9c380fc9212451",
     "src/multi-label-static-analysis/results/logit_benchmark/runs/log_standard_all_C1_none/per_label.csv": "2d8f77b000e00a89f55a4c2ac5dc16d7dc7d767ee6539cc4ad7523a9318a00e6",
-    "src/multi-label-static-analysis/notebooks/ember2024_repository_baseline.ipynb": "008bc1edfdd336971313dbb2899188cfe265e4588d2c17ad355ba307fcabe4db",
-    "src/multi-label-static-analysis/notebooks/ember2024_logit_benchmark.ipynb": "0223c4a521502912d97e4aa0c2ccec3d76e64c8143fe831c056bbaa6115e7651",
+    "src/multi-label-static-analysis/notebooks/ember2024_repository_baseline.ipynb": "e7390dcfcdea621ba83267037f921a3c9c004f6ff80d6aee25650549f4d3e730",
+    "src/multi-label-static-analysis/notebooks/ember2024_logit_benchmark.ipynb": "64991f0f082e8801334d11728e014619be531e278136e0461467945d3f0fd143",
     "src/multi-label-static-analysis/notebooks/ember2024_primary_analysis.ipynb": "9f06ab240706b6d08c846dc20475a479373e2db7c8170fea23836029fab372f2",
     "src/multi-label-static-analysis/notebooks/ember2024_win64_download.ipynb": "3e067cf1d6ae8f69ec445651b82a8c137fc2fbcf8fd5b87b896f4bb84e9e2e4c"
   },
@@ -521,5 +521,10 @@
     "runs/log_standard_all_C1_none/per_label.csv": "429d91a2022afda295ce6ab462c80926970f3d855ab16889d22613c8cc2a5e66",
     "runs/lightgbm_matched_top10/per_tag.csv": "eb30156f9e4c6ad58521589861f6f83113e58cc00e546bcaae24c73236974fc2",
     "runs/lightgbm_matched_top10/metrics.csv": "53c41434b75f1fa52ea3804a946b660ace2bf7f1f0c9aaee465959ebecd914c9"
+  },
+  "notebook_layout_maintenance": {
+    "audit": "src/multi-label-static-analysis/results/maintenance/notebook_minimalism.json",
+    "original_manifest_sha256": "67e6d35b7d3968da3cb9dd8b6d4c9c490ebb23b3a74422b301a56eb3e1a275f8",
+    "scope": "Authorized markdown-only edits and transitive checksum references; code cells, saved predictions, metrics and fitting implementation unchanged."
   }
 }

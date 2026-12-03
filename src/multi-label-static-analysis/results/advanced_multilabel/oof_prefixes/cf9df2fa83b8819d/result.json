@@ -1,0 +1,15 @@
+{
+  "generator_training_wall_s": 43.927325999131426,
+  "generator_training_cpu_s": 42.72436799999999,
+  "generator_preprocessing_wall_s": 42.920508334063925,
+  "generator_preprocessing_cpu_s": 41.501913,
+  "generator_pipeline_wall_s": 88.16391612496227,
+  "generator_pipeline_cpu_s": 85.492049,
+  "generator_all_converged": true,
+  "generator_selector_wall_s": 0.0,
+  "generator_selector_cpu_s": 0.0,
+  "peak_rss_mib": 6252.59375,
+  "completed": true,
+  "eligible_rows": 224016,
+  "training_signature": "d52409f8250eee65d027814817c6a95a741b782724fbd69983fd84ff03ade853"
+}

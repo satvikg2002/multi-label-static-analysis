@@ -1,0 +1,5 @@
+configuration,split,available,rows,observed_rows,reason
+repository_baseline::native42,validation,True,59945,38221,Exact archived identities and label columns verified
+repository_baseline::native42,test,True,119892,70195,Exact archived identities and label columns verified
+repository_baseline::native42,challenge,True,6313,503,Exact archived identities and label columns verified
+repository_baseline::native42,challenge_win64,True,812,109,Exact archived identities and label columns verified

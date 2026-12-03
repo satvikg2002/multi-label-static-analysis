@@ -1,0 +1,5 @@
+configuration,split,available,rows,observed_rows,reason
+logit_benchmark::top_64_C1_balanced,validation,True,38221,38221.0,Exact archived identities and label columns verified
+logit_benchmark::top_64_C1_balanced,test,False,0,,Raw predictions not retained; no fabricated or aggregate-reconstructed subset metrics
+logit_benchmark::top_64_C1_balanced,challenge,False,0,,Raw predictions not retained; no fabricated or aggregate-reconstructed subset metrics
+logit_benchmark::top_64_C1_balanced,challenge_win64,False,0,,Raw predictions not retained; no fabricated or aggregate-reconstructed subset metrics

@@ -1,0 +1,11 @@
+oof_boosted__correlation_pruned__bce__probability oof stage 1: 100 iterations, 15.9s
+oof_boosted__correlation_pruned__bce__probability oof stage 2: 99 iterations, 11.6s
+oof_boosted__correlation_pruned__bce__probability oof stage 3: 38 iterations, 6.4s
+oof_boosted__correlation_pruned__bce__probability oof stage 4: 83 iterations, 10.5s
+oof_boosted__correlation_pruned__bce__probability oof stage 5: 18 iterations, 5.3s
+oof_boosted__correlation_pruned__bce__probability oof stage 6: 99 iterations, 13.8s
+oof_boosted__correlation_pruned__bce__probability oof stage 7: 98 iterations, 9.2s
+oof_boosted__correlation_pruned__bce__probability oof stage 8: 7 iterations, 4.5s
+oof_boosted__correlation_pruned__bce__probability oof stage 9: 100 iterations, 11.7s
+oof_boosted__correlation_pruned__bce__probability oof stage 10: 99 iterations, 10.5s
+PASS: oof_boosted__correlation_pruned__bce__probability: validation AP=0.7505; pipeline=372.3s

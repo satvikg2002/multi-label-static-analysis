@@ -1,0 +1,11 @@
+oof_boosted__standard_all__bce__hard__matched_independent independent stage 1: 100 iterations, 18.0s
+oof_boosted__standard_all__bce__hard__matched_independent independent stage 2: 100 iterations, 12.7s
+oof_boosted__standard_all__bce__hard__matched_independent independent stage 3: 32 iterations, 6.4s
+oof_boosted__standard_all__bce__hard__matched_independent independent stage 4: 74 iterations, 10.1s
+oof_boosted__standard_all__bce__hard__matched_independent independent stage 5: 96 iterations, 13.6s
+oof_boosted__standard_all__bce__hard__matched_independent independent stage 6: 100 iterations, 12.7s
+oof_boosted__standard_all__bce__hard__matched_independent independent stage 7: 94 iterations, 9.8s
+oof_boosted__standard_all__bce__hard__matched_independent independent stage 8: 100 iterations, 9.0s
+oof_boosted__standard_all__bce__hard__matched_independent independent stage 9: 100 iterations, 12.8s
+oof_boosted__standard_all__bce__hard__matched_independent independent stage 10: 100 iterations, 11.2s
+PASS: oof_boosted__standard_all__bce__hard__matched_independent: validation AP=0.7830; pipeline=120.5s

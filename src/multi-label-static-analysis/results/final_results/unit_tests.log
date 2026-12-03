@@ -1,0 +1,173 @@
+test_actual_workers_complete_all_three_families_without_serializing_models (test_advanced_models.AdvancedModelTests.test_actual_workers_complete_all_three_families_without_serializing_models) ... ok
+test_catboost_objectives_handle_categories_and_real_multioutput (test_advanced_models.AdvancedModelTests.test_catboost_objectives_handle_categories_and_real_multioutput) ... ok
+test_forward_prefixes_cannot_use_prediction_targets_or_future_features (test_advanced_models.AdvancedModelTests.test_forward_prefixes_cannot_use_prediction_targets_or_future_features) ... toy teacher stage 1: 5 iterations, 0.0s
+toy teacher stage 2: 6 iterations, 0.0s
+toy teacher stage 1: 6 iterations, 0.0s
+toy teacher stage 2: 7 iterations, 0.0s
+toy teacher stage 1: 7 iterations, 0.0s
+toy teacher stage 2: 7 iterations, 0.0s
+toy teacher stage 1: 5 iterations, 0.0s
+toy teacher stage 2: 6 iterations, 0.0s
+toy teacher stage 1: 6 iterations, 0.0s
+toy teacher stage 2: 7 iterations, 0.0s
+toy teacher stage 1: 2 iterations, 0.0s
+toy teacher stage 2: 6 iterations, 0.0s
+ok
+test_frozen_grid_and_notebooks_cover_all_feature_views (test_advanced_models.AdvancedModelTests.test_frozen_grid_and_notebooks_cover_all_feature_views) ... ok
+test_matched_controls_share_rows_and_only_prefix_inputs_differ (test_advanced_models.AdvancedModelTests.test_matched_controls_share_rows_and_only_prefix_inputs_differ) ... /var/folders/zl/zmrb1qh14_q3gf4qz78pcrdc0000gn/T/tmpebx16o8t/catboost.ipynb
+/var/folders/zl/zmrb1qh14_q3gf4qz78pcrdc0000gn/T/tmpebx16o8t/oof_chains.ipynb
+/var/folders/zl/zmrb1qh14_q3gf4qz78pcrdc0000gn/T/tmpebx16o8t/mlp.ipynb
+matched oof stage 1: 0 iterations, 0.0s
+matched oof stage 2: 0 iterations, 0.0s
+matched teacher stage 1: 0 iterations, 0.0s
+matched teacher stage 2: 0 iterations, 0.0s
+matched independent stage 1: 0 iterations, 0.0s
+matched independent stage 2: 0 iterations, 0.0s
+ok
+test_mlp_objectives_have_correct_gradients_and_repeatable_training (test_advanced_models.AdvancedModelTests.test_mlp_objectives_have_correct_gradients_and_repeatable_training) ... ok
+test_preprocessing_and_native_selectors_use_only_fitting_values (test_advanced_models.AdvancedModelTests.test_preprocessing_and_native_selectors_use_only_fitting_values) ... ok
+test_scalar_metadata_export_handles_numpy_without_patching_stdlib (test_advanced_models.AdvancedModelTests.test_scalar_metadata_export_handles_numpy_without_patching_stdlib) ... ok
+test_timestamp_ties_stay_in_one_prediction_block (test_advanced_models.AdvancedModelTests.test_timestamp_ties_stay_in_one_prediction_block) ... ok
+test_active_fitting_contract_and_small_notebook_cells (test_all_model_study.AllModelStudyTests.test_active_fitting_contract_and_small_notebook_cells) ... ok
+test_complete_primary_factorials_and_exact_reuse (test_all_model_study.AllModelStudyTests.test_complete_primary_factorials_and_exact_reuse) ... ok
+test_selection_excludes_supplementary_and_unconverged_fits (test_all_model_study.AllModelStudyTests.test_selection_excludes_supplementary_and_unconverged_fits) ... PASS: 30 finalists frozen using validation only.
+PASS: 30 finalists frozen using validation only.
+ok
+test_boosted_stopping_receives_only_predicted_prefix (test_classifier_chains.ChainTests.test_boosted_stopping_receives_only_predicted_prefix) ... toy | stage 1: b, 9 iterations, 0.0s
+toy | stage 2: a, 1 iterations, 0.0s
+toy | stage 3: c, 4 iterations, 0.0s
+ok
+test_correction_preserves_source_and_ancestors (test_classifier_chains.ChainTests.test_correction_preserves_source_and_ancestors) ... toy | stage 1: b, 6 iterations, 0.0s
+toy | stage 2: a, 9 iterations, 0.0s
+toy | stage 3: c, 11 iterations, 0.0s
+ok
+test_fixed_output_reconstruction_matches_direct_rollout (test_classifier_chains.ChainTests.test_fixed_output_reconstruction_matches_direct_rollout) ... toy | stage 1: b, 6 iterations, 0.0s
+toy | stage 2: a, 9 iterations, 0.0s
+toy | stage 3: c, 11 iterations, 0.0s
+ok
+test_logit_matches_sklearn_for_both_feedback_modes (test_classifier_chains.ChainTests.test_logit_matches_sklearn_for_both_feedback_modes) ... toy | stage 1: b, 6 iterations, 0.0s
+toy | stage 2: a, 9 iterations, 0.0s
+toy | stage 3: c, 11 iterations, 0.0s
+toy | stage 1: b, 6 iterations, 0.0s
+toy | stage 2: a, 9 iterations, 0.0s
+toy | stage 3: c, 11 iterations, 0.0s
+ok
+test_metric_audit_rejects_changed_scores (test_classifier_chains.ChainTests.test_metric_audit_rejects_changed_scores) ... ok
+test_metrics_use_the_exact_archived_probability_precision (test_classifier_chains.ChainTests.test_metrics_use_the_exact_archived_probability_precision) ... PASS: toy: validation AP=0.5000, F1=0.5000; ordinary 0.0s; diagnostics 0.0s
+ok
+test_order_sampling_selection_and_notebook_contract (test_classifier_chains.ChainTests.test_order_sampling_selection_and_notebook_contract) ... ok
+test_ordinary_worker_scores_invariant_to_heldout_labels (test_classifier_chains.ChainTests.test_ordinary_worker_scores_invariant_to_heldout_labels) ... /var/folders/zl/zmrb1qh14_q3gf4qz78pcrdc0000gn/T/tmp96zmq1v3/chains.ipynb
+toy | stage 1: b, 6 iterations, 0.0s
+toy | stage 2: a, 9 iterations, 0.0s
+toy | stage 3: c, 11 iterations, 0.0s
+PASS: toy: validation AP=0.9417, F1=0.8116; ordinary 0.0s; diagnostics 0.0s
+toy | stage 1: b, 6 iterations, 0.0s
+toy | stage 2: a, 9 iterations, 0.0s
+toy | stage 3: c, 11 iterations, 0.0s
+PASS: toy: validation AP=0.9417, F1=0.8116; ordinary 0.0s; diagnostics 0.0s
+toy | stage 1: b, 8 iterations, 0.0s
+toy | stage 2: a, 1 iterations, 0.0s
+toy | stage 3: c, 6 iterations, 0.0s
+PASS: toy: validation AP=0.8049, F1=0.7838; ordinary 0.0s; diagnostics 0.0s
+toy | stage 1: b, 8 iterations, 0.0s
+toy | stage 2: a, 1 iterations, 0.0s
+toy | stage 3: c, 6 iterations, 0.0s
+PASS: toy: validation AP=0.8049, F1=0.7838; ordinary 0.0s; diagnostics 0.0s
+ok
+test_prefix_effects_count_repairs_and_damage_exactly (test_classifier_chains.ChainTests.test_prefix_effects_count_repairs_and_damage_exactly) ... toy | stage 1: b, 6 iterations, 0.0s
+toy | stage 2: a, 9 iterations, 0.0s
+toy | stage 3: c, 11 iterations, 0.0s
+ok
+test_unsupported_suffix_ap_is_undefined_without_warnings (test_classifier_chains.ChainTests.test_unsupported_suffix_ap_is_undefined_without_warnings) ... toy | stage 1: b, 6 iterations, 0.0s
+toy | stage 2: a, 9 iterations, 0.0s
+toy | stage 3: c, 11 iterations, 0.0s
+ok
+test_blends_are_reproducible_probability_averages (test_feature_objective_study.FeatureObjectiveTests.test_blends_are_reproducible_probability_averages) ... ok
+test_completed_study_rejects_changed_data_before_cache_reuse (test_feature_objective_study.FeatureObjectiveTests.test_completed_study_rejects_changed_data_before_cache_reuse) ... ok
+test_custom_logistic_bce_matches_standard_logistic (test_feature_objective_study.FeatureObjectiveTests.test_custom_logistic_bce_matches_standard_logistic) ... ok
+test_every_architecture_has_full_feature_and_objective_coverage (test_feature_objective_study.FeatureObjectiveTests.test_every_architecture_has_full_feature_and_objective_coverage) ... ok
+test_loss_gradients_and_curvature_match_finite_differences (test_feature_objective_study.FeatureObjectiveTests.test_loss_gradients_and_curvature_match_finite_differences) ... ok
+test_preprocessing_never_fits_heldout_inputs_and_pca_is_continuous (test_feature_objective_study.FeatureObjectiveTests.test_preprocessing_never_fits_heldout_inputs_and_pca_is_continuous) ... PASS: prepared shared__pca_95: 8 columns; 0.0s
+PASS: prepared shared__pca_95: 8 columns; 0.0s
+ok
+test_raw_focal_booster_outputs_are_converted_and_prefix_is_predicted (test_feature_objective_study.FeatureObjectiveTests.test_raw_focal_booster_outputs_are_converted_and_prefix_is_predicted) ... toy | 1/2 a: 10, 0.0s, converged=True
+toy | 2/2 b: 1, 0.0s, converged=True
+ok
+test_commitment_statuses_disclose_untrained_candidates (test_final_results.FinalResultsTests.test_commitment_statuses_disclose_untrained_candidates) ... ok
+test_derived_metrics_preserve_cohort_keys_and_handle_empty_predictions (test_final_results.FinalResultsTests.test_derived_metrics_preserve_cohort_keys_and_handle_empty_predictions) ... ok
+test_duplicate_evaluation_keys_fail_instead_of_multiplying_rows (test_final_results.FinalResultsTests.test_duplicate_evaluation_keys_fail_instead_of_multiplying_rows) ... ok
+test_notebook_has_short_commented_blocks_and_no_training (test_final_results.FinalResultsTests.test_notebook_has_short_commented_blocks_and_no_training) ... ok
+test_representatives_keep_archived_selection_and_native42_separate (test_final_results.FinalResultsTests.test_representatives_keep_archived_selection_and_native42_separate) ... ok
+test_archive_alignment_uses_sha_and_label_names (test_holdout_comparison.HoldoutTests.test_archive_alignment_uses_sha_and_label_names) ... ok
+test_compact_layout_preserves_statement_order_and_outputs (test_holdout_comparison.HoldoutTests.test_compact_layout_preserves_statement_order_and_outputs) ... ok
+test_evaluation_labels_cannot_change_logistic_predictions (test_holdout_comparison.HoldoutTests.test_evaluation_labels_cannot_change_logistic_predictions) ... PASS: done
+PASS: done
+  toy | a: 7 iterations, converged=True
+  toy | b: 5 iterations, converged=True
+toy: AP=0.8943, F1=0.8571, 0.0s, 256MB, converged=2/2
+  toy | a: 7 iterations, converged=True
+  toy | b: 5 iterations, converged=True
+toy: AP=0.3904, F1=0.1026, 0.0s, 256MB, converged=2/2
+ok
+test_every_notebook_has_primary_style_small_blocks (test_holdout_comparison.HoldoutTests.test_every_notebook_has_primary_style_small_blocks) ... ok
+test_calibration_support_and_tie_policy (test_lightgbm_tuning.TuningTests.test_calibration_support_and_tie_policy) ... ok
+test_calibration_ties_choose_the_highest_threshold (test_lightgbm_tuning.TuningTests.test_calibration_ties_choose_the_highest_threshold) ... ok
+test_grid_preserves_repository_reference (test_lightgbm_tuning.TuningTests.test_grid_preserves_repository_reference) ... ok
+test_quality_and_efficiency_are_validation_only (test_lightgbm_tuning.TuningTests.test_quality_and_efficiency_are_validation_only) ... ok
+test_worker_never_fits_evaluation_labels (test_lightgbm_tuning.TuningTests.test_worker_never_fits_evaluation_labels) ... toy | a: 1 rounds
+toy | b: 1 rounds
+toy: validation AP=1.0000, F1=0.7143, 0.0s, 493MiB
+toy | a: 1 rounds
+toy | b: 1 rounds
+toy: validation AP=1.0000, F1=0.7143, 0.0s, 493MiB
+ok
+test_isolated_worker_metrics_and_training_only_pca (test_logit_benchmark.LogitTests.test_isolated_worker_metrics_and_training_only_pca) ...   toy | a: 7 iterations, converged=True
+  toy | b: 6 iterations, converged=True
+toy: AP=1.0000, F1=0.9444, 0.0s, 493MB, converged=2/2
+ok
+test_nonconvergence_cannot_win (test_logit_benchmark.LogitTests.test_nonconvergence_cannot_win) ... ok
+test_notebook_short_contained_and_no_test_scoring (test_logit_benchmark.LogitTests.test_notebook_short_contained_and_no_test_scoring) ... ok
+test_top_tags_use_fit_only_and_preserve_overlap (test_logit_benchmark.LogitTests.test_top_tags_use_fit_only_and_preserve_overlap) ... ok
+test_acquisition_extraction_and_reuse_without_network (test_project.AnalysisTests.test_acquisition_extraction_and_reuse_without_network) ... ok
+test_all_notebooks_keep_the_primary_code_first_style (test_project.AnalysisTests.test_all_notebooks_keep_the_primary_code_first_style) ... ok
+test_anova_matches_scipy (test_project.AnalysisTests.test_anova_matches_scipy) ... ok
+test_baseline_preserved_and_models_absent (test_project.AnalysisTests.test_baseline_preserved_and_models_absent) ... ok
+test_builder_analysis_only_and_overwrite_guard (test_project.AnalysisTests.test_builder_analysis_only_and_overwrite_guard) ... ok
+test_download_builder_has_short_commented_steps (test_project.AnalysisTests.test_download_builder_has_short_commented_steps) ... ok
+test_ingestion_rejects_bad_schema (test_project.AnalysisTests.test_ingestion_rejects_bad_schema) ... ok
+test_later_studies_do_not_hide_modified_or_deleted_recorded_files (test_project.AnalysisTests.test_later_studies_do_not_hide_modified_or_deleted_recorded_files) ... ok
+test_names_match_vector_layout_and_metadata_excluded (test_project.AnalysisTests.test_names_match_vector_layout_and_metadata_excluded) ... ok
+test_old_training_flag_disabled (test_project.AnalysisTests.test_old_training_flag_disabled) ... ok
+test_project_discovery_and_paths (test_project.AnalysisTests.test_project_discovery_and_paths) ... ok
+test_toml_override (test_project.AnalysisTests.test_toml_override) ... ok
+test_absent_positive_support_is_not_a_zero_ap_score (test_reliability.ReliabilityTests.test_absent_positive_support_is_not_a_zero_ap_score) ... ok
+test_annotation_views_do_not_call_missing_annotations_negative_evidence (test_reliability.ReliabilityTests.test_annotation_views_do_not_call_missing_annotations_negative_evidence) ... ok
+test_blends_require_identical_row_identities (test_reliability.ReliabilityTests.test_blends_require_identical_row_identities) ... ok
+test_detector_control_shuffles_only_fitting_labels_and_predicts_validation (test_reliability.ReliabilityTests.test_detector_control_shuffles_only_fitting_labels_and_predicts_validation) ... /var/folders/zl/zmrb1qh14_q3gf4qz78pcrdc0000gn/T/tmpd8n71wpo/logit.ipynb
+PASS: detector control {'seed': 603, 'shuffled': True, 'fit_rows': 40, 'features': 696, 'rounds': 500, 'validation_auc': 0.5833333333333333, 'validation_ap': 0.6565175565175565, 'validation_auc_low': 0.5833333333333334, 'validation_auc_high': 0.5833333333333334, 'max_validation_probability_delta': None, 'training_wall_s': 2.2875028662383556e-05, 'training_cpu_s': 2.3000000000550358e-05, 'worker_wall_s': 0.00729195901658386, 'worker_cpu_s': 0.002383000000000024, 'peak_rss_mib': 581.65625, 'timing_scope': 'Fresh worker; input loading, fitting and validation prediction/diagnostics; no test/challenge prediction; imports before clock excluded', 'source_signature': {'numeric_code_sha256': 'bfff600d7395af20eccdc25742fd68e3489eb1859b164b4845181eb0782e20cb', 'inputs_module_sha256': 'ac9fd8e6a7d389a86c3b6d88617a883473708e13c3e2914da13174ccfd7a694c', 'constants': {'bootstrap_replicates': 200, 'seed': 603}, 'libraries': {'numpy': '2.5.4', 'scipy': '1.18.1', 'scikit-learn': '1.9.1', 'lightgbm': '4.7.0', 'py-tlsh': '5.0.0'}}}
+ok
+test_exhaustive_tlsh_search_matches_official_brute_force (test_reliability.ReliabilityTests.test_exhaustive_tlsh_search_matches_official_brute_force) ... ok
+test_gate_budget_report_reads_the_mode_column_and_preserves_denominators (test_reliability.ReliabilityTests.test_gate_budget_report_reads_the_mode_column_and_preserves_denominators) ... /Users/satvik/Desktop/projects/multi-label-static-analysis/src/multi-label-static-analysis/multi_label_static_analysis/reliability.py:512: Pandas4Warning: The 'lsuffix' and 'rsuffix' keywords in DataFrame.join are deprecated and will be removed in a future version. Use the 'suffixes' keyword instead.
+  budget=direct.join(gated,lsuffix='_direct',rsuffix='_gated')
+ok
+test_gate_false_negatives_survive_a_zero_behavior_threshold (test_reliability.ReliabilityTests.test_gate_false_negatives_survive_a_zero_behavior_threshold) ... ok
+test_model_inventory_and_notebook_cover_all_archived_candidates (test_reliability.ReliabilityTests.test_model_inventory_and_notebook_cover_all_archived_candidates) ... ok
+test_rank_bootstrap_matches_weighted_sklearn_with_ties (test_reliability.ReliabilityTests.test_rank_bootstrap_matches_weighted_sklearn_with_ties) ... ok
+test_repository_win64_projection_subsets_original_row_identities (test_reliability.ReliabilityTests.test_repository_win64_projection_subsets_original_row_identities) ... ok
+test_all_positive_pr_area_is_not_presented_as_discrimination (test_repository_audit.RepositoryAuditTests.test_all_positive_pr_area_is_not_presented_as_discrimination) ... ok
+test_chain_report_uses_fixed_outputs_from_saved_predictions (test_repository_audit.RepositoryAuditTests.test_chain_report_uses_fixed_outputs_from_saved_predictions) ... ok
+test_no_predictions_follow_explicit_zero_division_policy (test_repository_audit.RepositoryAuditTests.test_no_predictions_follow_explicit_zero_division_policy) ... ok
+test_superseded_notebooks_are_merged_and_archived_exactly (test_repository_audit.RepositoryAuditTests.test_superseded_notebooks_are_merged_and_archived_exactly) ... ok
+test_zero_threshold_cannot_override_rejected_detector (test_repository_audit.RepositoryAuditTests.test_zero_threshold_cannot_override_rejected_detector) ... ok
+test_builder_short_cells_and_pinned_configurations (test_repository_baseline.RepositoryBaselineTests.test_builder_short_cells_and_pinned_configurations) ... ok
+test_calibration_ties_and_single_class_metrics (test_repository_baseline.RepositoryBaselineTests.test_calibration_ties_and_single_class_metrics) ... ok
+test_multilabel_reports_unsupported_auc_explicitly (test_repository_baseline.RepositoryBaselineTests.test_multilabel_reports_unsupported_auc_explicitly) ... ok
+test_ovr_scores_and_rare_validation_fallback (test_repository_baseline.RepositoryBaselineTests.test_ovr_scores_and_rare_validation_fallback) ... [1/2] signal: 1 rounds, 0.0s
+[2/2] rare: 8 rounds, 0.0s
+ok
+test_vocabulary_never_learns_heldout_tags (test_repository_baseline.RepositoryBaselineTests.test_vocabulary_never_learns_heldout_tags) ... ok
+
+----------------------------------------------------------------------
+Ran 79 tests in 14.718s
+
+OK

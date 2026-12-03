@@ -36,16 +36,7 @@ def build(output=None):
         cell.metadata.update(stage=stage, title=title, stage_end=False)
         cells.append(cell)
 
-    md(
-        """# EMBER2024 repository baselines: binary and multi-label
-
-Run cells in order after the primary-analysis notebook. This experiment fits the repository's LightGBM detector and native behavior-tag OvR heads. It uses **all 696 shared inputs**, without scaling, feature selection or PCA. Estimators stay in memory; scores, diagnostics and plots are saved separately from previous results."""
-    )
-    md(
-        """## 1. Scope and reproducibility
-
-Sources: pinned [model implementation](https://github.com/FutureComputing4AI/EMBER2024/blob/0ef753e81d98bf209f71b03cd331dfc190b5b54d/src/thrember/model.py) and [example configurations](https://github.com/FutureComputing4AI/EMBER2024/tree/0ef753e81d98bf209f71b03cd331dfc190b5b54d/examples). This is a **local adaptation**, using Win64 fitting data, shared features and chronological validation. Upstream uses 2,568 PE inputs and random stratified validation. Results therefore do not reproduce the paper's full benchmark."""
-    )
+    md('# EMBER2024 repository baselines: binary and multi-label\n\nRun the pinned binary and native-tag baselines on the existing Win64 inputs. Keep models in memory. Compare both annotation views; held-out cohorts were already inspected.')
     code(
         "1_scope",
         "Import the baseline tools",
@@ -90,11 +81,7 @@ print('Source files:', len(sources), '| Upstream revision:', provenance['revisio
 print('PASS: upstream configurations verified; previous reports protected.')
 """,
     )
-    md(
-        """## 2. Ingestion and chronological partitions
-
-Re-read every local JSONL record and hash its contents. Reconstruct the primary notebook's row order: SHA deduplication, first 40 training weeks for fitting, next six for validation, final six for calibration, then official test. Exact TLSH matches are purged across partitions. The challenge cohort is separate and contains multiple formats."""
-    )
+    md('## 2. Ingestion and chronological partitions\n\nStream source metadata, verify identities and reconstruct chronological fitting, validation and calibration periods. Keep challenge formats separate.')
     code(
         "2_ingestion",
         "Read and validate the raw metadata",
@@ -120,11 +107,7 @@ population.to_csv(REPORT / 'canonical_population.csv')
 print('PASS: ingestion and chronological identity controls passed.')
 """,
     )
-    md(
-        """## 3. Inputs and native multi-label targets
-
-Verify the 696-column thrember cache against the new source hash and independently regenerated raw rows; purge identical vectors across partitions. LightGBM accepts raw counts, frequencies and missing values, so no normalization is fitted. Freeze behavior tags with at least ten fitting positives. These native tags differ from the proposal's seven mapped roles."""
-    )
+    md('## 3. Inputs and native multi-label targets\n\nVerify the 696-input cache and fitting-derived native vocabulary. Preserve annotation masks; absent individual tags remain weak negatives.')
     code(
         "3_inputs",
         "Verify vector alignment and exact-vector controls",
@@ -160,11 +143,7 @@ display(coverage)
 print('PASS: all inputs retained; native tag vocabulary fixed before training.')
 """,
     )
-    md(
-        """## 4. Binary baseline
-
-Train the pinned 500-round, 64-leaf LightGBM detector once. The validation window is diagnostic; binary training does not stop early or search configurations. Only categorical indices 2–6 exist in this representation; upstream PE-only indices 701–702 are omitted. Four CPU threads bound resource use. Calibration and test labels never enter training."""
-    )
+    md('## 4. Binary baseline\n\nTrain the repository detector for 500 rounds using its pinned configuration. Validation is diagnostic; fitting time and memory are measured.')
     code(
         "4_binary",
         "Fit the repository detector configuration",
@@ -192,11 +171,7 @@ print(f'Binary fit time: {binary_seconds:.1f} seconds')
 print('PASS: 500-round detector fitted; finite held-out scores generated.')
 """,
     )
-    md(
-        """## 5. Native behavior OvR baseline
-
-Fit one binary LightGBM per supported behavior tag: up to 100 rounds, 64 leaves, minimum leaf size ten, and ten-round validation-AUC patience. If a rare tag has no validation positives, use all 100 rounds and record the exception. As upstream, empty behavior lists encode zeros; these are incomplete annotations, not verified absence."""
-    )
+    md('## 5. Native behavior OvR baseline\n\nFit independent native-tag LightGBM heads with the repository settings. Record stopping rounds, training cost and unsupported labels.')
     code(
         "5_multilabel",
         "Fit and score the independent behavior heads",
@@ -209,11 +184,7 @@ display(training)
 print('PASS: all native behavior heads trained; validation exceptions recorded.')
 """,
     )
-    md(
-        """## 6. Freeze thresholds and inspect validation
-
-The repository-style baseline uses probability **0.5**. Also select a binary threshold allowing at most 1% false positives on calibration benigns; tie handling is conservative. Behavior thresholds remain 0.5. Validation and calibration scores are development diagnostics. There is no feature/configuration search or refitting after inspecting held-out performance."""
-    )
+    md('## 6. Freeze thresholds and inspect validation\n\nFreeze the detector threshold using reserved calibration benigns. Retain behavior thresholds at 0.5; inspect validation without changing the grid.')
     code(
         "6_thresholds",
         "Select and freeze the optional detector operating point",
@@ -241,11 +212,7 @@ display(pd.DataFrame([validation_behavior]))
 print('PASS: thresholds frozen using development data; no test optimization.')
 """,
     )
-    md(
-        """## 7. Evaluate the held-out cohorts
-
-Report detector discrimination, recall, false positives and confusion counts. Multi-label reports compare direct OvR with detector-gated variants at fixed thresholds. Show all-row closed-world scoring and a sensitivity view excluding unannotated malware. Neither view resolves missing individual tags. Earlier experiments already inspected these cohorts, so they are not a newly blind external evaluation."""
-    )
+    md('## 7. Evaluate the held-out cohorts\n\nScore frozen models under both annotation views. Report supported-label counts, per-format challenge detection and detector-gated alternatives.')
     code(
         "7_evaluation",
         "Evaluate binary detection without inventing single-class AUC",
@@ -294,11 +261,7 @@ display(behavior_table.query("split == 'test'"))
 print('PASS: detector, direct OvR and gated metrics saved with annotation limits.')
 """,
     )
-    md(
-        """## 8. Visualize, save and verify
-
-ROC/precision-recall plots use the official Win64 test cohort. Per-tag plots include fitting and test support to expose rare-label instability. Saved row-aligned scores permit later paired comparisons without retaining models. The historical mixed-format score table is preserved separately and should not be directly ranked against this Win64-only experiment."""
-    )
+    md('## 8. Visualize, save and verify\n\nSave probabilities, metrics, provenance and plots. Verify earlier scores remain intact; no predictive weights are serialized.')
     code(
         "8_outputs",
         "Plot detector discrimination and validation history",

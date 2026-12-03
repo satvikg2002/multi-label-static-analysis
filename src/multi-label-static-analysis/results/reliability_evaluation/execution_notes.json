@@ -1,0 +1,17 @@
+{
+  "completed": true,
+  "final_unit_tests": 66,
+  "reporting_refresh": "Original stages 1\u20136 and actual control-fitting outputs retained exactly; stages 7\u20139 refreshed from completed score caches in a fresh kernel, with no model refitting or bootstrap replay.",
+  "reporting_fix": "Replaced ambiguous DataFrame.mode attribute access with explicit column indexing. Numeric evaluation implementation and results unchanged.",
+  "cohort_completion": "Derived baseline Win64 predictions from its existing full-challenge archive using exact row identities; reevaluated only native-42 and top-ten reference views. Existing per-tag records preserved exactly. See coverage_completion.json.",
+  "timing": "Archived training/component costs and new cached evaluation costs reported separately; original scopes/populations retained. No cached operation is advertised as end-to-end inference latency.",
+  "limitations": [
+    "Incomplete behavior annotation means weak-label agreement, not verified behavioral absence.",
+    "Latest scan timestamps cannot establish earliest annotation availability.",
+    "Previously inspected test/challenge cohorts remain exploratory.",
+    "Conditional bootstrap intervals on shuffled-label fitted models do not form a calibrated permutation test.",
+    "Some historical candidates lack raw held-out archives; no subset scores fabricated."
+  ],
+  "preservation": "Earlier results, notebooks, label vocabularies, row identities and original training signatures remain unchanged.",
+  "predictive_weights_saved": false
+}

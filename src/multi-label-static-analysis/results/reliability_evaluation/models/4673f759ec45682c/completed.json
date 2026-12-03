@@ -1,0 +1,9 @@
+{
+  "configuration": "repository_baseline::native42",
+  "evaluation_wall_s": 16.583025665953755,
+  "evaluation_cpu_s": 16.553236000000002,
+  "peak_process_rss_mib": 793.703125,
+  "timing_scope": "Cached-score evaluation and bootstrap; shared process RSS highwater; not training or measured end-to-end inference",
+  "component_cost_scope": "Same archived 42-head fit; top-ten projection is not a separate trained model",
+  "original_cost": {}
+}

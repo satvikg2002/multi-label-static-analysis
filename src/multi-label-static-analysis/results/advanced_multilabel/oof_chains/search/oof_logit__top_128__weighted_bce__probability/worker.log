@@ -1,0 +1,11 @@
+oof_logit__top_128__weighted_bce__probability oof stage 1: 39 iterations, 0.5s
+oof_logit__top_128__weighted_bce__probability oof stage 2: 41 iterations, 0.4s
+oof_logit__top_128__weighted_bce__probability oof stage 3: 35 iterations, 0.3s
+oof_logit__top_128__weighted_bce__probability oof stage 4: 33 iterations, 0.3s
+oof_logit__top_128__weighted_bce__probability oof stage 5: 54 iterations, 0.5s
+oof_logit__top_128__weighted_bce__probability oof stage 6: 99 iterations, 0.9s
+oof_logit__top_128__weighted_bce__probability oof stage 7: 15 iterations, 0.2s
+oof_logit__top_128__weighted_bce__probability oof stage 8: 32 iterations, 0.3s
+oof_logit__top_128__weighted_bce__probability oof stage 9: 33 iterations, 0.4s
+oof_logit__top_128__weighted_bce__probability oof stage 10: 32 iterations, 0.4s
+PASS: oof_logit__top_128__weighted_bce__probability: validation AP=0.4743; pipeline=125.2s

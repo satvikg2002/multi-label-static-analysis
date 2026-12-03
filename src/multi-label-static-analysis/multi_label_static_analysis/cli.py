@@ -62,8 +62,100 @@ def main(argv=None):
     commands.add_parser('download-win64',help='Run the existing pinned data acquisition notebook')
     build=commands.add_parser('build',help='Generate a fresh analysis notebook')
     build.add_argument('--output',type=Path); build.add_argument('--force',action='store_true')
+    # New families share one measured workflow and keep separate notebooks.
+    for family in ['catboost','oof-chains','mlp','advanced-models']:
+        advanced=commands.add_parser('run-'+family,help='Execute the new '+family+' study')
+        advanced.add_argument('--interactive',action='store_true')
+        advanced.add_argument('--timeout',type=int,default=14400)
+        commands.add_parser('verify-'+family,help='Audit saved '+family+' results')
+        if family!='advanced-models':
+            generate=commands.add_parser('build-'+family,help='Generate the '+family+' notebook')
+            generate.add_argument('--output',type=Path)
+            generate.add_argument('--force',action='store_true')
+    reliability=commands.add_parser('run-reliability',help='Run shared label, leakage and end-to-end evaluation of archived models')
+    reliability.add_argument('--interactive',action='store_true')
+    reliability.add_argument('--timeout',type=int,default=14400)
+    commands.add_parser('verify-reliability',help='Verify shared reliability reports and preservation')
+    reliability_build=commands.add_parser('build-reliability',help='Generate the minimal shared reliability notebook')
+    reliability_build.add_argument('--output',type=Path)
+    reliability_build.add_argument('--force',action='store_true')
+    final=commands.add_parser('run-final-results',help='Run the read-only final results and project synthesis notebook')
+    final.add_argument('--interactive',action='store_true')
+    final.add_argument('--timeout',type=int,default=7200)
+    commands.add_parser('verify-final-results',help='Verify final synthesis coverage, arithmetic and preservation')
+    final_build=commands.add_parser('build-final-results',help='Generate the final results notebook')
+    final_build.add_argument('--output',type=Path)
+    final_build.add_argument('--force',action='store_true')
+    for name in ['all-model-features','all-model-reliability','all-model-holdouts']:
+        run=commands.add_parser('run-'+name,help='Run the completed-grid all-model '+name+' notebook')
+        run.add_argument('--interactive',action='store_true')
+        run.add_argument('--timeout',type=int,default=86400 if name=='all-model-features' else 7200)
+        commands.add_parser('verify-'+name,help='Verify the completed all-model extension')
+        generate=commands.add_parser('build-'+name,help='Generate the all-model notebook')
+        generate.add_argument('--output',type=Path);generate.add_argument('--force',action='store_true')
+    commands.add_parser('audit-repository',help='Audit source relevance and replay saved experimental predictions without fitting')
     args=parser.parse_args(argv); paths=project_paths(args.project_dir)
-    if args.command in {'run','run-baseline','run-logit','run-holdouts','run-lgbm-tuning','run-chains','run-feature-objectives'}:
+    if args.command=='audit-repository':
+        from .repository_audit import run
+        run(paths)
+        return
+    action,_,target=args.command.partition('-')
+    aliases={'feature-objectives':'all-model-features','holdouts':'all-model-holdouts','reliability':'all-model-reliability'}
+    if target in aliases:
+        target=aliases[target];args.command=action+'-'+target
+    if target in {'all-model-features','all-model-reliability','all-model-holdouts'}:
+        from .all_model_study import NOTEBOOK
+        from .all_model_evaluation import verify
+        from .notebook_builders.build_all_model_study import build as feature_build
+        from .notebook_builders.build_all_model_reports import build as report_build,NOTEBOOKS
+        kind='reliability' if target=='all-model-reliability' else 'holdouts'
+        name=NOTEBOOK if target=='all-model-features' else NOTEBOOKS[kind]
+        output=(paths.root/args.output).resolve() if action=='build' and args.output else paths.project/'notebooks'/name
+        if action=='verify':verify(paths)
+        else:
+            if action=='build' and output.exists() and not args.force:parser.error('Output exists; choose --output or use --force.')
+            if action=='build' or not output.exists():
+                if target=='all-model-features':feature_build(output)
+                else:report_build(kind,output)
+            if action=='run':
+                if args.timeout<=0:parser.error('--timeout must be positive')
+                from .workflow import run_notebook
+                run_notebook(replace(paths,notebook=output,reports=paths.project/'results/all_model_feature_objectives/notebook_views'),interactive=args.interactive,timeout=args.timeout,require_data=False)
+        return
+    if target=='final-results':
+        from .final_results import NOTEBOOK,verify
+        from .notebook_builders.build_final_results import build as build_final
+        output=(paths.root/args.output).resolve() if action=='build' and args.output else paths.project/'notebooks'/NOTEBOOK
+        if action=='verify':verify(paths)
+        elif action=='build':
+            if output.exists() and not args.force:parser.error('Output exists; choose --output or use --force.')
+            build_final(output)
+        else:
+            if args.timeout<=0:parser.error('--timeout must be positive')
+            if not output.exists():build_final(output)
+            from .workflow import run_notebook
+            run_notebook(replace(paths,notebook=output,reports=paths.project/'results/final_results'),interactive=args.interactive,timeout=args.timeout,require_data=False)
+        return
+    if target in {'catboost','oof-chains','mlp','advanced-models'}:
+        from .advanced_models import NOTEBOOKS,verify
+        families=['catboost','mlp','oof_chains'] if target=='advanced-models' else [target.replace('-','_')]
+        if action=='verify':
+            for family in families:verify(paths,family)
+        else:
+            from .notebook_builders.build_advanced_models import build as build_advanced
+            from .workflow import run_notebook
+            for family in families:
+                output=(paths.root/args.output).resolve() if action=='build' and args.output else paths.project/'notebooks'/NOTEBOOKS[family]
+                if action=='build':
+                    if output.exists() and not args.force:parser.error('Output exists; choose --output or use --force.')
+                    build_advanced(family,output)
+                else:
+                    if args.timeout<=0:parser.error('--timeout must be positive')
+                    if not output.exists():build_advanced(family,output)
+                    run_notebook(replace(paths,notebook=output,reports=paths.project/'results/advanced_multilabel'/family),
+                        interactive=args.interactive,timeout=args.timeout)
+        return
+    if args.command in {'run','run-baseline','run-logit','run-lgbm-tuning','run-chains'}:
         if args.timeout<=0: parser.error('--timeout must be positive')
         from .workflow import run_notebook
         execution_paths=paths
@@ -73,14 +165,10 @@ def main(argv=None):
                 reports=paths.project/'results/repository_baseline')
         if args.command=='run-logit':
             execution_paths=replace(paths,notebook=paths.project/'notebooks/ember2024_logit_benchmark.ipynb',reports=paths.project/'results/logit_benchmark')
-        if args.command=='run-holdouts':
-            execution_paths=replace(paths,notebook=paths.project/'notebooks/ember2024_holdout_comparison.ipynb',reports=paths.project/'results/holdout_comparison')
         if args.command=='run-lgbm-tuning':
             execution_paths=replace(paths,notebook=paths.project/'notebooks/ember2024_lightgbm_tuning.ipynb',reports=paths.project/'results/lightgbm_tuning')
         if args.command=='run-chains':
             execution_paths=replace(paths,notebook=paths.project/'notebooks/ember2024_classifier_chains.ipynb',reports=paths.project/'results/classifier_chains')
-        if args.command=='run-feature-objectives':
-            execution_paths=replace(paths,notebook=paths.project/'notebooks/ember2024_feature_objective_study.ipynb',reports=paths.project/'results/feature_objective_study')
         run_notebook(execution_paths,interactive=args.interactive,timeout=args.timeout)
     elif args.command=='verify':
         from .workflow import verify_outputs
@@ -89,18 +177,12 @@ def main(argv=None):
         from .workflow import baseline_scores
         print('Historical reference only. Previous trained models have been removed.')
         print(baseline_scores(paths).to_string(index=False))
-    elif args.command=='verify-feature-objectives':
-        from .feature_objective_study import verify
-        verify(paths)
     elif args.command=='verify-chains':
         from .classifier_chains import verify_chains
         verify_chains(paths)
     elif args.command=='verify-lgbm-tuning':
         from .lightgbm_tuning import verify_tuning
         verify_tuning(paths)
-    elif args.command=='verify-holdouts':
-        from .holdout_comparison import verify_holdouts
-        verify_holdouts(paths)
     elif args.command=='verify-logit':
         from .logit_benchmark import verify_logit
         verify_logit(paths)
@@ -118,8 +200,6 @@ def main(argv=None):
             else:
                 default_output=paths.project/'notebooks/ember2024_repository_baseline.ipynb' if args.command=='build-baseline' else paths.notebook
                 if args.command=='build-logit': default_output=paths.project/'notebooks/ember2024_logit_benchmark.ipynb'
-                if args.command=='build-holdouts': default_output=paths.project/'notebooks/ember2024_holdout_comparison.ipynb'
-                if args.command=='build-feature-objectives': default_output=paths.project/'notebooks/ember2024_feature_objective_study.ipynb'
                 if args.command=='build-chains': default_output=paths.project/'notebooks/ember2024_classifier_chains.ipynb'
                 if args.command=='build-lgbm-tuning': default_output=paths.project/'notebooks/ember2024_lightgbm_tuning.ipynb'
                 output=(paths.root/args.output).resolve() if args.output else default_output
@@ -128,8 +208,6 @@ def main(argv=None):
                 if args.force: sys.argv.append('--force')
                 module='build_repository_baseline' if args.command=='build-baseline' else 'build_analysis_notebook'
                 if args.command=='build-logit': module='build_logit_notebook'
-                if args.command=='build-holdouts': module='build_holdout_notebook'
-                if args.command=='build-feature-objectives': module='build_feature_objective_study'
                 if args.command=='build-chains': module='build_classifier_chains'
                 if args.command=='build-lgbm-tuning': module='build_lightgbm_tuning'
                 runpy.run_module('multi_label_static_analysis.notebook_builders.'+module,run_name='__main__')

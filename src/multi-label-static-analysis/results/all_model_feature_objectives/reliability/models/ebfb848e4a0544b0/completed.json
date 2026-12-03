@@ -1,0 +1,23 @@
+{
+  "configuration": "all_model_feature_objectives::logit_independent__correlation_pruned__focal",
+  "source_sha256": "311cdd4efff63fce9b77e44e44cd7abc4e0c9241272ceef9f9b028afb8706664",
+  "reliability_implementation": {
+    "numeric_code_sha256": "bfff600d7395af20eccdc25742fd68e3489eb1859b164b4845181eb0782e20cb",
+    "inputs_module_sha256": "ac9fd8e6a7d389a86c3b6d88617a883473708e13c3e2914da13174ccfd7a694c",
+    "constants": {
+      "bootstrap_replicates": 200,
+      "seed": 603
+    },
+    "libraries": {
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "lightgbm": "4.7.0",
+      "py-tlsh": "5.0.0"
+    }
+  },
+  "evaluation_wall_s": 1.1702694590203464,
+  "evaluation_cpu_s": 1.165969000000004,
+  "peak_process_rss_mib": 704.5625,
+  "timing_scope": "Cached-score reliability evaluation and bootstrap; shared-process RSS highwater; not fitting or end-to-end latency"
+}

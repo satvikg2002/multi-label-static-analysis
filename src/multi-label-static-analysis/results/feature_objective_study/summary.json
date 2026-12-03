@@ -4,11 +4,11 @@
   "serialized_models": 0,
   "holdouts_used_for_selection": false,
   "protected_file_hashes": {
-    "src/multi-label-static-analysis/notebooks/ember2024_repository_baseline.ipynb": "008bc1edfdd336971313dbb2899188cfe265e4588d2c17ad355ba307fcabe4db",
-    "src/multi-label-static-analysis/notebooks/ember2024_lightgbm_tuning.ipynb": "0497471fc60fb7f558ec4b8b2de248a4fe0a629cdf90966b9f44d535a53511b4",
-    "src/multi-label-static-analysis/notebooks/ember2024_logit_benchmark.ipynb": "0223c4a521502912d97e4aa0c2ccec3d76e64c8143fe831c056bbaa6115e7651",
-    "src/multi-label-static-analysis/notebooks/ember2024_classifier_chains.ipynb": "7d84e1f97d356de853bd741b5cf813d52234cf309c69c7ba5b61c5fa60509804",
-    "src/multi-label-static-analysis/notebooks/ember2024_holdout_comparison.ipynb": "89d8e4c524482e97bd7b19ea062dca50ada342eb4e8dcd03772f9ea2409b4e40",
+    "src/multi-label-static-analysis/notebooks/ember2024_repository_baseline.ipynb": "e7390dcfcdea621ba83267037f921a3c9c004f6ff80d6aee25650549f4d3e730",
+    "src/multi-label-static-analysis/notebooks/ember2024_lightgbm_tuning.ipynb": "cba3378040b0638e64f1ca04b81a5585f27a6a945c8a152cfd74c961865ef5af",
+    "src/multi-label-static-analysis/notebooks/ember2024_logit_benchmark.ipynb": "64991f0f082e8801334d11728e014619be531e278136e0461467945d3f0fd143",
+    "src/multi-label-static-analysis/notebooks/ember2024_classifier_chains.ipynb": "f2cdde082fe97692e49c49a1e71e98e18dc593ea5fa1388d67bd58656a92fe18",
+    "src/multi-label-static-analysis/notebooks/records/ember2024_holdout_comparison.json": "9e0381cc5e48e41a7913d447ba2377769363b5ffdbdf533e0ef79150409a48da",
     "src/multi-label-static-analysis/notebooks/ember2024_primary_analysis.ipynb": "9f06ab240706b6d08c846dc20475a479373e2db7c8170fea23836029fab372f2",
     "src/multi-label-static-analysis/notebooks/ember2024_win64_download.ipynb": "3e067cf1d6ae8f69ec445651b82a8c137fc2fbcf8fd5b87b896f4bb84e9e2e4c",
     "src/multi-label-static-analysis/results/logit_benchmark/summary.json": "c35f5b5220bfa2c061ebbbf3653f287536747ac700236df5954055338aab9679",
@@ -21,7 +21,7 @@
     "src/multi-label-static-analysis/results/logit_benchmark/training_compute.png": "08cd298b11452971f0fbdcad7725f2ecf315e94e429e252894eb348330b7049a",
     "src/multi-label-static-analysis/results/logit_benchmark/environment.json": "84a15e39ad697fa5aa820afbe614fc908876e1af185076216be3b413f51f3498",
     "src/multi-label-static-analysis/results/logit_benchmark/input_audit.json": "791c5de5c0ed0fb1ccb42be429eeea7495c85c3429cf4b25bbecffbbb93206f5",
-    "src/multi-label-static-analysis/results/classifier_chains/summary.json": "a1740a8242736eb7388ec59a0c5a5871f4ae2c07da35061ec5501815cf6fb6e9",
+    "src/multi-label-static-analysis/results/classifier_chains/summary.json": "d4f956c6a4198f8c2191a073350e1dd62aa03f012e4ef979320fa5e9702a4ad3",
     "src/multi-label-static-analysis/results/classifier_chains/logit_validation_benchmark.csv": "08638f2158844a2a644ff47ea7ae1317f30a5de9f805906dcc965a637dd5ffb5",
     "src/multi-label-static-analysis/results/classifier_chains/validation_benchmark.csv": "ac4aace71d02a6c79446971f46e81a9953493840c675311a5f6289b4ef169146",
     "src/multi-label-static-analysis/results/classifier_chains/comparison_metrics.csv": "95f1510d361d29b78c58006b1659a969f6281afb864afc867c908756e73eaa71",
@@ -53,7 +53,7 @@
     "src/multi-label-static-analysis/results/classifier_chains/search_inputs.npz": "165e66607adf67ff3c9a334150ca722f2e3451f27c11d3fdd0e39849deca00fe",
     "src/multi-label-static-analysis/results/classifier_chains/boosted_validation_benchmark.csv": "b39aebb5d753a43bc470cce610a76d1a358111f51b932699b04c684eac4ddb26",
     "src/multi-label-static-analysis/results/classifier_chains/validation_precision_corrections.csv": "d240437bbf7fb1045d4237c238b7bfaf2aa61eacb4b56c158042d411a6ff2e31",
-    "src/multi-label-static-analysis/results/holdout_comparison/summary.json": "67e6d35b7d3968da3cb9dd8b6d4c9c490ebb23b3a74422b301a56eb3e1a275f8",
+    "src/multi-label-static-analysis/results/holdout_comparison/summary.json": "c63d598d554693114d87e4daedfddcf5e26250b71852a6313fb7335793eb8fc0",
     "src/multi-label-static-analysis/results/holdout_comparison/cohort_coverage.csv": "a805d5f4d688522f1eef171c1a5b25b47720b75e72334c23d404f9bd69c37942",
     "src/multi-label-static-analysis/results/holdout_comparison/refit_inputs.npz": "595f4fd4614bc0fe2de77334567e91693a3dc839ee97f7b84e6a0a00a2690bd2",
     "src/multi-label-static-analysis/results/holdout_comparison/matched_lightgbm_scores.npz": "7f8e7b333c9aa3030ecff203f69faa4eb92bdb34e5afe445dfe87dc80f535b1c",
@@ -91,7 +91,7 @@
     "src/multi-label-static-analysis/results/primary_analysis/fitting_feature_statistics.csv": "d9c8076733e034d66ba2a04f9d75203b4ffae0810613f0c73ec8d971edcb5328",
     "src/multi-label-static-analysis/results/primary_analysis/feature_selection_ranking.csv": "79b695e9e0b8ed32d563523bc1e6cbf78200a51d06ed562ee9aacb5672258785",
     "src/multi-label-static-analysis/results/primary_analysis/label_support.csv": "573040a216e3443ccc749e4e308794b9c9200bb31f2d93faa140afbda2dbbfc8",
-    "src/multi-label-static-analysis/results/lightgbm_tuning/summary.json": "1efdab14367f3bca65a3817438bdb58b472aed2937ed50025ce2ed7282f81c04",
+    "src/multi-label-static-analysis/results/lightgbm_tuning/summary.json": "a53a07cbc1163b4ebfdd28a1f9aa5131aa2c90d74382ee00dacdfe2598f27248",
     "src/multi-label-static-analysis/results/lightgbm_tuning/validation_benchmark.csv": "474f75716bf9977ca11f988f0e86a51b25d35d10c7df0aa60708e5671696999b",
     "src/multi-label-static-analysis/results/lightgbm_tuning/finalist_holdout_metrics.csv": "84eb0eb29807d86f4c4d2ba19175c8def535219ee72d63c71cfb73b802b36f35",
     "src/multi-label-static-analysis/results/lightgbm_tuning/population.csv": "976f861e4126ff9a704141beac6c6faf91a59bfb1be46654990712dd3463c08c",
@@ -1577,5 +1577,10 @@
     "finalists/logit_chain__log_standard_all__bce/challenge_win64_diagnostic_scores.npz": "d7ffe72b304d7b9d87f97b577a069291df845a3ba579677c08d50c17ef055bb8",
     "finalists/logit_chain__log_standard_all__bce/challenge_single_label_cascades.csv": "8ee6f4a20580cfb05ad74875f3023a432b1477a74215c9e0cb99a19f25e1aff9",
     "finalists/logit_chain__log_standard_all__bce/test_single_label_cascades.csv": "3edc0237f8da9e8d068b4aa5b01c0dcbbf643e6fb845f958fa6ac193b53c2b71"
+  },
+  "notebook_layout_maintenance": {
+    "audit": "src/multi-label-static-analysis/results/maintenance/notebook_minimalism.json",
+    "original_manifest_sha256": "bfcc4308d7ba1967b113ae75dbeec95810a675a1be859becec3145efb60f1bbb",
+    "scope": "Authorized markdown-only edits and transitive checksum references; code cells, saved predictions, metrics and fitting implementation unchanged."
   }
 }

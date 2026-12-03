@@ -34,9 +34,9 @@
   "serialized_models": 0,
   "holdouts_used_for_selection": false,
   "protected_file_hashes": {
-    "src/multi-label-static-analysis/notebooks/ember2024_repository_baseline.ipynb": "008bc1edfdd336971313dbb2899188cfe265e4588d2c17ad355ba307fcabe4db",
-    "src/multi-label-static-analysis/notebooks/ember2024_logit_benchmark.ipynb": "0223c4a521502912d97e4aa0c2ccec3d76e64c8143fe831c056bbaa6115e7651",
-    "src/multi-label-static-analysis/notebooks/ember2024_holdout_comparison.ipynb": "89d8e4c524482e97bd7b19ea062dca50ada342eb4e8dcd03772f9ea2409b4e40",
+    "src/multi-label-static-analysis/notebooks/ember2024_repository_baseline.ipynb": "e7390dcfcdea621ba83267037f921a3c9c004f6ff80d6aee25650549f4d3e730",
+    "src/multi-label-static-analysis/notebooks/ember2024_logit_benchmark.ipynb": "64991f0f082e8801334d11728e014619be531e278136e0461467945d3f0fd143",
+    "src/multi-label-static-analysis/notebooks/records/ember2024_holdout_comparison.json": "9e0381cc5e48e41a7913d447ba2377769363b5ffdbdf533e0ef79150409a48da",
     "src/multi-label-static-analysis/notebooks/ember2024_primary_analysis.ipynb": "9f06ab240706b6d08c846dc20475a479373e2db7c8170fea23836029fab372f2",
     "src/multi-label-static-analysis/notebooks/ember2024_win64_download.ipynb": "3e067cf1d6ae8f69ec445651b82a8c137fc2fbcf8fd5b87b896f4bb84e9e2e4c",
     "src/multi-label-static-analysis/results/logit_benchmark/summary.json": "c35f5b5220bfa2c061ebbbf3653f287536747ac700236df5954055338aab9679",
@@ -49,7 +49,7 @@
     "src/multi-label-static-analysis/results/logit_benchmark/training_compute.png": "08cd298b11452971f0fbdcad7725f2ecf315e94e429e252894eb348330b7049a",
     "src/multi-label-static-analysis/results/logit_benchmark/environment.json": "84a15e39ad697fa5aa820afbe614fc908876e1af185076216be3b413f51f3498",
     "src/multi-label-static-analysis/results/logit_benchmark/input_audit.json": "791c5de5c0ed0fb1ccb42be429eeea7495c85c3429cf4b25bbecffbbb93206f5",
-    "src/multi-label-static-analysis/results/holdout_comparison/summary.json": "67e6d35b7d3968da3cb9dd8b6d4c9c490ebb23b3a74422b301a56eb3e1a275f8",
+    "src/multi-label-static-analysis/results/holdout_comparison/summary.json": "c63d598d554693114d87e4daedfddcf5e26250b71852a6313fb7335793eb8fc0",
     "src/multi-label-static-analysis/results/holdout_comparison/cohort_coverage.csv": "a805d5f4d688522f1eef171c1a5b25b47720b75e72334c23d404f9bd69c37942",
     "src/multi-label-static-analysis/results/holdout_comparison/refit_inputs.npz": "595f4fd4614bc0fe2de77334567e91693a3dc839ee97f7b84e6a0a00a2690bd2",
     "src/multi-label-static-analysis/results/holdout_comparison/matched_lightgbm_scores.npz": "7f8e7b333c9aa3030ecff203f69faa4eb92bdb34e5afe445dfe87dc80f535b1c",
@@ -653,5 +653,10 @@
     "finalists/longer_small_steps/challenge_calibration_per_tag_per_tag.csv": "c226a5187f6eec5760ef4ea02ca3a7ec417d00407b9b1242ee7650d6e0592abe",
     "finalists/longer_small_steps/validation_per_tag.csv": "661b9590651be670449bd9551b31f3ebb6caa858bb41e8a764c023da52df08c5",
     "finalists/longer_small_steps/challenge_win64_calibration_per_tag_per_tag.csv": "b37c9cd8617c6628eb427226070981595d12365e7657d37d311425bf33d4118d"
+  },
+  "notebook_layout_maintenance": {
+    "audit": "src/multi-label-static-analysis/results/maintenance/notebook_minimalism.json",
+    "original_manifest_sha256": "1efdab14367f3bca65a3817438bdb58b472aed2937ed50025ce2ed7282f81c04",
+    "scope": "Authorized markdown-only edits and transitive checksum references; code cells, saved predictions, metrics and fitting implementation unchanged."
   }
 }

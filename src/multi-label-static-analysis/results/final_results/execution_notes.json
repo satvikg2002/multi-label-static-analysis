@@ -1,0 +1,28 @@
+{
+  "completed": true,
+  "notebook_sections": 17,
+  "final_unit_tests": 79,
+  "new_model_fits": 0,
+  "scope": "Read-only synthesis of completed experiments; no configuration/weight/threshold/vocabulary reselection.",
+  "document_review": "Both proposal pages and all three progress-report pages reviewed; instructor feedback maps to evidence, limitations and explicit scope revisions.",
+  "parameter_coverage": "All 242 candidate/control parameter records plus two repository components and one matched reference; 783 blend definitions are in the configuration inventory.",
+  "reporting_refinements": [
+    "Added quantified matched-effect conclusions and fixed-output chain-intervention plots.",
+    "Fixed-output intervention scores retain model predictions under corrected ancestors; they do not copy each output target.",
+    "Separated native-42 references and ten-tag projections; exposed missing raw held-out archives."
+  ],
+  "limitations": "Exploratory inspected holdouts, retrospective/incomplete annotations, limited temporal clusters and single historical seeds; no universal standards certification or deployment claim.",
+  "verification": "71 tests; source hashes, all shared metric rows, confusion arithmetic, notebook bounds, complete candidate coverage and prior evidence preservation.",
+  "model_grouping_correction": "Model family / architecture / input variant / learning objective are separate fields. Source-study folders remain provenance only. All earlier scores and selections are unchanged.",
+  "feature_loss_coverage": "Added explicit per-family feature-by-loss coverage. Historical sweeps were limited grids, not a complete Cartesian product; untested cells are marked and best means best tested.",
+  "project_notebooks_consolidated": 13,
+  "complete_feature_loss_cells": 225,
+  "new_underlying_validation_fits": 102,
+  "all_model_registry_configurations": 1130,
+  "comparison_records": 13932,
+  "heldout_finalists": 31,
+  "training_provenance": "All-model notebook retains original fitting-kernel stages1\u20132 and fresh-kernel stages3\u20136; declared in notebook metadata. Earlier model studies and metrics remain unchanged.",
+  "archived_merged_execution_records": 3,
+  "repository_audit": "All1130 configurations and13932 cohort/policy groups independently replayed;42 detector groups and31 refits checked. Legacy provenance limits remain explicit.",
+  "cleanup": "Removed8.18GiB rebuildable/duplicate files; deleted3 superseded notebooks and3 obsolete builders; original execution bytes archived and displayed inside canonical notebooks."
+}

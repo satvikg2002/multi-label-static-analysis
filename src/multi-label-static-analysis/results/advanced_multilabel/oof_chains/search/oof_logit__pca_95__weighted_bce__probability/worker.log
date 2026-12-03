@@ -1,0 +1,11 @@
+oof_logit__pca_95__weighted_bce__probability oof stage 1: 60 iterations, 2.8s
+oof_logit__pca_95__weighted_bce__probability oof stage 2: 55 iterations, 2.0s
+oof_logit__pca_95__weighted_bce__probability oof stage 3: 66 iterations, 2.9s
+oof_logit__pca_95__weighted_bce__probability oof stage 4: 90 iterations, 2.6s
+oof_logit__pca_95__weighted_bce__probability oof stage 5: 78 iterations, 2.4s
+oof_logit__pca_95__weighted_bce__probability oof stage 6: 142 iterations, 4.8s
+oof_logit__pca_95__weighted_bce__probability oof stage 7: 23 iterations, 1.5s
+oof_logit__pca_95__weighted_bce__probability oof stage 8: 36 iterations, 1.4s
+oof_logit__pca_95__weighted_bce__probability oof stage 9: 57 iterations, 2.0s
+oof_logit__pca_95__weighted_bce__probability oof stage 10: 76 iterations, 3.0s
+PASS: oof_logit__pca_95__weighted_bce__probability: validation AP=0.4870; pipeline=152.6s

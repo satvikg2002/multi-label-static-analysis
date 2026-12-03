@@ -1,0 +1,5 @@
+configuration,split,available,rows,observed_rows,reason
+lightgbm_tuning::repo_reference,validation,True,38221,38221,Exact archived identities and label columns verified
+lightgbm_tuning::repo_reference,test,True,70195,70195,Exact archived identities and label columns verified
+lightgbm_tuning::repo_reference,challenge,True,503,503,Exact archived identities and label columns verified
+lightgbm_tuning::repo_reference,challenge_win64,True,109,109,Exact archived identities and label columns verified

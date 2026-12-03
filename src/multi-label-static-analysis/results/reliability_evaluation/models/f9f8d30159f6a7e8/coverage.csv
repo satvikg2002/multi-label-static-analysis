@@ -1,0 +1,5 @@
+configuration,split,available,rows,reason,observed_rows
+holdout_comparison::matched_lightgbm,validation,False,0,Raw predictions not retained; no fabricated or aggregate-reconstructed subset metrics,
+holdout_comparison::matched_lightgbm,test,True,119892,Exact archived identities and label columns verified,70195.0
+holdout_comparison::matched_lightgbm,challenge,True,6313,Exact archived identities and label columns verified,503.0
+holdout_comparison::matched_lightgbm,challenge_win64,True,812,Exact archived identities and label columns verified,109.0

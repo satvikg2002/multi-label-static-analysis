@@ -1,0 +1,11 @@
+oof_boosted__correlation_pruned__focal__probability oof stage 1: 99 iterations, 16.8s
+oof_boosted__correlation_pruned__focal__probability oof stage 2: 85 iterations, 11.8s
+oof_boosted__correlation_pruned__focal__probability oof stage 3: 26 iterations, 5.8s
+oof_boosted__correlation_pruned__focal__probability oof stage 4: 24 iterations, 5.6s
+oof_boosted__correlation_pruned__focal__probability oof stage 5: 100 iterations, 11.4s
+oof_boosted__correlation_pruned__focal__probability oof stage 6: 100 iterations, 12.2s
+oof_boosted__correlation_pruned__focal__probability oof stage 7: 36 iterations, 5.9s
+oof_boosted__correlation_pruned__focal__probability oof stage 8: 30 iterations, 5.9s
+oof_boosted__correlation_pruned__focal__probability oof stage 9: 95 iterations, 12.2s
+oof_boosted__correlation_pruned__focal__probability oof stage 10: 100 iterations, 11.2s
+PASS: oof_boosted__correlation_pruned__focal__probability: validation AP=0.7517; pipeline=347.9s

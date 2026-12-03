@@ -1,0 +1,16 @@
+{
+  "per_objective": [
+    "catboost__standard_all__bce__d6_150",
+    "catboost__standard_all__row_weighted_bce__d4_150",
+    "catboost__standard_all__smoothed_bce__d4_150"
+  ],
+  "quality": "catboost__standard_all__bce__d6_150",
+  "efficient": "catboost__standard_all__bce__d6_150",
+  "finalists": [
+    "catboost__standard_all__bce__d6_150",
+    "catboost__standard_all__row_weighted_bce__d4_150",
+    "catboost__standard_all__smoothed_bce__d4_150"
+  ],
+  "efficient_tolerance": 0.01,
+  "selection": "Validation macro AP; converged only; frozen before held-out scoring"
+}

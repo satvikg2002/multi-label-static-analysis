@@ -1,0 +1,11 @@
+oof_boosted__standard_all__weighted_bce__probability__matched_independent independent stage 1: 99 iterations, 18.1s
+oof_boosted__standard_all__weighted_bce__probability__matched_independent independent stage 2: 97 iterations, 13.5s
+oof_boosted__standard_all__weighted_bce__probability__matched_independent independent stage 3: 14 iterations, 5.6s
+oof_boosted__standard_all__weighted_bce__probability__matched_independent independent stage 4: 21 iterations, 6.2s
+oof_boosted__standard_all__weighted_bce__probability__matched_independent independent stage 5: 99 iterations, 15.1s
+oof_boosted__standard_all__weighted_bce__probability__matched_independent independent stage 6: 100 iterations, 14.3s
+oof_boosted__standard_all__weighted_bce__probability__matched_independent independent stage 7: 85 iterations, 10.3s
+oof_boosted__standard_all__weighted_bce__probability__matched_independent independent stage 8: 100 iterations, 9.7s
+oof_boosted__standard_all__weighted_bce__probability__matched_independent independent stage 9: 95 iterations, 14.9s
+oof_boosted__standard_all__weighted_bce__probability__matched_independent independent stage 10: 99 iterations, 13.7s
+PASS: oof_boosted__standard_all__weighted_bce__probability__matched_independent: validation AP=0.7842; pipeline=126.0s

@@ -1,0 +1,23 @@
+{
+  "parent_protocol_sha256": "6bc2d30df55063cd2c2304b30378c4e9a784b737d2197d0eb81018c218481af7",
+  "selection_and_evaluation_code_sha256": "b740c1813bc0e8e892682e4c1f77a692a16dc103d5c9b0cf389560a8be6613c4",
+  "reliability": {
+    "numeric_code_sha256": "bfff600d7395af20eccdc25742fd68e3489eb1859b164b4845181eb0782e20cb",
+    "inputs_module_sha256": "ac9fd8e6a7d389a86c3b6d88617a883473708e13c3e2914da13174ccfd7a694c",
+    "constants": {
+      "bootstrap_replicates": 200,
+      "seed": 603
+    },
+    "libraries": {
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "lightgbm": "4.7.0",
+      "py-tlsh": "5.0.0"
+    }
+  },
+  "matched_oof_controls": "Quality configuration per OOF learner; identical config and eligibility, teacher-forced and independent heads; no new selection from controls.",
+  "diagnostics": "Quality OOF configurations only; hash-selected at most12000 rows per test/challenge cohort; target-assisted predictions never enter deployable score registry.",
+  "prior_selections": "Preserve all original selections; new primary-grid choices are separate validation-only research results.",
+  "model_scope": "Multilabel candidate learners; binary detector and original repository configurations stay fixed references."
+}

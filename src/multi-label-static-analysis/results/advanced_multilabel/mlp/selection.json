@@ -1,0 +1,18 @@
+{
+  "per_objective": [
+    "mlp__standard_all__bce__wide",
+    "mlp__pca_95__focal__compact",
+    "mlp__pca_95__weighted_bce__compact",
+    "mlp__standard_all__asymmetric__compact"
+  ],
+  "quality": "mlp__standard_all__bce__wide",
+  "efficient": "mlp__standard_all__bce__wide",
+  "finalists": [
+    "mlp__standard_all__bce__wide",
+    "mlp__pca_95__focal__compact",
+    "mlp__pca_95__weighted_bce__compact",
+    "mlp__standard_all__asymmetric__compact"
+  ],
+  "efficient_tolerance": 0.01,
+  "selection": "Validation macro AP; converged only; frozen before held-out scoring"
+}

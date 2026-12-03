@@ -1,0 +1,11 @@
+oof_logit__correlation_pruned__weighted_bce__probability oof stage 1: 47 iterations, 3.2s
+oof_logit__correlation_pruned__weighted_bce__probability oof stage 2: 36 iterations, 1.4s
+oof_logit__correlation_pruned__weighted_bce__probability oof stage 3: 51 iterations, 2.5s
+oof_logit__correlation_pruned__weighted_bce__probability oof stage 4: 51 iterations, 1.9s
+oof_logit__correlation_pruned__weighted_bce__probability oof stage 5: 58 iterations, 2.1s
+oof_logit__correlation_pruned__weighted_bce__probability oof stage 6: 69 iterations, 2.6s
+oof_logit__correlation_pruned__weighted_bce__probability oof stage 7: 24 iterations, 0.8s
+oof_logit__correlation_pruned__weighted_bce__probability oof stage 8: 22 iterations, 0.9s
+oof_logit__correlation_pruned__weighted_bce__probability oof stage 9: 48 iterations, 1.8s
+oof_logit__correlation_pruned__weighted_bce__probability oof stage 10: 36 iterations, 1.3s
+PASS: oof_logit__correlation_pruned__weighted_bce__probability: validation AP=0.5262; pipeline=223.5s

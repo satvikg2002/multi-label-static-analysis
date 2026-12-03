@@ -1,0 +1,11 @@
+oof_boosted__pca_95__bce__probability oof stage 1: 100 iterations, 15.7s
+oof_boosted__pca_95__bce__probability oof stage 2: 96 iterations, 12.5s
+oof_boosted__pca_95__bce__probability oof stage 3: 40 iterations, 6.6s
+oof_boosted__pca_95__bce__probability oof stage 4: 3 iterations, 4.3s
+oof_boosted__pca_95__bce__probability oof stage 5: 100 iterations, 11.6s
+oof_boosted__pca_95__bce__probability oof stage 6: 55 iterations, 7.4s
+oof_boosted__pca_95__bce__probability oof stage 7: 96 iterations, 8.9s
+oof_boosted__pca_95__bce__probability oof stage 8: 4 iterations, 4.4s
+oof_boosted__pca_95__bce__probability oof stage 9: 96 iterations, 12.7s
+oof_boosted__pca_95__bce__probability oof stage 10: 100 iterations, 10.5s
+PASS: oof_boosted__pca_95__bce__probability: validation AP=0.7076; pipeline=318.1s

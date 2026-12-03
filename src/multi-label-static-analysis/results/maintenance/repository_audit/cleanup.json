@@ -1,0 +1,88 @@
+{
+  "deleted": [
+    {
+      "path": "src/multi-label-static-analysis/artifacts/feature_objective_study/boosted__correlation_pruned",
+      "files": 8,
+      "bytes": 1204081877,
+      "reason": "Rebuildable transformed feature matrices; no predictive weights; original preprocessing measurements and metadata retained"
+    },
+    {
+      "path": "src/multi-label-static-analysis/artifacts/feature_objective_study/boosted__log_standard_all",
+      "files": 8,
+      "bytes": 1236048561,
+      "reason": "Rebuildable transformed feature matrices; no predictive weights; original preprocessing measurements and metadata retained"
+    },
+    {
+      "path": "src/multi-label-static-analysis/artifacts/feature_objective_study/boosted__top_256",
+      "files": 8,
+      "bytes": 454640696,
+      "reason": "Rebuildable transformed feature matrices; no predictive weights; original preprocessing measurements and metadata retained"
+    },
+    {
+      "path": "src/multi-label-static-analysis/artifacts/feature_objective_study/boosted__top_64",
+      "files": 8,
+      "bytes": 113662730,
+      "reason": "Rebuildable transformed feature matrices; no predictive weights; original preprocessing measurements and metadata retained"
+    },
+    {
+      "path": "src/multi-label-static-analysis/artifacts/feature_objective_study/logit__correlation_pruned",
+      "files": 8,
+      "bytes": 1204081832,
+      "reason": "Rebuildable transformed feature matrices; no predictive weights; original preprocessing measurements and metadata retained"
+    },
+    {
+      "path": "src/multi-label-static-analysis/artifacts/feature_objective_study/logit__log_standard_all",
+      "files": 8,
+      "bytes": 1236048521,
+      "reason": "Rebuildable transformed feature matrices; no predictive weights; original preprocessing measurements and metadata retained"
+    },
+    {
+      "path": "src/multi-label-static-analysis/artifacts/feature_objective_study/logit__standard_all",
+      "files": 8,
+      "bytes": 1236048486,
+      "reason": "Rebuildable transformed feature matrices; no predictive weights; original preprocessing measurements and metadata retained"
+    },
+    {
+      "path": "src/multi-label-static-analysis/artifacts/feature_objective_study/logit__top_256",
+      "files": 8,
+      "bytes": 454640660,
+      "reason": "Rebuildable transformed feature matrices; no predictive weights; original preprocessing measurements and metadata retained"
+    },
+    {
+      "path": "src/multi-label-static-analysis/artifacts/feature_objective_study/logit__top_64",
+      "files": 8,
+      "bytes": 113662720,
+      "reason": "Rebuildable transformed feature matrices; no predictive weights; original preprocessing measurements and metadata retained"
+    },
+    {
+      "path": "src/multi-label-static-analysis/artifacts/feature_objective_study/shared__pca_90",
+      "files": 8,
+      "bytes": 559424497,
+      "reason": "Rebuildable transformed feature matrices; no predictive weights; original preprocessing measurements and metadata retained"
+    },
+    {
+      "path": "src/multi-label-static-analysis/artifacts/feature_objective_study/shared__pca_99",
+      "files": 8,
+      "bytes": 973212947,
+      "reason": "Rebuildable transformed feature matrices; no predictive weights; original preprocessing measurements and metadata retained"
+    },
+    {
+      "path": "src/multi-label-static-analysis/artifacts/all_model_full_tests.log",
+      "files": 1,
+      "bytes": 16534,
+      "reason": "Exact duplicate of retained result evidence",
+      "retained_copy": "src/multi-label-static-analysis/results/final_results/unit_tests.log"
+    },
+    {
+      "path": "src/multi-label-static-analysis/artifacts/reliability_full_tests.log",
+      "files": 1,
+      "bytes": 15107,
+      "reason": "Exact duplicate of retained result evidence",
+      "retained_copy": "src/multi-label-static-analysis/results/reliability_evaluation/unit_tests.log"
+    }
+  ],
+  "reclaimed_bytes": 8785585168,
+  "source_files_deleted": 0,
+  "notebooks_deleted": 0,
+  "reason_for_retention": "Every source module is reachable; historical notebooks contain unique fitting, preprocessing or diagnostic execution provenance."
+}

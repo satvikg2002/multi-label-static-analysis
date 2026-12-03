@@ -1,0 +1,11 @@
+oof_logit__standard_all__weighted_bce__probability__matched_independent independent stage 1: 48 iterations, 2.7s
+oof_logit__standard_all__weighted_bce__probability__matched_independent independent stage 2: 51 iterations, 1.9s
+oof_logit__standard_all__weighted_bce__probability__matched_independent independent stage 3: 66 iterations, 2.6s
+oof_logit__standard_all__weighted_bce__probability__matched_independent independent stage 4: 61 iterations, 2.3s
+oof_logit__standard_all__weighted_bce__probability__matched_independent independent stage 5: 50 iterations, 2.0s
+oof_logit__standard_all__weighted_bce__probability__matched_independent independent stage 6: 103 iterations, 3.8s
+oof_logit__standard_all__weighted_bce__probability__matched_independent independent stage 7: 24 iterations, 0.9s
+oof_logit__standard_all__weighted_bce__probability__matched_independent independent stage 8: 31 iterations, 1.3s
+oof_logit__standard_all__weighted_bce__probability__matched_independent independent stage 9: 42 iterations, 1.6s
+oof_logit__standard_all__weighted_bce__probability__matched_independent independent stage 10: 34 iterations, 1.3s
+PASS: oof_logit__standard_all__weighted_bce__probability__matched_independent: validation AP=0.5312; pipeline=44.0s

@@ -10,7 +10,6 @@ import json
 from pathlib import Path
 import time
 
-import lightgbm as lgb
 import numpy as np
 import pandas as pd
 from sklearn.metrics import (
@@ -170,6 +169,8 @@ def repository_configs(paths, threads=4):
 
 def fit_binary(X, y, indices, config):
     """Upstream 500-round detector; chronological validation is diagnostic only."""
+    import lightgbm as lgb
+
     start = time.perf_counter()
     train = lgb.Dataset(
         X[indices["fit"]], label=y[indices["fit"]], categorical_feature=[2, 3, 4, 5, 6]
@@ -204,6 +205,8 @@ def fit_behaviors(X, Y, labels, indices, config):
     100 upstream rounds rather than early stopping on an undefined AUC.
     Only predictions and training diagnostics escape this function.
     """
+    import lightgbm as lgb
+
     fit, val = indices["fit"], indices["validation"]
     rounds = int(config["num_iterations"])
     dataset_params = {

@@ -1,16 +1,14 @@
-# EMBER2024: primary analysis and repository baselines
+# EMBER2024: static malware classification research
 
-The primary-analysis notebook remains **data understanding and feature analysis only**. A separate notebook now runs the EMBER2024 repository's binary and native behavior-tag baselines. The `run` command still performs analysis only; `run-baseline` explicitly trains the new baselines. Previous saved model bundles remain removed. New estimators exist only in memory; historical benchmark scores remain separate.
+The project covers primary data analysis, repository baselines, logistic/boosted classifiers and chains, CatBoost, MLP, temporal OOF chains, matched feature/PCA/loss comparisons, reliability audits and held-out evaluation. Start with the [final results notebook](src/multi-label-static-analysis/notebooks/ember2024_final_results.ipynb) for the consolidated evidence and limitations. Historical notebooks preserve the original experiments; the all-model notebooks provide the current comparisons. Predictive weights are not serialized.
 
 The root `pyproject.toml` and `uv.lock` configure the existing uv/Python 3.14 environment. Analysis code, data, notebooks and outputs live under `src/multi-label-static-analysis/`.
 
 ```sh
 uv sync --locked
-uv run --locked multi-label-static-analysis verify-logit
-uv run --locked multi-label-static-analysis verify-holdouts
-uv run --locked multi-label-static-analysis verify-lgbm-tuning
-uv run --locked multi-label-static-analysis verify-chains
-uv run --locked multi-label-static-analysis verify-feature-objectives
+uv run --locked multi-label-static-analysis audit-repository
+uv run --locked multi-label-static-analysis verify-all-model-features
+uv run --locked multi-label-static-analysis verify-final-results
 uv run --locked python -m unittest discover -s src/multi-label-static-analysis/tests -v
 ```
 
@@ -79,11 +77,13 @@ Only active command, notebook-generation, analysis/training, acquisition, featur
 
 The dependency list contains the libraries used by those components. Notebook execution and generation dependencies are installed with the project, so its commands also work without a development dependency group. Tests use Python's built-in `unittest`.
 
-`uv build` creates a small code wheel and a source archive containing the code, tests, eight notebooks, pinned configurations and lockfile. Raw data, vector caches, generated study results, bytecode and desktop metadata are excluded from release archives. Running the full local test suite and later dependent studies requires this workspace's data and earlier generated outputs.
+`uv build` creates a small code wheel and a source archive containing the code, tests, all project notebooks, pinned configurations and lockfile. Raw data, vector caches, generated study results, bytecode and desktop metadata are excluded from release archives. Running the full local test suite and later dependent studies requires this workspace's data and earlier generated outputs.
 
 Directory cleanup keeps all seven study result folders, all eight notebooks, active Python modules, tests, source configurations, the uv environment, the 128 JSONL inputs, and the shared vector matrix. It removes the fifteen derived feature/PCA cache folders, temporary Jupyter/IPython/plotting/download caches, repeated scratch logs, bytecode, notebook checkpoints and desktop metadata. Feature-study section 2 rebuilds derived matrices when needed; original preprocessing measurements remain in the study's results. A maintenance report records removed files, reclaimed space and preservation checks. No model fitting is performed during cleanup.
 
 The maintenance audit also records a pre-existing provenance mismatch: the download notebook already differed from the checksum stored in four later study manifests. Cleanup preserves its current version and the original manifests. Those strict study verifiers report the mismatch; the maintenance checks separately verify unchanged notebook/result contents and recompute saved numerical scores. Details are in `results/maintenance/directory_cleanup.json` and `study_verification.log`.
+
+The latest [notebook-style audit](src/multi-label-static-analysis/results/maintenance/notebook_minimalism.json) reduces modeling notebooks to one short markdown introduction per stage, matching the primary analysis. Every existing code cell, output and execution count is unchanged. Builders reproduce the layout; tests enforce 27 code lines, 55 markdown words and at most one markdown block per stage plus an optional introduction. Authorized formatting checksum updates are recorded with their original values; numerical results and fitting implementation remain unchanged. Existing legacy checksum discrepancies, including the baseline manifest's primary-analysis reference, are preserved rather than silently accepted.
 
 ## Top-ten multi-label logistic benchmark
 
@@ -106,7 +106,7 @@ Results and row-aligned validation probabilities reside in `src/multi-label-stat
 
 ## Frozen test/challenge comparison
 
-[The holdout notebook](src/multi-label-static-analysis/notebooks/ember2024_holdout_comparison.ipynb) refits the frozen 36 logistic configurations and verifies their validation probabilities against the saved benchmark before accepting test/challenge scores. The original validation winner and threshold 0.5 remain fixed. Test rankings are descriptive and do not choose a replacement winner.
+[The holdout notebook](src/multi-label-static-analysis/notebooks/ember2024_all_model_holdout_comparison.ipynb) refits the frozen 36 logistic configurations and verifies their validation probabilities against the saved benchmark before accepting test/challenge scores. The original validation winner and threshold 0.5 remain fixed. Test rankings are descriptive and do not choose a replacement winner.
 
 ```sh
 uv run --locked multi-label-static-analysis run-holdouts
@@ -196,3 +196,89 @@ The completed run contains 78 models and 783 validation blends. PCA retained 315
 The validation-quality blend uses 25% new focal-loss boosted chain and 75% earlier efficient LightGBM. Validation AP rose to 0.7962; test AP was 0.7272 versus that component's 0.7238, and calibrated test micro-F1 was 0.8404 versus 0.8360. Full challenge AP fell to 0.2405 versus 0.2550; Win64 challenge AP was 0.4124 versus 0.4149. The alternate blend, 10% log-count logistic plus 90% earlier quality LightGBM, reached challenge AP 0.2801 but test AP 0.7159. Neither blend improves every cohort. Component pipeline sums are 343.1 and 315.3 seconds respectively; they are not measured end-to-end ensemble latency. Challenge AP uses seven supported labels over 503 records; Win64 challenge uses six over 109 records.
 
 `research_summary.json` and `selected_model_comparison.csv` provide a compact readout. `validation_all_studies.csv` consolidates 146 validation configurations; `comparison_all_studies.csv` holds 264 held-out records for 63 model configurations. `saved_score_checks.csv` verifies metrics, calibration policies, exact blend reconstruction and selected-chain diagnostic scores. Validation-stage effects cover all 30 chains; held-out chain tables additionally compare matched independent heads, conditional errors and target-assisted corrections on fixed output labels. All previous report/notebook hashes remain protected. Reporting cells were rerun in a fresh kernel after the full experiment; sections 1–7 retain their exact training-run outputs, with execution provenance recorded in notebook metadata and `execution_notes.json`.
+
+## CatBoost, forward out-of-fold chains and multilabel MLP
+
+Three notebooks extend the same ten-tag task: [CatBoost](src/multi-label-static-analysis/notebooks/ember2024_catboost.ipynb), [forward OOF chains](src/multi-label-static-analysis/notebooks/ember2024_oof_chains.ipynb), and [multilabel MLP](src/multi-label-static-analysis/notebooks/ember2024_mlp.ipynb). All use the existing uv environment, now including CatBoost and PyTorch. Fresh model workers isolate numerical runtimes; LightGBM is loaded lazily by the legacy baseline training functions so importing shared metrics does not load its runtime into a PyTorch worker.
+
+```sh
+uv run --locked multi-label-static-analysis run-advanced-models
+uv run --locked multi-label-static-analysis verify-advanced-models
+```
+
+Individual `run-catboost`, `run-mlp`, `run-oof-chains` and matching `verify-` commands are also available. `build-catboost`, `build-mlp`, and `build-oof-chains` generate fresh notebooks; choose `--output` or explicitly use `--force` to overwrite a notebook. The combined command executes CatBoost, MLP, then OOF chains sequentially to keep timing measurements comparable.
+
+The frozen grid contains **84 validation candidates**: 21 native multilabel CatBoost models, 36 OOF-chain configurations across logistic and boosted heads, and 27 shared-trunk MLP configurations. Baseline BCE spans all nine feature views per learner. Objective/capacity/regularization ablations use full inputs, top-128 and PCA-95. All fitting records are used for CatBoost and MLP; no training subsample is substituted. Matched OOF controls are additional planned evaluations after OOF finalist selection. Reserved calibration and test/challenge cohorts never select configurations.
+
+CatBoost compares native `MultiLogloss`, row-rarity-weighted BCE and `MultiCrossEntropy` with 0.05 label smoothing. Row weights multiply every output loss for an observation; they are not per-label positive weights. The two native objective formulas coincide on unchanged hard labels, so merely renaming the loss would not be an objective experiment. Base trees have depth 4, 150 rounds, learning rate 0.1, L2=5 and 64 borders. Representative views additionally test depth 6 and 300 smaller learning steps. Every run fits its full round budget, then selects the best retained snapshot by validation macro AP every 25 trees; discarded rounds remain part of its training cost.
+
+MLPs share a 128/64 ReLU trunk, dropout 0.1 and ten sigmoid outputs. Compare BCE, fitting-support-weighted BCE, focal gamma=2, and asymmetric loss (positive/negative gamma 1/4, negative clipping 0.05, full focusing-factor gradient, mean reduction). AdamW uses learning rate 0.001, weight decay 0.0001, batches of 2,048 and gradient-norm clipping at 5. Validation AP chooses the best in-memory epoch over at most 20 epochs with patience four. Representative ablations widen the trunk to 256/128, strengthen dropout/weight decay, or clip model-input coordinates to [-10, 10]. Finite completion under an epoch budget does not establish optimization convergence.
+
+Forward cross-fitting reconstructs canonical fitting identities and timestamps, checks the original source/extractor fingerprint, and keeps timestamp ties on one side of a boundary. A 74,672-record warm-up precedes three prediction blocks; their fitting prefixes contain 74,672, 149,344 and 224,015 records. Each generator fits its own imputation/scaling/PCA and native ten-tag ANOVA/correlation selector using only its earlier prefix. It trains teacher-forced heads and predicts the future block recursively, with no block targets used for fitting or stopping. Boosted generators use a fixed 50-round budget. Final boosted heads use up to 100 rounds with free-running validation-AP stopping; logistic heads reuse C=1 and tolerance 0.001.
+
+The canonical tag order is fixed rather than learned from later fold labels. Probability-feedback OOF chains cover all nine views; hard feedback is also tested on full/top-128/PCA-95. The first final head uses all 298,688 fitting rows, while later heads use the 224,016 rows with forward-generated prefixes. After validation selection, independent and teacher-forced controls use identical per-stage rows, transformations and objectives. These are the appropriate architecture controls; direct comparisons with earlier full-population models are explicitly flagged. Teacher-forced generators and final OOF-trained chains still differ, so cross-fitting is not claimed to eliminate every prefix-distribution mismatch.
+
+CatBoost/MLP retain the legacy fitting-derived feature subsets for continuity with earlier benchmarks. OOF chains use newly refitted ten-tag ANOVA rank consensus rather than reusing supervised columns selected using later fold records. Raw tree inputs keep remapped categorical indices; PCA components are continuous. Logistic/MLP normalization follows the prior numeric-coded categorical baseline. Full transformed feature matrices and predictive weights are never serialized; only small column lists, forward probabilities, histories and scores are retained.
+
+`results/advanced_multilabel/` contains the shared immutable protocol, time/identity audit, per-prefix selector lists, per-family validation/holdout reports, and consolidated comparisons with all earlier studies. Resource reports separate transformation, pure fitting, selection, inference, CPU and maximum single-worker RSS. OOF standalone costs include generator and shared selector work even when probabilities are cached. Initial source-metadata reconstruction is a separately recorded one-time input-audit cost. Prefix interventions measure both repaired and introduced errors on fixed outputs and remain separate from deployable metrics. The previously inspected held-outs and incomplete native tags retain their earlier limitations.
+
+Advanced worker pipeline clocks include data loading, preprocessing, fitting/selection, prediction and validation metric scoring; they exclude process startup, archive writing and interventions. Finalist/control clocks also include calibration and held-out prediction, so compare pure fitting components for matched training cost. Earlier studies keep their original timing scopes. Hard chain feedback stays at 0.5 internally; reserved calibration changes final output decisions only.
+
+## Shared reliability evaluation
+
+[The reliability notebook](src/multi-label-static-analysis/notebooks/ember2024_all_model_reliability.ipynb) applies one evaluation contract to every retained candidate/control and frozen blend. It keeps the ten fitting-derived native tags as the main task, with a separate 42-tag repository reference and ten-tag projection. These differ from the original seven mapped roles; their original support analysis remains preserved. No categories are selected using test performance.
+
+```sh
+uv run --locked multi-label-static-analysis run-reliability
+uv run --locked multi-label-static-analysis verify-reliability
+```
+
+The notebook checks metadata exclusion, original row/label identities, exact SHA/vector/TLSH separation, exhaustive cross-period TLSH distance-30 witnesses, family novelty and scan-date timing. TLSH candidates are found using an exact header/L1 lower bound and confirmed with the official `py-tlsh` implementation. Disjointness views filter evaluation records only; they do not pretend that earlier models were retrained on new populations. Unknown families and invalid hashes are excluded from the corresponding novelty claims. Latest scan dates do not identify when labels first became available, so the experiment remains retrospective rather than a strict as-of-date deployment simulation.
+
+Every available score archive receives per-tag precision/recall/F1/AP/AUC, support counts, malware-only and weak-annotation views, a common detector gate, and disjointness stress evaluations. Two hundred whole-week bootstrap draws provide P/R/F1 intervals across views and AP/AUC intervals for the direct observed cohort. Rare labels or too few valid draws leave intervals undefined. Missing individual malware tags remain unobserved: metrics using zero targets are explicitly weak-label agreement. Completely unannotated malware remains eligible for binary detection and gets descriptive behavior prediction coverage, not an assumed correctness label. Legacy all-zero scoring is separately named.
+
+The common binary gate uses a calibration-benign 1% FPR threshold; detector operating-point reports also include 0.1%. A rejected file's observed positive tags remain false negatives, including when a behavior threshold equals zero. All-malicious challenge reports emphasize recall by format and leave precision/FPR/AUC claims undefined. A true-label detector refit checks saved validation reproducibility; three fixed-budget shuffled-fitting-label controls provide additional sanity evidence. Controls use the existing 696-input binary architecture and save validation probabilities only, never predictive weights.
+
+The inventory distinguishes validation-only candidates, retained held-out archives and earlier aggregate metrics whose raw predictions were deleted. It reconstitutes frozen validation blends from their original components and weights. It never invents subset scores from aggregate reports. Original training/component costs and cached evaluation costs remain separate; no end-to-end latency is inferred from cached masking or blending. Existing test/challenge cohorts remain exploratory. Results, frozen protocol, coverage, per-tag intervals, diagnostic controls and preservation checks reside in `results/reliability_evaluation/`.
+
+## Final results notebook
+
+[The final results notebook](src/multi-label-static-analysis/notebooks/ember2024_final_results.ipynb) consolidates completed studies without fitting models or changing selections. It contains full scrollable tables for configurations, common metrics, historical metrics, per-category intervals, feature/objective/architecture comparisons, error propagation and compute costs. An evidence catalog links every original CSV, including per-candidate reports; an editable exact configuration ID opens any candidate's complete tag evaluations. Representative aliases identify historically selected configurations, with native-42 references kept separate.
+
+```sh
+uv run --locked multi-label-static-analysis run-final-results
+uv run --locked multi-label-static-analysis verify-final-results
+```
+
+The notebook maps the original proposal, progress report and instructor feedback to evidence, scope revisions and explicit gaps. It corrects claims that balanced counts prove lack of bias or that high ranking scores establish deployment reliability. It does not claim every proposed method was trained: the logistic binary detector, SVMs, forests, L1/SHAP and whole-group ablations remain documented gaps. Data-quality checks and their limits are reported instead of claiming universal standards certification. Results, figures, complete-precision tables, document provenance and source-preservation manifests reside in `results/final_results/`. Its commands require completed study artifacts, not raw malware inputs.
+
+Model family, architecture, input representation and learning objective are separate fields in the final comparisons. `feature_objective_study` is an experiment's provenance, not a model family. Its trained candidates are logistic regression, LightGBM or blends. The feature-by-objective coverage matrix exposes the limited grid within each family: all feature alternatives were tried with base losses, while alternative losses mainly used full inputs, top-128 and PCA-95. Untested cells are marked explicitly; validation identifies the best tested configuration, not a global optimum over untested combinations. Repository references keep their original configurations.
+
+## Complete all-model feature/objective extension
+
+The matched extension crosses all nine feature views with applicable losses within eight fixed-budget multilabel family/architecture groups: logistic independent/teacher-forced heads, LightGBM independent/teacher-forced heads, joint CatBoost, joint MLP, and temporal OOF logistic/LightGBM chains. Its 225 primary cells reuse exact archived fits where available; 39 historical wider/deeper, hard-feedback and inexpensive configurations remain supplementary. The binary detector and repository baseline remain fixed comparison references. This is a complete feature-by-loss grid at the stated budgets, not a sweep over every possible architecture/hyperparameter combination.
+
+```sh
+uv run --locked multi-label-static-analysis run-all-model-features
+uv run --locked multi-label-static-analysis run-all-model-reliability
+uv run --locked multi-label-static-analysis run-all-model-holdouts
+uv run --locked multi-label-static-analysis run-final-results
+```
+
+The versioned [feature/objective](src/multi-label-static-analysis/notebooks/ember2024_all_model_feature_objectives.ipynb), [reliability](src/multi-label-static-analysis/notebooks/ember2024_all_model_reliability.ipynb) and [holdout](src/multi-label-static-analysis/notebooks/ember2024_all_model_holdout_comparison.ipynb) notebooks preserve the historical originals and their checksum contracts. Each core group selects quality, efficient and per-objective candidates on validation only; calibration determines thresholds. Selected OOF quality models get matched teacher/independent controls and prefix-intervention diagnostics. The shared evaluation appends new score sources, reproduces every earlier metric row and keeps unavailable raw archives explicit. Final results automatically consolidate the completed extension alongside every earlier study. These commands have matching `build-` and `verify-` forms.
+
+## Repository validity audit
+
+`audit-repository` traces every Python module from command, notebook, builder and test imports, validates executed notebook structure, and independently replays saved predictions. It recomputes every retained per-tag confusion count, precision/recall/F1 and aggregate F1 across cohort/threshold/gate policies, plus AP and ROC AUC in direct observed cohorts. Calibration thresholds are recomputed from the reserved period; interval support and bounds are checked. It fits no models. Machine-readable evidence lives under `results/maintenance/repository_audit/`.
+
+The original training notebooks remain necessary provenance: the newer synthesis notebooks read their results rather than replace their fitting procedures. Deleting those notebooks or their reachable modules would remove reproducibility evidence. The audit removed 8.18 GiB of rebuildable feature matrices and duplicate logs, retaining cache metadata and preprocessing measurements. The canonical vector matrix, raw inputs, score archives and recorded research results remain intact.
+
+The audit also adds fixed-output chain-prefix effects reconstructed from saved ordinary/oracle diagnostic predictions. These complement suffix-only metrics, whose label set changes with prefix length; original reports remain untouched. All-positive binary PR areas are suppressed in the consolidated display because they convey no benign/malicious discrimination. The historical CSVs remain unchanged. Instructor-feedback checks, strict-verifier status, source relevance, deleted-file records and numerical replay evidence are stored under `results/maintenance/repository_audit/`.
+
+Strict legacy provenance checks remain distinct from numerical replay. `verify` needs a missing historical score manifest; `verify-baseline` has an older primary-analysis checksum mismatch; `verify-holdouts`, `verify-lgbm-tuning`, `verify-chains` and `verify-feature-objectives` encounter an older acquisition-notebook checksum mismatch. These failures are reported without rewriting their original manifests. The active all-model, reliability and final-result checks validate the retained experimental evidence. Incomplete behavioral truth, unavailable earliest annotation times, previously inspected holdouts and single-seed historical fits prevent a claim that the study is foolproof or confirmatory.
+
+## One canonical notebook per comparison
+
+Feature/objective, reliability and holdout comparisons now each have one active all-model notebook. The three superseded notebooks and their builders were removed. Their exact original execution records are stored as provenance JSON under `notebooks/records/` and displayed in collapsible appendices inside the canonical notebooks. They are not additional runnable notebooks. `run/build/verify-feature-objectives`, `-reliability` and `-holdouts` now alias the corresponding all-model commands. Numerical training modules remain because the unified studies reuse them.
+
+Notebook-path references in checksum manifests were relocated with unchanged notebook-content hashes. Original manifest bytes and the migration ledger remain in `results/maintenance/notebook_consolidation/`; pre-existing checksum mismatches were not cleared. Earlier verifier-status records describe the pre-consolidation implementations. Current alias commands verify the unified study.

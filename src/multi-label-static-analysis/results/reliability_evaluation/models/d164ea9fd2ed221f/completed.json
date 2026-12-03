@@ -1,0 +1,9 @@
+{
+  "configuration": "repository_baseline::top10_projection",
+  "evaluation_wall_s": 4.855091791949235,
+  "evaluation_cpu_s": 4.849875999999998,
+  "peak_process_rss_mib": 799.890625,
+  "timing_scope": "Cached-score evaluation and bootstrap; shared process RSS highwater; not training or measured end-to-end inference",
+  "component_cost_scope": "Same archived 42-head fit; top-ten projection is not a separate trained model",
+  "original_cost": {}
+}

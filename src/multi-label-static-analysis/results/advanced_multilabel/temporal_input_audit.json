@@ -1,0 +1,9 @@
+{
+  "source_records_sha256": "dbe242c0a67b976abb8b35e35a4a0fdec648e11a3c3451aaa00e313896f52b16",
+  "feature_cache_key": "131c7ec34335f46371af9b6efe4f750eccec6ff307bbabb06dcf12f2b8560bf2",
+  "canonical_rows": 646082,
+  "fit_rows": 298688,
+  "raw_files": 128,
+  "raw_rows": 1286315,
+  "preparation_wall_s": 109.59868450002978
+}

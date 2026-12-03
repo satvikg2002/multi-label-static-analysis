@@ -1,0 +1,12 @@
+criterion,status,evidence_or_limit
+Original legacy provenance,INCOMPLETE,Some older snapshot checks fail on notebook checksums or missing historical reference files. Original manifests are retained; independent saved-score replay validates the available numerical evidence.
+Identity / source provenance,CHECKED,"Sealed source hashes, canonical row identities, frozen labels and score alignment."
+"Finite, typed static inputs",CHECKED,646082 by 696 source matrix; finite values and independent vectorization checks; no metadata targets in inputs.
+Train / validation / calibration roles,CHECKED,Original validation selections inherited; thresholds use reserved calibration; no new selection from test.
+Fitting-only transforms,CHECKED,Recorded train-only ranking/scaling/PCA; temporal OOF prefix selectors and 162 fold-boundary checks.
+Uncertainty and class support,CHECKED WITH LIMITS,Per-tag clustered intervals and valid-draw counts; undefined metrics stay missing; few weeks and single seeds limit inference.
+Matched comparisons,CHECKED WITH LIMITS,Shared row/mask/label cohorts; native42 separated; different head populations and timing scopes exposed.
+Compute accounting,CHECKED WITH LIMITS,Wall/CPU/preprocessing/peak RSS archived; ensemble component costs included; no measured complete deployment latency.
+Fresh confirmatory holdout,NOT AVAILABLE,"All present test/challenge sets were previously inspected; results are exploratory, not confirmatory."
+Annotation ground truth,NOT AVAILABLE,No complete behavioral ground truth or earliest annotation timestamps; retrospective weak supervision only.
+Production validity / formal certification,NOT ESTABLISHED,"No external deployment study, adversarial robustness, external dataset, probability calibration or universal ML-standard certification."

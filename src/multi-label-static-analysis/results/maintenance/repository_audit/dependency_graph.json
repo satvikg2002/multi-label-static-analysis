@@ -1,0 +1,311 @@
+{
+  "multi_label_static_analysis.all_model_study": [
+    "multi_label_static_analysis",
+    "multi_label_static_analysis.advanced_features",
+    "multi_label_static_analysis.advanced_models",
+    "multi_label_static_analysis.config",
+    "multi_label_static_analysis.feature_objective_study",
+    "multi_label_static_analysis.lightgbm_tuning",
+    "multi_label_static_analysis.reliability",
+    "multi_label_static_analysis.repository_baseline",
+    "multi_label_static_analysis.thrember.features"
+  ],
+  "multi_label_static_analysis.logit_benchmark": [
+    "multi_label_static_analysis",
+    "multi_label_static_analysis.__main__",
+    "multi_label_static_analysis.config",
+    "multi_label_static_analysis.data_analysis",
+    "multi_label_static_analysis.logit_benchmark",
+    "multi_label_static_analysis.repository_baseline",
+    "multi_label_static_analysis.thrember.features"
+  ],
+  "multi_label_static_analysis.advanced_models": [
+    "multi_label_static_analysis",
+    "multi_label_static_analysis.__main__",
+    "multi_label_static_analysis.advanced_features",
+    "multi_label_static_analysis.advanced_learners",
+    "multi_label_static_analysis.advanced_models",
+    "multi_label_static_analysis.advanced_oof",
+    "multi_label_static_analysis.classifier_chains",
+    "multi_label_static_analysis.config",
+    "multi_label_static_analysis.data_analysis",
+    "multi_label_static_analysis.feature_objective_study",
+    "multi_label_static_analysis.lightgbm_tuning",
+    "multi_label_static_analysis.logit_benchmark",
+    "multi_label_static_analysis.notebook_builders.build_advanced_models",
+    "multi_label_static_analysis.repository_baseline",
+    "multi_label_static_analysis.thrember.features",
+    "multi_label_static_analysis.workflow"
+  ],
+  "multi_label_static_analysis.config": [
+    "multi_label_static_analysis"
+  ],
+  "multi_label_static_analysis.reliability": [
+    "multi_label_static_analysis",
+    "multi_label_static_analysis.__main__",
+    "multi_label_static_analysis.advanced_features",
+    "multi_label_static_analysis.advanced_models",
+    "multi_label_static_analysis.config",
+    "multi_label_static_analysis.data_analysis",
+    "multi_label_static_analysis.feature_objective_study",
+    "multi_label_static_analysis.lightgbm_tuning",
+    "multi_label_static_analysis.reliability",
+    "multi_label_static_analysis.reliability_inputs",
+    "multi_label_static_analysis.repository_baseline"
+  ],
+  "multi_label_static_analysis.advanced_features": [
+    "multi_label_static_analysis.data_analysis",
+    "multi_label_static_analysis.repository_baseline",
+    "multi_label_static_analysis.thrember",
+    "multi_label_static_analysis.thrember.features"
+  ],
+  "multi_label_static_analysis.notebook_readability": [
+    "multi_label_static_analysis",
+    "multi_label_static_analysis.data_acquisition",
+    "multi_label_static_analysis.notebook_readability",
+    "multi_label_static_analysis.notebook_steps",
+    "multi_label_static_analysis.thrember.features"
+  ],
+  "multi_label_static_analysis.notebook_steps": [],
+  "multi_label_static_analysis": [
+    "multi_label_static_analysis.cli"
+  ],
+  "multi_label_static_analysis.holdout_comparison": [
+    "multi_label_static_analysis",
+    "multi_label_static_analysis.config",
+    "multi_label_static_analysis.data_analysis",
+    "multi_label_static_analysis.holdout_comparison",
+    "multi_label_static_analysis.logit_benchmark",
+    "multi_label_static_analysis.repository_baseline",
+    "multi_label_static_analysis.thrember.features"
+  ],
+  "multi_label_static_analysis.notebook_archive": [
+    "multi_label_static_analysis",
+    "multi_label_static_analysis.config",
+    "multi_label_static_analysis.notebook_archive"
+  ],
+  "multi_label_static_analysis.advanced_oof": [
+    "multi_label_static_analysis.advanced_features",
+    "multi_label_static_analysis.advanced_learners",
+    "multi_label_static_analysis.classifier_chains",
+    "multi_label_static_analysis.lightgbm_tuning",
+    "multi_label_static_analysis.thrember.features"
+  ],
+  "multi_label_static_analysis.cli": [
+    "multi_label_static_analysis",
+    "multi_label_static_analysis.__main__",
+    "multi_label_static_analysis.advanced_models",
+    "multi_label_static_analysis.all_model_evaluation",
+    "multi_label_static_analysis.all_model_study",
+    "multi_label_static_analysis.classifier_chains",
+    "multi_label_static_analysis.config",
+    "multi_label_static_analysis.feature_objective_study",
+    "multi_label_static_analysis.final_results",
+    "multi_label_static_analysis.holdout_comparison",
+    "multi_label_static_analysis.lightgbm_tuning",
+    "multi_label_static_analysis.logit_benchmark",
+    "multi_label_static_analysis.notebook_builders",
+    "multi_label_static_analysis.notebook_builders.build_advanced_models",
+    "multi_label_static_analysis.notebook_builders.build_all_model_reports",
+    "multi_label_static_analysis.notebook_builders.build_all_model_study",
+    "multi_label_static_analysis.notebook_builders.build_analysis_notebook",
+    "multi_label_static_analysis.notebook_builders.build_classifier_chains",
+    "multi_label_static_analysis.notebook_builders.build_download_notebook",
+    "multi_label_static_analysis.notebook_builders.build_final_results",
+    "multi_label_static_analysis.notebook_builders.build_lightgbm_tuning",
+    "multi_label_static_analysis.notebook_builders.build_logit_notebook",
+    "multi_label_static_analysis.notebook_builders.build_repository_baseline",
+    "multi_label_static_analysis.reliability",
+    "multi_label_static_analysis.repository_audit",
+    "multi_label_static_analysis.repository_baseline",
+    "multi_label_static_analysis.workflow"
+  ],
+  "multi_label_static_analysis.all_model_evaluation": [
+    "multi_label_static_analysis.advanced_features",
+    "multi_label_static_analysis.advanced_models",
+    "multi_label_static_analysis.all_model_study",
+    "multi_label_static_analysis.data_analysis",
+    "multi_label_static_analysis.lightgbm_tuning",
+    "multi_label_static_analysis.reliability",
+    "multi_label_static_analysis.reliability_inputs",
+    "multi_label_static_analysis.repository_baseline"
+  ],
+  "multi_label_static_analysis.data_analysis": [
+    "multi_label_static_analysis",
+    "multi_label_static_analysis.thrember"
+  ],
+  "multi_label_static_analysis.repository_baseline": [
+    "multi_label_static_analysis.data_analysis",
+    "multi_label_static_analysis.thrember",
+    "multi_label_static_analysis.thrember.features"
+  ],
+  "multi_label_static_analysis.lightgbm_tuning": [
+    "multi_label_static_analysis",
+    "multi_label_static_analysis.__main__",
+    "multi_label_static_analysis.config",
+    "multi_label_static_analysis.data_analysis",
+    "multi_label_static_analysis.lightgbm_tuning",
+    "multi_label_static_analysis.logit_benchmark",
+    "multi_label_static_analysis.repository_baseline",
+    "multi_label_static_analysis.thrember.features"
+  ],
+  "multi_label_static_analysis.classifier_chains": [
+    "multi_label_static_analysis",
+    "multi_label_static_analysis.__main__",
+    "multi_label_static_analysis.classifier_chains",
+    "multi_label_static_analysis.config",
+    "multi_label_static_analysis.data_analysis",
+    "multi_label_static_analysis.holdout_comparison",
+    "multi_label_static_analysis.lightgbm_tuning",
+    "multi_label_static_analysis.logit_benchmark",
+    "multi_label_static_analysis.repository_baseline",
+    "multi_label_static_analysis.thrember.features"
+  ],
+  "multi_label_static_analysis.repository_audit": [
+    "multi_label_static_analysis",
+    "multi_label_static_analysis.__main__",
+    "multi_label_static_analysis.classifier_chains",
+    "multi_label_static_analysis.cli",
+    "multi_label_static_analysis.config",
+    "multi_label_static_analysis.lightgbm_tuning",
+    "multi_label_static_analysis.notebook_builders",
+    "multi_label_static_analysis.reliability",
+    "multi_label_static_analysis.reliability_inputs",
+    "multi_label_static_analysis.repository_baseline",
+    "multi_label_static_analysis.thrember"
+  ],
+  "multi_label_static_analysis.reliability_inputs": [
+    "multi_label_static_analysis",
+    "multi_label_static_analysis.advanced_features",
+    "multi_label_static_analysis.classifier_chains",
+    "multi_label_static_analysis.data_analysis",
+    "multi_label_static_analysis.feature_objective_study",
+    "multi_label_static_analysis.holdout_comparison",
+    "multi_label_static_analysis.lightgbm_tuning",
+    "multi_label_static_analysis.logit_benchmark",
+    "multi_label_static_analysis.repository_baseline",
+    "multi_label_static_analysis.thrember"
+  ],
+  "multi_label_static_analysis.final_results": [
+    "multi_label_static_analysis.classifier_chains",
+    "multi_label_static_analysis.config",
+    "multi_label_static_analysis.feature_objective_study",
+    "multi_label_static_analysis.final_results",
+    "multi_label_static_analysis.holdout_comparison",
+    "multi_label_static_analysis.lightgbm_tuning",
+    "multi_label_static_analysis.logit_benchmark",
+    "multi_label_static_analysis.notebook_builders.build_final_results",
+    "multi_label_static_analysis.repository_baseline"
+  ],
+  "multi_label_static_analysis.workflow": [
+    "multi_label_static_analysis.config",
+    "multi_label_static_analysis.data_analysis",
+    "multi_label_static_analysis.thrember.features"
+  ],
+  "multi_label_static_analysis.feature_objective_study": [
+    "multi_label_static_analysis",
+    "multi_label_static_analysis.__main__",
+    "multi_label_static_analysis.classifier_chains",
+    "multi_label_static_analysis.config",
+    "multi_label_static_analysis.data_analysis",
+    "multi_label_static_analysis.feature_objective_study",
+    "multi_label_static_analysis.lightgbm_tuning",
+    "multi_label_static_analysis.logit_benchmark",
+    "multi_label_static_analysis.repository_baseline",
+    "multi_label_static_analysis.thrember.features"
+  ],
+  "multi_label_static_analysis.advanced_learners": [
+    "multi_label_static_analysis.advanced_features",
+    "multi_label_static_analysis.feature_objective_study"
+  ],
+  "multi_label_static_analysis.data_acquisition": [],
+  "multi_label_static_analysis.__main__": [
+    "multi_label_static_analysis",
+    "multi_label_static_analysis.__main__",
+    "multi_label_static_analysis.cli"
+  ],
+  "multi_label_static_analysis.notebook_builders.build_repository_baseline": [
+    "multi_label_static_analysis",
+    "multi_label_static_analysis.__main__",
+    "multi_label_static_analysis.config",
+    "multi_label_static_analysis.data_analysis",
+    "multi_label_static_analysis.notebook_readability",
+    "multi_label_static_analysis.repository_baseline"
+  ],
+  "multi_label_static_analysis.notebook_builders.build_lightgbm_tuning": [
+    "multi_label_static_analysis",
+    "multi_label_static_analysis.__main__",
+    "multi_label_static_analysis.config",
+    "multi_label_static_analysis.data_analysis",
+    "multi_label_static_analysis.lightgbm_tuning",
+    "multi_label_static_analysis.logit_benchmark",
+    "multi_label_static_analysis.notebook_readability",
+    "multi_label_static_analysis.repository_baseline"
+  ],
+  "multi_label_static_analysis.notebook_builders.build_download_notebook": [
+    "multi_label_static_analysis",
+    "multi_label_static_analysis.config",
+    "multi_label_static_analysis.notebook_readability"
+  ],
+  "multi_label_static_analysis.notebook_builders": [],
+  "multi_label_static_analysis.notebook_builders.build_classifier_chains": [
+    "multi_label_static_analysis",
+    "multi_label_static_analysis.__main__",
+    "multi_label_static_analysis.classifier_chains",
+    "multi_label_static_analysis.config",
+    "multi_label_static_analysis.notebook_readability"
+  ],
+  "multi_label_static_analysis.notebook_builders.build_analysis_notebook": [
+    "multi_label_static_analysis",
+    "multi_label_static_analysis.config",
+    "multi_label_static_analysis.data_analysis",
+    "multi_label_static_analysis.notebook_readability",
+    "multi_label_static_analysis.thrember"
+  ],
+  "multi_label_static_analysis.notebook_builders.build_final_results": [
+    "multi_label_static_analysis",
+    "multi_label_static_analysis.config",
+    "multi_label_static_analysis.final_results",
+    "multi_label_static_analysis.notebook_readability"
+  ],
+  "multi_label_static_analysis.notebook_builders.build_all_model_reports": [
+    "multi_label_static_analysis",
+    "multi_label_static_analysis.all_model_evaluation",
+    "multi_label_static_analysis.config",
+    "multi_label_static_analysis.final_results",
+    "multi_label_static_analysis.notebook_archive",
+    "multi_label_static_analysis.notebook_readability",
+    "multi_label_static_analysis.reliability"
+  ],
+  "multi_label_static_analysis.notebook_builders.build_advanced_models": [
+    "multi_label_static_analysis",
+    "multi_label_static_analysis.__main__",
+    "multi_label_static_analysis.advanced_features",
+    "multi_label_static_analysis.advanced_models",
+    "multi_label_static_analysis.config",
+    "multi_label_static_analysis.notebook_readability"
+  ],
+  "multi_label_static_analysis.notebook_builders.build_logit_notebook": [
+    "multi_label_static_analysis",
+    "multi_label_static_analysis.__main__",
+    "multi_label_static_analysis.config",
+    "multi_label_static_analysis.data_analysis",
+    "multi_label_static_analysis.logit_benchmark",
+    "multi_label_static_analysis.notebook_readability",
+    "multi_label_static_analysis.repository_baseline"
+  ],
+  "multi_label_static_analysis.notebook_builders.build_all_model_study": [
+    "multi_label_static_analysis",
+    "multi_label_static_analysis.all_model_evaluation",
+    "multi_label_static_analysis.all_model_study",
+    "multi_label_static_analysis.config",
+    "multi_label_static_analysis.notebook_archive",
+    "multi_label_static_analysis.notebook_readability"
+  ],
+  "multi_label_static_analysis.thrember": [
+    "multi_label_static_analysis.thrember.features"
+  ],
+  "multi_label_static_analysis.thrember.features": [
+    "multi_label_static_analysis.thrember.features"
+  ]
+}

@@ -1,0 +1,15 @@
+{
+  "completed_search_workers": 84,
+  "completed_refit_workers": 25,
+  "unique_generator_workers": 30,
+  "search_worker_wall_s_sum": 7592.34727795684,
+  "refit_worker_wall_s_sum": 2865.376764830202,
+  "unique_generator_pipeline_wall_s_sum": 2644.656229915039,
+  "shared_selector_wall_s_once": 99.27519599988591,
+  "shared_selector_cpu_s_once": 83.037067,
+  "source_identity_audit_wall_s_once": 109.59868450002978,
+  "diagnostic_wall_s_sum": 4.658645623072516,
+  "pure_training_wall_s_sum": 10332.701130260073,
+  "pure_training_cpu_s_sum": 36031.489267,
+  "note": "Component sums, not measured end-to-end wall time. Worker totals include validation metric scoring; exclude process/kernel startups, archive writing, notebook/report/audit overhead and aborted smoke tests. Shared selectors and generator caches counted once; candidate standalone costs deliberately include required components."
+}

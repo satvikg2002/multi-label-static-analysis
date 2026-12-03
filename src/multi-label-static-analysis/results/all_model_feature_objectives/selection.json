@@ -1,0 +1,129 @@
+{
+  "groups": [
+    {
+      "family": "boosted",
+      "architecture": "chain",
+      "quality": "all_model_feature_objectives::boosted_chain__log_standard_all__focal",
+      "efficient": "feature_objective_study::boosted_chain__correlation_pruned__bce",
+      "per_objective": [
+        "all_model_feature_objectives::boosted_chain__log_standard_all__focal",
+        "feature_objective_study::boosted_chain__log_standard_all__bce",
+        "all_model_feature_objectives::boosted_chain__log_standard_all__weighted_bce"
+      ]
+    },
+    {
+      "family": "boosted",
+      "architecture": "independent",
+      "quality": "all_model_feature_objectives::boosted_independent__correlation_pruned__focal",
+      "efficient": "all_model_feature_objectives::boosted_independent__log_standard_all__weighted_bce",
+      "per_objective": [
+        "all_model_feature_objectives::boosted_independent__correlation_pruned__focal",
+        "all_model_feature_objectives::boosted_independent__log_standard_all__weighted_bce",
+        "feature_objective_study::boosted_independent__log_standard_all__bce"
+      ]
+    },
+    {
+      "family": "boosted",
+      "architecture": "oof",
+      "quality": "advanced_multilabel/oof_chains::oof_boosted__standard_all__weighted_bce__probability",
+      "efficient": "all_model_feature_objectives::oof_boosted__log_standard_all__weighted_bce__probability",
+      "per_objective": [
+        "advanced_multilabel/oof_chains::oof_boosted__standard_all__weighted_bce__probability",
+        "all_model_feature_objectives::oof_boosted__correlation_pruned__focal__probability",
+        "advanced_multilabel/oof_chains::oof_boosted__correlation_pruned__bce__probability"
+      ]
+    },
+    {
+      "family": "catboost",
+      "architecture": "joint",
+      "quality": "advanced_multilabel/catboost::catboost__standard_all__row_weighted_bce__d4_150",
+      "efficient": "advanced_multilabel/catboost::catboost__standard_all__row_weighted_bce__d4_150",
+      "per_objective": [
+        "advanced_multilabel/catboost::catboost__standard_all__row_weighted_bce__d4_150",
+        "advanced_multilabel/catboost::catboost__correlation_pruned__bce__d4_150",
+        "all_model_feature_objectives::catboost__correlation_pruned__smoothed_bce__d4_150"
+      ]
+    },
+    {
+      "family": "logit",
+      "architecture": "chain",
+      "quality": "feature_objective_study::logit_chain__log_standard_all__bce",
+      "efficient": "feature_objective_study::logit_chain__standard_all__bce",
+      "per_objective": [
+        "feature_objective_study::logit_chain__log_standard_all__bce",
+        "all_model_feature_objectives::logit_chain__log_standard_all__weighted_bce",
+        "all_model_feature_objectives::logit_chain__pca_99__focal"
+      ]
+    },
+    {
+      "family": "logit",
+      "architecture": "independent",
+      "quality": "all_model_feature_objectives::logit_independent__log_standard_all__weighted_bce",
+      "efficient": "all_model_feature_objectives::logit_independent__correlation_pruned__weighted_bce",
+      "per_objective": [
+        "all_model_feature_objectives::logit_independent__log_standard_all__weighted_bce",
+        "feature_objective_study::logit_independent__log_standard_all__bce",
+        "all_model_feature_objectives::logit_independent__pca_99__focal"
+      ]
+    },
+    {
+      "family": "logit",
+      "architecture": "oof",
+      "quality": "advanced_multilabel/oof_chains::oof_logit__standard_all__weighted_bce__probability",
+      "efficient": "advanced_multilabel/oof_chains::oof_logit__standard_all__bce__probability",
+      "per_objective": [
+        "advanced_multilabel/oof_chains::oof_logit__standard_all__weighted_bce__probability",
+        "advanced_multilabel/oof_chains::oof_logit__correlation_pruned__bce__probability",
+        "all_model_feature_objectives::oof_logit__pca_99__focal__probability"
+      ]
+    },
+    {
+      "family": "mlp",
+      "architecture": "joint",
+      "quality": "advanced_multilabel/mlp::mlp__pca_99__bce__compact",
+      "efficient": "advanced_multilabel/mlp::mlp__correlation_pruned__bce__compact",
+      "per_objective": [
+        "advanced_multilabel/mlp::mlp__pca_99__bce__compact",
+        "all_model_feature_objectives::mlp__pca_99__focal__compact",
+        "all_model_feature_objectives::mlp__pca_99__weighted_bce__compact",
+        "all_model_feature_objectives::mlp__pca_99__asymmetric__compact"
+      ]
+    }
+  ],
+  "finalists": [
+    "all_model_feature_objectives::boosted_chain__log_standard_all__focal",
+    "feature_objective_study::boosted_chain__correlation_pruned__bce",
+    "feature_objective_study::boosted_chain__log_standard_all__bce",
+    "all_model_feature_objectives::boosted_chain__log_standard_all__weighted_bce",
+    "all_model_feature_objectives::boosted_independent__correlation_pruned__focal",
+    "all_model_feature_objectives::boosted_independent__log_standard_all__weighted_bce",
+    "feature_objective_study::boosted_independent__log_standard_all__bce",
+    "advanced_multilabel/oof_chains::oof_boosted__standard_all__weighted_bce__probability",
+    "all_model_feature_objectives::oof_boosted__log_standard_all__weighted_bce__probability",
+    "all_model_feature_objectives::oof_boosted__correlation_pruned__focal__probability",
+    "advanced_multilabel/oof_chains::oof_boosted__correlation_pruned__bce__probability",
+    "advanced_multilabel/catboost::catboost__standard_all__row_weighted_bce__d4_150",
+    "advanced_multilabel/catboost::catboost__correlation_pruned__bce__d4_150",
+    "all_model_feature_objectives::catboost__correlation_pruned__smoothed_bce__d4_150",
+    "feature_objective_study::logit_chain__log_standard_all__bce",
+    "feature_objective_study::logit_chain__standard_all__bce",
+    "all_model_feature_objectives::logit_chain__log_standard_all__weighted_bce",
+    "all_model_feature_objectives::logit_chain__pca_99__focal",
+    "all_model_feature_objectives::logit_independent__log_standard_all__weighted_bce",
+    "all_model_feature_objectives::logit_independent__correlation_pruned__weighted_bce",
+    "feature_objective_study::logit_independent__log_standard_all__bce",
+    "all_model_feature_objectives::logit_independent__pca_99__focal",
+    "advanced_multilabel/oof_chains::oof_logit__standard_all__weighted_bce__probability",
+    "advanced_multilabel/oof_chains::oof_logit__standard_all__bce__probability",
+    "advanced_multilabel/oof_chains::oof_logit__correlation_pruned__bce__probability",
+    "all_model_feature_objectives::oof_logit__pca_99__focal__probability",
+    "advanced_multilabel/mlp::mlp__pca_99__bce__compact",
+    "advanced_multilabel/mlp::mlp__correlation_pruned__bce__compact",
+    "all_model_feature_objectives::mlp__pca_99__focal__compact",
+    "all_model_feature_objectives::mlp__pca_99__weighted_bce__compact",
+    "all_model_feature_objectives::mlp__pca_99__asymmetric__compact"
+  ],
+  "protocol_sha256": "6bc2d30df55063cd2c2304b30378c4e9a784b737d2197d0eb81018c218481af7",
+  "validation_sha256": "623368ef87b13814f44605700d4bfafb36cc069e95af2405a12b4e4cf86a8d2d",
+  "criterion": "Primary fixed-budget factorial; converged only; validation macro AP. Efficient tolerance0.01 AP; stable ID ties. No holdout scores used."
+}

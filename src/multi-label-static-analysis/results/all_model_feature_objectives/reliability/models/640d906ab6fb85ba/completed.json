@@ -1,0 +1,23 @@
+{
+  "configuration": "advanced_multilabel/oof_chains::oof_boosted__correlation_pruned__bce__probability",
+  "source_sha256": "c514c4c2843af8d3b78f61aaa13aa8a55f646a29ab50a0f1485d6f5a60b65ef4",
+  "reliability_implementation": {
+    "numeric_code_sha256": "bfff600d7395af20eccdc25742fd68e3489eb1859b164b4845181eb0782e20cb",
+    "inputs_module_sha256": "ac9fd8e6a7d389a86c3b6d88617a883473708e13c3e2914da13174ccfd7a694c",
+    "constants": {
+      "bootstrap_replicates": 200,
+      "seed": 603
+    },
+    "libraries": {
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "lightgbm": "4.7.0",
+      "py-tlsh": "5.0.0"
+    }
+  },
+  "evaluation_wall_s": 3.8188230419764295,
+  "evaluation_cpu_s": 3.81176099999999,
+  "peak_process_rss_mib": 709.859375,
+  "timing_scope": "Cached-score reliability evaluation and bootstrap; shared-process RSS highwater; not fitting or end-to-end latency"
+}

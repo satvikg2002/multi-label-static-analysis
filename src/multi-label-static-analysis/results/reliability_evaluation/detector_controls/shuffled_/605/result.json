@@ -1,0 +1,33 @@
+{
+  "seed": 605,
+  "shuffled": true,
+  "fit_rows": 400000,
+  "features": 696,
+  "rounds": 500,
+  "validation_auc": 0.48214199476891184,
+  "validation_ap": 0.4711202241244471,
+  "validation_auc_low": 0.47699680212524825,
+  "validation_auc_high": 0.4864904621284773,
+  "max_validation_probability_delta": null,
+  "training_wall_s": 67.89167100004852,
+  "training_cpu_s": 248.50195900000003,
+  "worker_wall_s": 68.39137862506323,
+  "worker_cpu_s": 249.79857199999998,
+  "peak_rss_mib": 3468.15625,
+  "timing_scope": "Fresh worker; input loading, fitting and validation prediction/diagnostics; no test/challenge prediction; imports before clock excluded",
+  "source_signature": {
+    "numeric_code_sha256": "bfff600d7395af20eccdc25742fd68e3489eb1859b164b4845181eb0782e20cb",
+    "inputs_module_sha256": "ac9fd8e6a7d389a86c3b6d88617a883473708e13c3e2914da13174ccfd7a694c",
+    "constants": {
+      "bootstrap_replicates": 200,
+      "seed": 603
+    },
+    "libraries": {
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "lightgbm": "4.7.0",
+      "py-tlsh": "5.0.0"
+    }
+  }
+}

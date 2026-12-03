@@ -1,0 +1,8 @@
+{
+  "radius": 30,
+  "exhaustive": true,
+  "lower_bound": "Standard TLSH header cost plus L1 distance on 128 two-bit bins; eps=0 KD superset, official tlsh.diff confirmation",
+  "scope": "Evaluation-only disjoint subsets of existing predictions; original training populations are unchanged",
+  "invalid_hashes": "Excluded from TLSH-disjoint claims, not assumed clean",
+  "wall_s": 160.50567950005643
+}

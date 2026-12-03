@@ -1,0 +1,12 @@
+{
+  "configuration": "feature_objective_study::blend_0536",
+  "evaluation_wall_s": 1.1981431250460446,
+  "evaluation_cpu_s": 1.1972059999999374,
+  "peak_process_rss_mib": 2333.25,
+  "timing_scope": "Cached-score evaluation and bootstrap; shared process RSS highwater; not training or measured end-to-end inference",
+  "component_cost_scope": "Sum of component costs; cached combination/scoring is not end-to-end latency",
+  "original_cost": {
+    "component_training_wall_s": 94.40671374899102,
+    "component_pipeline_wall_s_sum": 122.77575695706764
+  }
+}

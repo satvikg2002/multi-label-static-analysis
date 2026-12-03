@@ -1,0 +1,12 @@
+0:	learn: 0.4625105	test: 0.4655215	best: 0.4655215 (0)	total: 804ms	remaining: 1m 59s
+25:	learn: 0.0332448	test: 0.0294286	best: 0.0294286 (25)	total: 18.1s	remaining: 1m 26s
+50:	learn: 0.0260306	test: 0.0228442	best: 0.0228442 (50)	total: 36.2s	remaining: 1m 10s
+75:	learn: 0.0230122	test: 0.0205826	best: 0.0205826 (75)	total: 54.9s	remaining: 53.4s
+100:	learn: 0.0214051	test: 0.0194665	best: 0.0194665 (100)	total: 1m 12s	remaining: 35s
+125:	learn: 0.0200575	test: 0.0184957	best: 0.0184957 (125)	total: 1m 30s	remaining: 17.2s
+149:	learn: 0.0190405	test: 0.0177925	best: 0.0177925 (149)	total: 1m 48s	remaining: 0us
+
+bestTest = 0.0177924647
+bestIteration = 149
+
+PASS: catboost__pca_99__bce__d4_150: validation AP=0.6313; pipeline=141.0s

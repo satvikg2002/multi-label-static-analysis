@@ -1,0 +1,11 @@
+oof_boosted__standard_all__weighted_bce__probability__matched_teacher teacher stage 1: 99 iterations, 18.5s
+oof_boosted__standard_all__weighted_bce__probability__matched_teacher teacher stage 2: 48 iterations, 8.9s
+oof_boosted__standard_all__weighted_bce__probability__matched_teacher teacher stage 3: 13 iterations, 5.6s
+oof_boosted__standard_all__weighted_bce__probability__matched_teacher teacher stage 4: 8 iterations, 5.1s
+oof_boosted__standard_all__weighted_bce__probability__matched_teacher teacher stage 5: 51 iterations, 10.5s
+oof_boosted__standard_all__weighted_bce__probability__matched_teacher teacher stage 6: 1 iterations, 4.8s
+oof_boosted__standard_all__weighted_bce__probability__matched_teacher teacher stage 7: 100 iterations, 10.8s
+oof_boosted__standard_all__weighted_bce__probability__matched_teacher teacher stage 8: 99 iterations, 10.1s
+oof_boosted__standard_all__weighted_bce__probability__matched_teacher teacher stage 9: 10 iterations, 5.9s
+oof_boosted__standard_all__weighted_bce__probability__matched_teacher teacher stage 10: 14 iterations, 5.6s
+PASS: oof_boosted__standard_all__weighted_bce__probability__matched_teacher: validation AP=0.6727; pipeline=89.9s

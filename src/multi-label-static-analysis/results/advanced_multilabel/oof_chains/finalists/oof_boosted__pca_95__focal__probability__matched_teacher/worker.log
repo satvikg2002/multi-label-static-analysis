@@ -1,0 +1,11 @@
+oof_boosted__pca_95__focal__probability__matched_teacher teacher stage 1: 99 iterations, 12.6s
+oof_boosted__pca_95__focal__probability__matched_teacher teacher stage 2: 96 iterations, 9.8s
+oof_boosted__pca_95__focal__probability__matched_teacher teacher stage 3: 45 iterations, 5.8s
+oof_boosted__pca_95__focal__probability__matched_teacher teacher stage 4: 2 iterations, 3.5s
+oof_boosted__pca_95__focal__probability__matched_teacher teacher stage 5: 48 iterations, 6.6s
+oof_boosted__pca_95__focal__probability__matched_teacher teacher stage 6: 7 iterations, 3.7s
+oof_boosted__pca_95__focal__probability__matched_teacher teacher stage 7: 100 iterations, 7.7s
+oof_boosted__pca_95__focal__probability__matched_teacher teacher stage 8: 29 iterations, 4.3s
+oof_boosted__pca_95__focal__probability__matched_teacher teacher stage 9: 1 iterations, 3.3s
+oof_boosted__pca_95__focal__probability__matched_teacher teacher stage 10: 100 iterations, 9.4s
+PASS: oof_boosted__pca_95__focal__probability__matched_teacher: validation AP=0.6573; pipeline=104.4s

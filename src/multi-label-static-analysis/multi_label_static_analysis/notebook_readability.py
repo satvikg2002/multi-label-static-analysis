@@ -1,4 +1,4 @@
-"""Consistent, small teaching cells for the two current notebooks.
+"""Consistent, small teaching cells shared by the notebook builders.
 
 The builders remain the source of the analysis. This layout layer changes cell
 boundaries, formatting, comments and explanatory prose, not the calculations.

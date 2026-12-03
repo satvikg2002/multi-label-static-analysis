@@ -1,0 +1,10 @@
+configuration,reference,family,representation,loss,macro_ap_delta,micro_f1_delta,training_wall_ratio,pipeline_wall_ratio
+mlp__standard_all__weighted_bce__compact,mlp__standard_all__bce__compact,mlp,standard_all,weighted_bce,-0.03292827800038112,-0.060977262801169774,0.9904318681853546,0.8567955605524358
+mlp__standard_all__focal__compact,mlp__standard_all__bce__compact,mlp,standard_all,focal,-0.018274930278120216,-0.010562620668737477,1.026426891843005,0.8214549442531277
+mlp__standard_all__asymmetric__compact,mlp__standard_all__bce__compact,mlp,standard_all,asymmetric,-0.01934272722300867,-0.03865047299310764,1.1683207568359621,0.7678803785417787
+mlp__top_128__weighted_bce__compact,mlp__top_128__bce__compact,mlp,top_128,weighted_bce,-0.017436181597847766,-0.05181879191396355,1.0157637195620828,1.005900916612117
+mlp__top_128__focal__compact,mlp__top_128__bce__compact,mlp,top_128,focal,-0.01810718250645138,-0.006588545896486719,1.1529947977396793,1.0586042197961187
+mlp__top_128__asymmetric__compact,mlp__top_128__bce__compact,mlp,top_128,asymmetric,-0.02679858810000224,-0.036795736902088594,1.2386926343277487,1.0931732977317483
+mlp__pca_95__weighted_bce__compact,mlp__pca_95__bce__compact,mlp,pca_95,weighted_bce,-0.011203772130632617,-0.03988406048829207,1.008109833969594,0.7730009998716999
+mlp__pca_95__focal__compact,mlp__pca_95__bce__compact,mlp,pca_95,focal,-0.008207953857749417,-0.0022880661028850113,1.0410712557738762,0.754946986684393
+mlp__pca_95__asymmetric__compact,mlp__pca_95__bce__compact,mlp,pca_95,asymmetric,-0.022326606066355614,-0.028657224500199585,1.2407991630485917,0.7272281954587586

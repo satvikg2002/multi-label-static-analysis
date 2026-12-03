@@ -1,0 +1,5 @@
+configuration,split,available,rows,observed_rows
+all_model_feature_objectives::catboost__pca_99__smoothed_bce__d4_150,validation,True,38221,38221.0
+all_model_feature_objectives::catboost__pca_99__smoothed_bce__d4_150,test,False,0,
+all_model_feature_objectives::catboost__pca_99__smoothed_bce__d4_150,challenge,False,0,
+all_model_feature_objectives::catboost__pca_99__smoothed_bce__d4_150,challenge_win64,False,0,

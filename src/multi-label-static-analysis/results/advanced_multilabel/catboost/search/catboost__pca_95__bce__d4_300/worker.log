@@ -1,0 +1,18 @@
+0:	learn: 0.5648625	test: 0.5664599	best: 0.5664599 (0)	total: 748ms	remaining: 3m 43s
+25:	learn: 0.0470437	test: 0.0437296	best: 0.0437296 (25)	total: 15.7s	remaining: 2m 45s
+50:	learn: 0.0337994	test: 0.0299054	best: 0.0299054 (50)	total: 29.8s	remaining: 2m 25s
+75:	learn: 0.0287431	test: 0.0253581	best: 0.0253581 (75)	total: 45.7s	remaining: 2m 14s
+100:	learn: 0.0262115	test: 0.0231452	best: 0.0231452 (100)	total: 1m 1s	remaining: 2m 1s
+125:	learn: 0.0243625	test: 0.0216987	best: 0.0216987 (125)	total: 1m 18s	remaining: 1m 47s
+150:	learn: 0.0231262	test: 0.0207617	best: 0.0207617 (150)	total: 1m 33s	remaining: 1m 32s
+175:	learn: 0.0221464	test: 0.0200447	best: 0.0200447 (175)	total: 1m 49s	remaining: 1m 17s
+200:	learn: 0.0212979	test: 0.0193875	best: 0.0193875 (200)	total: 2m 6s	remaining: 1m 2s
+225:	learn: 0.0205492	test: 0.0188353	best: 0.0188353 (225)	total: 2m 22s	remaining: 46.6s
+250:	learn: 0.0198973	test: 0.0183957	best: 0.0183957 (250)	total: 2m 37s	remaining: 30.8s
+275:	learn: 0.0193314	test: 0.0179952	best: 0.0179952 (275)	total: 2m 52s	remaining: 15s
+299:	learn: 0.0188601	test: 0.0176753	best: 0.0176753 (299)	total: 3m 6s	remaining: 0us
+
+bestTest = 0.01767525802
+bestIteration = 299
+
+PASS: catboost__pca_95__bce__d4_300: validation AP=0.6370; pipeline=221.4s

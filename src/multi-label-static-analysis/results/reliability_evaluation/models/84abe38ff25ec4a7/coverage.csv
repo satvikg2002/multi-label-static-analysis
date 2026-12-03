@@ -1,0 +1,5 @@
+configuration,split,available,rows,observed_rows,reason
+feature_objective_study::blend_0681,validation,True,38221,38221.0,Exact archived identities and label columns verified
+feature_objective_study::blend_0681,test,False,0,,Raw predictions not retained; no fabricated or aggregate-reconstructed subset metrics
+feature_objective_study::blend_0681,challenge,False,0,,Raw predictions not retained; no fabricated or aggregate-reconstructed subset metrics
+feature_objective_study::blend_0681,challenge_win64,False,0,,Raw predictions not retained; no fabricated or aggregate-reconstructed subset metrics

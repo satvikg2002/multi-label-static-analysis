@@ -1,0 +1,11 @@
+oof_logit__pca_90__focal__probability oof stage 1: 22 iterations, 0.7s
+oof_logit__pca_90__focal__probability oof stage 2: 26 iterations, 0.6s
+oof_logit__pca_90__focal__probability oof stage 3: 22 iterations, 0.5s
+oof_logit__pca_90__focal__probability oof stage 4: 29 iterations, 0.6s
+oof_logit__pca_90__focal__probability oof stage 5: 23 iterations, 0.6s
+oof_logit__pca_90__focal__probability oof stage 6: 32 iterations, 0.8s
+oof_logit__pca_90__focal__probability oof stage 7: 10 iterations, 0.2s
+oof_logit__pca_90__focal__probability oof stage 8: 10 iterations, 0.4s
+oof_logit__pca_90__focal__probability oof stage 9: 25 iterations, 0.6s
+oof_logit__pca_90__focal__probability oof stage 10: 15 iterations, 0.4s
+PASS: oof_logit__pca_90__focal__probability: validation AP=0.4536; pipeline=81.1s

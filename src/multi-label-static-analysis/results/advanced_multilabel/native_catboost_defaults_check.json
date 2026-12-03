@@ -1,0 +1,17 @@
+{
+  "counter_calc_method": "SkipTest",
+  "simple_ctr": [
+    "Borders:CtrBorderCount=15:CtrBorderType=Uniform:TargetBorderCount=1:TargetBorderType=MinEntropy:Prior=0/1:Prior=0.5/1:Prior=1/1",
+    "Counter:CtrBorderCount=15:CtrBorderType=Uniform:Prior=0/1"
+  ],
+  "combinations_ctr": [
+    "Borders:CtrBorderCount=15:CtrBorderType=Uniform:TargetBorderCount=1:TargetBorderType=MinEntropy:Prior=0/1:Prior=0.5/1:Prior=1/1",
+    "Counter:CtrBorderCount=15:CtrBorderType=Uniform:Prior=0/1"
+  ],
+  "one_hot_max_size": 10,
+  "boosting_type": "Plain",
+  "leaf_estimation_iterations": 1,
+  "scope": "Synthetic ten-output default-parameter audit, not a benchmark result",
+  "validation_categorical_counter_frequencies_used": false,
+  "documentation": "https://catboost.ai/docs/en/references/training-parameters/ctr"
+}

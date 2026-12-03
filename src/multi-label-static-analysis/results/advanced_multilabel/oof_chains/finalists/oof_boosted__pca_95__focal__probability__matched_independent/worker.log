@@ -1,0 +1,11 @@
+oof_boosted__pca_95__focal__probability__matched_independent independent stage 1: 99 iterations, 12.6s
+oof_boosted__pca_95__focal__probability__matched_independent independent stage 2: 99 iterations, 9.3s
+oof_boosted__pca_95__focal__probability__matched_independent independent stage 3: 42 iterations, 5.3s
+oof_boosted__pca_95__focal__probability__matched_independent independent stage 4: 18 iterations, 3.9s
+oof_boosted__pca_95__focal__probability__matched_independent independent stage 5: 98 iterations, 9.4s
+oof_boosted__pca_95__focal__probability__matched_independent independent stage 6: 100 iterations, 9.1s
+oof_boosted__pca_95__focal__probability__matched_independent independent stage 7: 99 iterations, 7.3s
+oof_boosted__pca_95__focal__probability__matched_independent independent stage 8: 33 iterations, 4.1s
+oof_boosted__pca_95__focal__probability__matched_independent independent stage 9: 1 iterations, 3.2s
+oof_boosted__pca_95__focal__probability__matched_independent independent stage 10: 100 iterations, 8.8s
+PASS: oof_boosted__pca_95__focal__probability__matched_independent: validation AP=0.6964; pipeline=102.1s

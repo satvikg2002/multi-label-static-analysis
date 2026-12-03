@@ -1,0 +1,5 @@
+split,sha_overlap,exact_vector_overlap,exact_valid_tlsh_overlap
+validation,0,0,0
+calibration,0,0,0
+test,0,0,0
+challenge,0,0,0

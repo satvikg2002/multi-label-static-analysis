@@ -1,0 +1,5 @@
+configuration,split,available,rows,observed_rows,reason
+feature_objective_study::boosted_chain__standard_all__weighted_bce,validation,True,38221,38221,Exact archived identities and label columns verified
+feature_objective_study::boosted_chain__standard_all__weighted_bce,test,True,70195,70195,Exact archived identities and label columns verified
+feature_objective_study::boosted_chain__standard_all__weighted_bce,challenge,True,503,503,Exact archived identities and label columns verified
+feature_objective_study::boosted_chain__standard_all__weighted_bce,challenge_win64,True,109,109,Exact archived identities and label columns verified

@@ -25,16 +25,7 @@ def build(output):
         cell.metadata.update(stage=stage, title=title, stage_end=False)
         cells.append(cell)
 
-    md(
-        """# Multi-stage malware classifiers: logistic and boosted chains
-
-Test whether earlier behavior predictions help later labels. Compare matched independent heads with three fitting-derived orders and hard/probability feedback. Separate deployable scores from observed-label interventions that quantify propagation. Retain all 696 static features and the existing ten-tag populations."""
-    )
-    md(
-        """## 1. Freeze the experiment
-
-Logistic heads use C=1, unweighted loss and fitting-only scaling. Boosted heads use the previous regularized LightGBM preset: 31 leaves, minimum leaf 50, L2=5, 127 bins, learning rate 0.1, at most 100 rounds. Four numerical threads and sequential stages bound resource use."""
-    )
+    md('# Multi-stage malware classifiers: logistic and boosted chains\n\nCompare logistic and boosted classifier chains with independent heads. Freeze chain orders before held-out scoring and quantify how predecessor errors affect later labels.')
     code(
         "1_protocol",
         "Import the contained study components",
@@ -75,11 +66,7 @@ display(pd.Series(protocol))
 print('PASS: protocol, compute budget and diagnostic boundaries frozen.')
 """,
     )
-    md(
-        """## 2. Reuse verified data inputs
-
-Verify sealed prior input hashes, vector-cache identity, and matching logistic targets. Keep 298,688 observed fitting rows and the same chronological validation/calibration/test partitions. Unannotated malware remains excluded. The challenge is also reported separately for Win64. This milestone reuses ingestion; it does not re-download or re-vectorize data."""
-    )
+    md('## 2. Reuse verified data inputs\n\nVerify the same fitting rows, ten-tag vocabulary and cached inputs. Learn the dependency order from fitting labels only.')
     code(
         "2_inputs",
         "Verify populations and freeze fitting-only label orders",
@@ -98,20 +85,7 @@ display(pd.read_csv(REPORT/'fitting_label_phi.csv',index_col=0).round(3))
 print('PASS: identical rows/targets and 14 frozen configurations; orders use fitting labels only.')
 """,
     )
-    md(
-        """The dependency order starts with the label having the largest total positive phi association, then greedily adds the most associated remaining label. Frequency and reverse-frequency orders provide distinct controls. Associations describe the available weak labels; they do not establish causal relationships between malware behaviors."""
-    )
-    md(
-        """## 3. Train logistic chains
-
-At stage j, concatenate the original features and all earlier fitting labels. At prediction time replace those earlier labels with recursive predictions: binary decisions for hard feedback, probabilities for soft feedback. This is teacher-forced chain training, matching the standard cv=None formulation; temporal out-of-fold training is a separate future experiment."""
-    )
-    md(
-        """Each family has one independent control and six chains: three orders × two feedback modes. Logistic models fit the same teacher-forced inputs across feedback modes; their inference differs. Boosted models also use free-running validation inputs for early stopping, so feedback can change their retained trees. No evaluation labels enter ordinary prediction."""
-    )
-    md(
-        """Teacher forcing supplies binary predecessor inputs during training. Probability feedback supplies continuous inputs at inference, introducing a distribution mismatch, especially relevant to tree splits. Treat probability feedback as an explicit ablation. Predicting predecessor probabilities out of sample during training would address a different configuration; it is not implemented in this milestone."""
-    )
+    md('## 3. Train logistic chains\n\nTrain logistic stages with fitting-label prefixes; predict recursively using earlier scores or 0.5 decisions. Record convergence and cost.')
     code(
         "3_logit",
         "Run seven fresh-process logistic configurations",
@@ -124,11 +98,7 @@ display(logit[columns].sort_values('macro_average_precision',ascending=False))
 print('PASS: independent logistic control and six logistic chains trained and benchmarked.')
 """,
     )
-    md(
-        """## 4. Train boosted chains
-
-Each LightGBM stage constructs bins for its expanded inputs. The independent control reuses bins across heads, reflecting its real efficiency advantage. Report binning separately from boosting. Validation AP stopping receives only earlier predicted inputs. It never receives the observed validation prefix used by diagnostic interventions."""
-    )
+    md('## 4. Train boosted chains\n\nTrain boosted stages with the frozen settings. Early stopping uses free-running validation prefixes; test/challenge labels never enter fitting.')
     code(
         "4_boosted",
         "Run seven fresh-process LightGBM configurations",
@@ -141,14 +111,7 @@ benchmark.to_csv(REPORT/'validation_benchmark.csv',index=False)
 print('PASS: independent boosted control and six boosted chains trained and benchmarked.')
 """,
     )
-    md(
-        """Ordinary pipeline time includes preprocessing, binning, training and validation inference. Diagnostic interventions run afterward and have separate wall/CPU timers. Peak RSS is captured before interventions. All timings are single runs on this machine; they establish observed cost, not statistical speedup guarantees. Models remain in worker memory only."""
-    )
-    md(
-        """## 5. Freeze finalists, calibrate and evaluate
-
-Select the highest free-running validation macro AP chain within each model family, requiring converged logistic heads. Refit those two chains and their matched independent controls. Reproduce validation probabilities before accepting scores. Freeze internal feedback at 0.5; calibration changes final reporting thresholds only and does not alter the chain recursion."""
-    )
+    md('## 5. Freeze finalists, calibrate and evaluate\n\nRefit selected configurations and reproduce validation. Calibrate final thresholds separately, then score the previously inspected cohorts.')
     code(
         "5_holdouts",
         "Freeze family winners before accessing held-out scores",
@@ -180,17 +143,7 @@ display(comparison[comparison.policy.eq('default_0.5')][
 print('PASS: prior repository and tuned LightGBM scores compared on identical cohorts.')
 """,
     )
-    md(
-        """## 6. Quantify accumulated label effects
-
-Evaluate fixed models with free-running and observed-label prefixes. Their signed AP/F1 gap measures sensitivity to replacing earlier inputs. Correct the first k inputs and report changes on the same remaining labels; then correct one source input and rerun descendants. Outputs themselves are always model predictions, never overwritten with labels."""
-    )
-    md(
-        """These target-assisted interventions are diagnostic, not deployable performance. Hard-feedback corrections change wrong predecessor decisions. Probability-feedback corrections also replace uncertain correct predictions with observed 0/1 values. Improvements and damage are both counted. The full-prefix result is an oracle-input diagnostic, not a guaranteed upper bound."""
-    )
-    md(
-        """Read **chain AP gain = free-chain AP − independent AP** and **oracle AP gap = observed-prefix AP − free-chain AP**. For single-source and cumulative corrections, **net repairs = repaired decisions − introduced errors**. Differences are signed: negative values mean damage. These are fixed-model interventions, not causal estimates about malware behavior."""
-    )
+    md('## 6. Quantify accumulated label effects\n\nMeasure conditional errors, single-label cascades and target-assisted prefix corrections. Compare the same output labels; report repaired and introduced errors.')
     code(
         "6_propagation",
         "Aggregate stage, prefix and single-source effects",
@@ -217,9 +170,6 @@ display(cascades[cascades.split.eq('test')].sort_values('delta_ap',ascending=Fal
 print('PASS: accumulated prefix effects and every upstream-to-downstream intervention quantified.')
 """,
     )
-    md(
-        """Also condition each later decision on zero, one, two, or at least three earlier errors. Report denominators and positive support. These associations can reflect difficult samples rather than propagation. Different stages predict different labels, so declining raw AP by stage alone is not evidence of accumulating errors."""
-    )
     code(
         "6_propagation",
         "Compare cumulative corrections on the same ten outputs",
@@ -230,9 +180,6 @@ display(prefix[prefix.configuration.isin(choices.values()) & prefix.split.eq('te
      'all_labels_errors_introduced','all_labels_net_errors_repaired']])
 print('PASS: cumulative correction effects also use a fixed set of ten outputs.')
 """,
-    )
-    md(
-        """The fixed-output view always scores the same ten labels. Reconstruct it by adding oracle-prefix results for earlier stages to the saved corrected-suffix results. Earlier stages have only observed ancestors when their prefix is corrected. This needs no refitting and avoids interpreting changes in the recipient-label set as accumulated effects."""
     )
     code(
         "6_propagation",
@@ -245,17 +192,7 @@ display(diagnostic_coverage)
 print('PASS: diagnostic sample sizes and conditional denominators exported.')
 """,
     )
-    md(
-        """Diagnostics use a fixed row-ID hash sample: at most 5,000 validation and 12,000 test records; all 503 observed challenge records and all 109 observed Win64 challenge records are used. Ordinary model metrics use complete cohorts. Prefix-correction gains compare identical remaining labels at each k; recipient sets vary across k."""
-    )
-    md(
-        """AP requires positive support. If every remaining label lacks positives in a challenge cohort, suffix AP and AP gain remain undefined, not zero. The correction table reports the number of supported suffix labels. Decision-error repair counts remain defined even when AP is unavailable."""
-    )
-    md(
-        """## 7. Visualize and interpret
-
-Compare ordinary quality against compute, label-aligned stage effects, single-source cascade heatmaps and accumulated corrections. Prior test/challenge cohorts have already been inspected; additional comparisons remain exploratory. Missing individual tags are weak negatives and can distort both apparent dependencies and diagnostic corrections. No challenge label chooses orders, thresholds, stopping rounds or finalists."""
-    )
+    md('## 7. Visualize and interpret\n\nInspect stage effects and quality/compute tradeoffs. Diagnostic interventions are not deployable scores or causal estimates.')
     code(
         "7_findings",
         "Plot quality, resource costs and accumulated effects",
@@ -275,14 +212,7 @@ seal(P,REPORT,previous,choices)
 print('PASS: completed chain study sealed; prior files preserved; no classifier weights saved.')
 """,
     )
-    md(
-        """## 8. Audit stored results against earlier models
-
-Verify saved probabilities, thresholds, per-label scores and diagnostic artifacts. Check identical row IDs, targets and tag ordering across studies. Consolidate 36 prior logistic configurations, 18 LightGBM configurations and 14 current configurations. Archived baseline training-population differences and intentionally unretained probabilities remain explicit."""
-    )
-    md(
-        """Earlier training outputs retain their original execution record. Validation metrics are now recomputed from archived float32 probabilities; tiny ranking changes from score ties are logged in validation_precision_corrections.csv. The audit tables below are authoritative. Selected chains, held-out scores, timings and saved probabilities did not change."""
-    )
+    md('## 8. Audit stored results against earlier models\n\nRecompute metrics from saved float32 probabilities, preserve precision-correction records and compare earlier models. No predictive weights are saved.')
     code(
         "8_audit",
         "Verify archived results and consolidate earlier benchmarks",
@@ -321,9 +251,6 @@ display(complete_holdouts[complete_holdouts.configuration.isin(focus)
 seal(P,REPORT,previous,choices)
 print('PASS: 156 held-out records for 45 models saved; prior files unchanged; audit sealed.')
 """,
-    )
-    md(
-        """References: [ClassifierChain documentation](https://scikit-learn.org/stable/modules/generated/sklearn.multioutput.ClassifierChain.html) describes predecessor inputs, ordering and true-label training with cv=None. [LightGBM parameters](https://lightgbm.readthedocs.io/en/stable/Parameters.html) define the boosted heads. The prefix interventions and conditional-error analyses are this project's diagnostic design, not published EMBER2024 benchmark procedures."""
     )
     for stage in dict.fromkeys(
         c.metadata.stage for c in cells if c.cell_type == "code"

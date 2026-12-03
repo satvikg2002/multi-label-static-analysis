@@ -1,0 +1,32 @@
+alias,configuration,selection_reason,model_family,architecture,input_variant,learning_objective,normalization
+M01,logit_benchmark::standard_all_C1_none,Original validation-selected logistic baseline,Logistic regression,Independent heads,standard_all,BCE,Standardized
+M02,classifier_chains::logit_dependency_hard,Original validation-selected logit chain,Logistic regression,Teacher-forced chain,standard_all,BCE,Standardized
+M03,classifier_chains::boosted_dependency_hard,Original validation-selected boosted chain,LightGBM,Teacher-forced chain,raw_all,BCE,Raw
+M04,lightgbm_tuning::longer_small_steps,Original LightGBM quality selection/control,LightGBM,Independent heads,raw_all,BCE,Raw
+M05,lightgbm_tuning::larger_trees,Original LightGBM efficient selection/control,LightGBM,Independent heads,raw_all,BCE,Raw
+M06,lightgbm_tuning::repo_reference,Original LightGBM reference selection/control,LightGBM,Independent heads,raw_all,Class-weighted BCE,Raw
+M07,feature_objective_study::boosted_independent__standard_all__weighted_bce,Original feature/objective quality selection,LightGBM,Independent heads,standard_all,Class-weighted BCE,Raw
+M08,feature_objective_study::boosted_independent__standard_all__bce,Original feature/objective efficient selection,LightGBM,Independent heads,standard_all,BCE,Raw
+M09,feature_objective_study::blend_0151,Original validation-selected quality blend,Ensemble,Probability blend,Component-specific,Component-specific,Component-specific
+M10,feature_objective_study::blend_0685,Original validation-selected efficient blend,Ensemble,Probability blend,Component-specific,Component-specific,Component-specific
+M11,advanced_multilabel/catboost::catboost__standard_all__bce__d6_150,Original validation selection / frozen diagnostic representative,CatBoost,Multi-output,standard_all,BCE,Raw
+M12,advanced_multilabel/mlp::mlp__standard_all__bce__wide,Original validation selection / frozen diagnostic representative,MLP,Multi-output,standard_all,BCE,Standardized
+M13,advanced_multilabel/oof_chains::oof_boosted__standard_all__bce__hard,Original validation selection / frozen diagnostic representative,LightGBM,OOF chain,standard_all,BCE,Raw
+M14,advanced_multilabel/oof_chains::oof_logit__standard_all__weighted_bce__probability,Original validation selection / frozen diagnostic representative,Logistic regression,OOF chain,standard_all,Class-weighted BCE,Standardized
+M15,holdout_comparison::matched_lightgbm,Matched-population LightGBM control,LightGBM,Independent heads,raw_all,Class-weighted BCE,Raw
+M16,repository_baseline::top10_projection,Ten-tag projection of the same original 42-head fit,LightGBM,Independent heads,raw_all,Class-weighted BCE,Raw
+M17,repository_baseline::native42,Separate label-space appendix; never rank against ten-tag models,LightGBM,Independent heads,raw_all,Class-weighted BCE,Raw
+M18,all_model_feature_objectives::boosted_chain__log_standard_all__focal,Complete fixed-budget factorial: validation-selected quality boosted chain,LightGBM,Teacher-forced chain,log_standard_all,Focal loss,Raw
+M19,feature_objective_study::boosted_chain__correlation_pruned__bce,Complete fixed-budget factorial: validation-selected efficient boosted chain,LightGBM,Teacher-forced chain,correlation_pruned,BCE,Raw
+M20,all_model_feature_objectives::boosted_independent__correlation_pruned__focal,Complete fixed-budget factorial: validation-selected quality boosted independent,LightGBM,Independent heads,correlation_pruned,Focal loss,Raw
+M21,all_model_feature_objectives::boosted_independent__log_standard_all__weighted_bce,Complete fixed-budget factorial: validation-selected efficient boosted independent,LightGBM,Independent heads,log_standard_all,Class-weighted BCE,Raw
+M22,advanced_multilabel/oof_chains::oof_boosted__standard_all__weighted_bce__probability,Complete fixed-budget factorial: validation-selected quality boosted oof,LightGBM,OOF chain,standard_all,Class-weighted BCE,Raw
+M23,all_model_feature_objectives::oof_boosted__log_standard_all__weighted_bce__probability,Complete fixed-budget factorial: validation-selected efficient boosted oof,LightGBM,OOF chain,log_standard_all,Class-weighted BCE,Raw
+M24,advanced_multilabel/catboost::catboost__standard_all__row_weighted_bce__d4_150,Complete fixed-budget factorial: validation-selected quality catboost joint,CatBoost,Multi-output,standard_all,Row-weighted BCE,Raw
+M25,feature_objective_study::logit_chain__log_standard_all__bce,Complete fixed-budget factorial: validation-selected quality logit chain,Logistic regression,Teacher-forced chain,log_standard_all,BCE,Standardized
+M26,feature_objective_study::logit_chain__standard_all__bce,Complete fixed-budget factorial: validation-selected efficient logit chain,Logistic regression,Teacher-forced chain,standard_all,BCE,Standardized
+M27,all_model_feature_objectives::logit_independent__log_standard_all__weighted_bce,Complete fixed-budget factorial: validation-selected quality logit independent,Logistic regression,Independent heads,log_standard_all,Class-weighted BCE,Standardized
+M28,all_model_feature_objectives::logit_independent__correlation_pruned__weighted_bce,Complete fixed-budget factorial: validation-selected efficient logit independent,Logistic regression,Independent heads,correlation_pruned,Class-weighted BCE,Standardized
+M29,advanced_multilabel/oof_chains::oof_logit__standard_all__bce__probability,Complete fixed-budget factorial: validation-selected efficient logit oof,Logistic regression,OOF chain,standard_all,BCE,Standardized
+M30,advanced_multilabel/mlp::mlp__pca_99__bce__compact,Complete fixed-budget factorial: validation-selected quality mlp joint,MLP,Multi-output,pca_99,BCE,Standardized before PCA
+M31,advanced_multilabel/mlp::mlp__correlation_pruned__bce__compact,Complete fixed-budget factorial: validation-selected efficient mlp joint,MLP,Multi-output,correlation_pruned,BCE,Standardized

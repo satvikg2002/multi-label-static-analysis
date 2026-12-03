@@ -1,0 +1,30 @@
+{
+  "pilots": "CatBoost 25-round and MLP one-epoch timing pilots used fitting records only. No external validation/calibration/test/challenge labels were used; pilot scores are excluded from the benchmark.",
+  "runtime_fix": "Initial PyTorch smoke fitting failed when the LightGBM runtime had been eagerly imported. Neutral metrics now lazily load LightGBM only for legacy LightGBM training. Each new learner runs in its own fresh process; isolated end-to-end worker tests pass.",
+  "testing": "All 54 unit/integration tests passed before accepted validation scoring.",
+  "preprocessing": "Transform matrices exist only in worker memory. Retain small column lists and OOF probabilities; do not recreate the removed 10 GB derived-matrix cache.",
+  "older_provenance": "The previously documented acquisition-notebook checksum mismatch is preserved. This study protects the current pre-run notebook/report hashes without rewriting earlier manifests.",
+  "catboost_log_label": "Native CatBoost progress calls eval_set test; every eval_set passed during fitting is chronological validation, never the official held-out test/challenge cohorts.",
+  "input_clip_units": "The MLP clip10 ablation clips transformed model coordinates to [-10,10]. PCA is not whitened, so this is not a per-component ten-standard-deviation rule.",
+  "inner_fold_grouping": "Forward OOF folds are strictly time-separated and SHA-disjoint. They retain the prior outer SHA/TLSH/vector controls, but do not add an inner family/TLSH embargo; near-duplicate families within the fitting period can affect prefix confidence.",
+  "pca_metadata_export_fix": "A pre-OOF check found PCA n_components_ is a NumPy integer. The backend JSON adapter now converts scalar metadata to native Python scalars. No training arithmetic, grid, frozen training signature or accepted score changed.",
+  "resume_after_runner_exit": {
+    "recorded_at_utc": "2026-12-02T03:05:40.637439+00:00",
+    "completed_before_resume": {
+      "catboost": 21,
+      "mlp": 27,
+      "oof_chains": 25
+    },
+    "status": "No active training worker; completed requests reused, interrupted prefix worker rebuilt under unchanged protocol."
+  },
+  "timing_scope_details": "Fitting clocks wrap estimator APIs. LightGBM clocks include internal bin construction and stopping callbacks; MLP validation selection is separate. Advanced model_worker totals include worker-side data loading, transformation, fitting/selection, prediction and validation metric scoring; exclude process startup and pre-clock imports, score archive writing and diagnostics; lazy learner imports inside the fitting driver are included. Finalist/control workers additionally predict calibration and held-out rows; their held-out metrics are computed outside these clocks. Generator pipeline clocks exclude their input loading and archive writing. Shared selectors/generators are counted once in workflow totals and charged to every cold standalone OOF candidate. These component sums are not measured end-to-end latency; earlier studies retain their different scopes.",
+  "resumed_notebook_outputs": "OOF section 4 retains REUSE messages for its first 25 completed fits and fresh output for remaining fits. Cached results retain original measured costs; reuse is not reported as zero-cost training.",
+  "feedback_thresholds": "Hard-feedback stages use 0.5 internally. Reserved calibration changes final output decisions only; probability archives and downstream feedback remain fixed.",
+  "final_tests": "All 55 unit/integration tests passed after all training. This includes NumPy scalar metadata export and the actual boosted PCA worker path.",
+  "reporting_refresh": "All three notebooks retain exact original training-cell outputs. Reporting/audit cells were executed in fresh kernels after all studies; new cost breakdowns and matched resource tables were computed from saved worker results. No model refitting or selection change occurred during reporting.",
+  "final_validation_reproduction": "All 13 validation-selected finalists reproduced their archived float32 validation probabilities exactly; maximum absolute delta 0.",
+  "final_score_audit": "159 configuration/cohort records passed recomputation, including both held-out threshold policies, per-tag scores, calibration thresholds, strict temporal folds and matched first heads.",
+  "notebook_formatting": "All 11 notebooks validate and compile. Every code block has at most 27 lines; every markdown block has at most 55 words.",
+  "visual_review": "Inspected the propagation, quality/compute and learning-curve figures. Learning-curve legends explicitly identify feature/capacity variants because they compare objective-specific finalists; paired objective-effect tables remain the controlled comparisons. Updated CatBoost/MLP reporting cells were re-executed without fitting.",
+  "release": "Rebuilt code wheel and source archive offline. All source-archive payloads match the workspace; build-normalized TOML parses identically and its original bytes are preserved. All 11 notebooks, tests, instructions and lockfile are included in the source archive. Data, results, artifacts and caches are excluded."
+}

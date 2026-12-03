@@ -1,0 +1,6 @@
+check,status,scope
+Original candidate fitting implementations and numerical libraries,PASS,Frozen feature/objective and advanced-study signatures; current code agrees with archived fitting provenance
+OOF generator chronological prefixes,PASS,90 fold records; prefix-only source code and existing transform perturbation tests; prediction-block targets excluded
+Oracle/target-assisted prediction exclusion,PASS,Every registered score source is an ordinary prediction archive; diagnostic score archives are never registered
+Input metadata perturbation,PASS,"All six available formats: changing labels, tags, AV ratio, identity, scan dates, source and family leaves static inputs unchanged"
+Confidence of leakage conclusion,LIMITATION,Source/identity/sanity checks support reliability; cached outputs cannot prove absence of every data-collection artifact or verify unavailable historical label times

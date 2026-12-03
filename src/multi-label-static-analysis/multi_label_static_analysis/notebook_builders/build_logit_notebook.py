@@ -23,16 +23,7 @@ def build(output):
         assert len(c.source.splitlines()) <= 35, title
         cells.append(c)
 
-    md(
-        """# Multi-label logistic regression: validation and compute benchmark
-
-One binary logit classifier per top-ten native behavior tag. Compare representations from the feature analysis using the chronological fitting and validation periods. Calibration, test and challenge are not scored or used for selection. No classifier weights are saved. Run cells sequentially; each section ends with a check."""
-    )
-    md(
-        """## 1. Freeze the experiment
-
-Nine representations × two regularization strengths × two class-weight settings = 36 candidates. Every candidate sees the same eligible fitting rows. Selection uses validation macro average precision across the same ten native labels, with convergence required. Fixed-threshold F1 is reported separately; no thresholds are optimized here."""
-    )
+    md('# Multi-label logistic regression: validation and compute benchmark\n\nBenchmark independent logistic heads for the ten most frequent fitting-period tags. Compare 36 frozen feature, regularization and weighting configurations using validation only.')
     code(
         "1_scope",
         "Import the benchmark components",
@@ -75,11 +66,7 @@ display(pd.DataFrame(grid).drop(columns='columns'))
 print('PASS: candidate grid frozen before validation scoring.')
 """,
     )
-    md(
-        """## 2. Reconstruct verified inputs
-
-Re-read source records, reconstruct the prior SHA/TLSH controls, and verify the vector-cache fingerprint and raw-row alignment. Exact vector duplicates are purged across partitions. Existing feature rankings and subsets must match the current source cache. This reuses the analysis representation without silently assuming that row positions still match."""
-    )
+    md('## 2. Reconstruct verified inputs\n\nReconstruct chronological rows and duplicate controls. Verify source hashes and the shared 696-input cache before fitting.')
     code(
         "2_inputs",
         "Re-ingest metadata and verify vector alignment",
@@ -94,11 +81,7 @@ X, indices, audit = checked_vectors(P, meta, source_sha)
 print('PASS: source identity, chronology and 696-column inputs verified.')
 """,
     )
-    md(
-        """## 3. Define the learning population
-
-Select the ten most frequent native behavior tags on fitting records, preserving overlaps. Verify this ordering against the earlier analysis. Exclude unannotated malware from fitting and primary validation; missing individual tags remain imperfect negatives. Include benign records with zero targets. Annotated malware outside the top ten is retained as negative examples. These native tags replace the proposal-role mapping for this experiment."""
-    )
+    md('## 3. Define the learning population\n\nKeep benign and annotated malware rows, including annotations outside the top ten. Preserve overlapping labels; unannotated malware is excluded from primary scoring.')
     code(
         "3_targets",
         "Freeze the ten most frequent fitting-period tags",
@@ -132,17 +115,7 @@ gc.collect()
 print('PASS: workers receive fitting and validation targets only.')
 """,
     )
-    md(
-        """## 4. Transformations and timing protocol
-
-Fit median imputation and standard scaling on fitting rows only. Compare all 696 columns, log-count scaling, saved top-64/128/256 subsets, correlation pruning, and PCA at 90/95/99% variance. PCA is refitted on the complete eligible fitting population; previous sampled component counts are descriptive, not reused as fitted transformations."""
-    )
-    md(
-        """The saved feature rankings originally used malignancy and proposal-role targets. Their transfer to these ten native tags is an explicit candidate, rather than a new ten-tag supervised ranking. Timing starts after interpreter/library imports; peak RSS includes them."""
-    )
-    md(
-        """Each configuration runs in a fresh process with four BLAS threads and sequential label heads. Record preprocessing, classifier fitting, prediction/evaluation, total wall/CPU time, average CPU cores, and peak process RSS. Peak RSS includes transformations and data copies. Runs are single measurements on this machine, not replicated speed estimates or power measurements."""
-    )
+    md('## 4. Transformations and timing protocol\n\nCompare full inputs, log counts, top-64/128/256, correlation pruning and fitting-only PCA-90/95/99. Measure preprocessing, fitting CPU/wall time and peak memory.')
     code(
         "4_train",
         "Train every configuration and checkpoint its measurements",
@@ -156,11 +129,7 @@ display(benchmark.sort_values('macro_average_precision', ascending=False).head(1
 print('PASS: all candidate performance, convergence and compute records saved.')
 """,
     )
-    md(
-        """## 5. Compare validation quality and cost
-
-Average precision evaluates ranking without choosing a decision threshold. Micro-F1 uses 0.5, and macro-F1 weights each of the ten tags equally. Rank only fully converged candidates; retain failed convergence diagnostics instead of hiding them. The Pareto frontier shows candidates for which no other converged candidate is both faster and at least as accurate."""
-    )
+    md('## 5. Compare validation quality and cost\n\nSelect quality and efficient configurations using validation macro AP. Class weighting changes the training objective; held-out labels never select configurations.')
     code(
         "5_selection",
         "Choose the validation winner and the speed–quality frontier",
@@ -187,11 +156,7 @@ display(head_diagnostics)
 print('Chosen validation configuration:', best['id'])
 """,
     )
-    md(
-        """## 6. Visualize the trade-offs
-
-Compare end-to-end cost as well as fitting time: fewer PCA components may reduce classification cost while adding decomposition cost. Shared preprocessing is deliberately repeated for each isolated candidate, so reported totals represent a standalone fit. CPU seconds divided by wall seconds measures average process CPU use, which can exceed one core."""
-    )
+    md('## 6. Visualize the trade-offs\n\nInspect quality, feature effects and compute tradeoffs. Timings are single-run measurements; label annotation is incomplete.')
     code(
         "6_plots",
         "Plot validation performance against elapsed time and memory",
@@ -224,11 +189,7 @@ plt.show()
 print('PASS: performance/time/memory and training-load plots saved.')
 """,
     )
-    md(
-        """## 7. Interpretation and reproducibility
-
-This benchmark selects a validation candidate, not a final test result. Repeated validation comparisons introduce selection optimism. No selected model is refitted on validation, and no test/challenge performance is claimed. The missing historical score files are not reconstructed. Existing notebooks, analysis outputs and repository baseline results are preserved."""
-    )
+    md('## 7. Interpretation and reproducibility\n\nSave selected configurations and validation probabilities, then verify results. The separate holdout notebook handles frozen test/challenge evaluation.')
     code(
         "7_summary",
         "Summarize the outcome and seal the benchmark",
@@ -247,9 +208,6 @@ display(Markdown(f"Chosen validation candidate: **{best['id']}**. "
     f"total **{best['total_wall_s']:.1f}s**, peak RSS **{best['peak_rss_mb']:.0f} MiB**."))
 print('PASS: benchmark sealed; previous files unchanged; test set untouched.')
 """,
-    )
-    md(
-        """References: [LogisticRegression](https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html), [PCA](https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html). Both balanced and unweighted heads use L2 regularization and LBFGS, C ∈ {0.1, 1}, tolerance 0.001 and at most 300 iterations. Warnings and iteration counts are recorded per head."""
     )
     for stage in dict.fromkeys(
         c.metadata.stage for c in cells if c.cell_type == "code"

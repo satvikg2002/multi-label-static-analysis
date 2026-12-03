@@ -1,0 +1,12 @@
+command,status,exit_code,detail,scope
+verify,LEGACY PROVENANCE BLOCKED,1,FileNotFoundError: [Errno 2] No such file or directory: '/Users/satvik/Desktop/projects/multi-label-static-analysis/src/multi-label-static-analysis/results/historical/baseline_score_manifest.json',Historical implementations before notebook consolidation
+verify-baseline,LEGACY PROVENANCE BLOCKED,1,AssertionError: Recorded result changed or disappeared: src/multi-label-static-analysis/notebooks/ember2024_primary_analysis.ipynb,Historical implementations before notebook consolidation
+verify-logit,PASS,0,Retained numerical/structural checks passed,Historical implementations before notebook consolidation
+verify-holdouts,LEGACY PROVENANCE BLOCKED,1,AssertionError: Recorded result changed or disappeared: src/multi-label-static-analysis/notebooks/ember2024_win64_download.ipynb,Historical implementations before notebook consolidation
+verify-lgbm-tuning,LEGACY PROVENANCE BLOCKED,1,AssertionError: Recorded result changed or disappeared: src/multi-label-static-analysis/notebooks/ember2024_win64_download.ipynb,Historical implementations before notebook consolidation
+verify-chains,LEGACY PROVENANCE BLOCKED,1,AssertionError: Recorded result changed or disappeared: src/multi-label-static-analysis/notebooks/ember2024_win64_download.ipynb,Historical implementations before notebook consolidation
+verify-feature-objectives,LEGACY PROVENANCE BLOCKED,1,AssertionError: src/multi-label-static-analysis/notebooks/ember2024_win64_download.ipynb,Historical implementations before notebook consolidation
+verify-advanced-models,PASS,0,Retained numerical/structural checks passed,Historical implementations before notebook consolidation
+verify-reliability,PASS,0,Retained numerical/structural checks passed,Historical implementations before notebook consolidation
+verify-all-model-features,PASS,0,Retained numerical/structural checks passed,Historical implementations before notebook consolidation
+verify-final-results,PASS,0,Retained numerical/structural checks passed,Historical implementations before notebook consolidation

@@ -1,0 +1,5 @@
+configuration,split,available,rows,observed_rows,reason
+lightgbm_tuning::top_64_regularized,validation,True,38221,38221.0,Exact archived identities and label columns verified
+lightgbm_tuning::top_64_regularized,test,False,0,,Raw predictions not retained; no fabricated or aggregate-reconstructed subset metrics
+lightgbm_tuning::top_64_regularized,challenge,False,0,,Raw predictions not retained; no fabricated or aggregate-reconstructed subset metrics
+lightgbm_tuning::top_64_regularized,challenge_win64,False,0,,Raw predictions not retained; no fabricated or aggregate-reconstructed subset metrics

@@ -1,0 +1,4 @@
+configuration,validation_max_delta
+catboost__standard_all__bce__d6_150,0.0
+catboost__standard_all__row_weighted_bce__d4_150,0.0
+catboost__standard_all__smoothed_bce__d4_150,0.0

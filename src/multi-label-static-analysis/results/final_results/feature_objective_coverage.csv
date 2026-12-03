@@ -1,0 +1,229 @@
+model_family,architecture,input_variant,learning_objective,tested_configurations
+CatBoost,Multi-output,correlation_pruned,BCE,1
+CatBoost,Multi-output,correlation_pruned,Row-weighted BCE,1
+CatBoost,Multi-output,correlation_pruned,Smoothed BCE,1
+CatBoost,Multi-output,log_standard_all,BCE,1
+CatBoost,Multi-output,log_standard_all,Row-weighted BCE,1
+CatBoost,Multi-output,log_standard_all,Smoothed BCE,1
+CatBoost,Multi-output,pca_90,BCE,1
+CatBoost,Multi-output,pca_90,Row-weighted BCE,1
+CatBoost,Multi-output,pca_90,Smoothed BCE,1
+CatBoost,Multi-output,pca_95,BCE,3
+CatBoost,Multi-output,pca_95,Row-weighted BCE,1
+CatBoost,Multi-output,pca_95,Smoothed BCE,1
+CatBoost,Multi-output,pca_99,BCE,1
+CatBoost,Multi-output,pca_99,Row-weighted BCE,1
+CatBoost,Multi-output,pca_99,Smoothed BCE,1
+CatBoost,Multi-output,standard_all,BCE,3
+CatBoost,Multi-output,standard_all,Row-weighted BCE,1
+CatBoost,Multi-output,standard_all,Smoothed BCE,1
+CatBoost,Multi-output,top_128,BCE,3
+CatBoost,Multi-output,top_128,Row-weighted BCE,1
+CatBoost,Multi-output,top_128,Smoothed BCE,1
+CatBoost,Multi-output,top_256,BCE,1
+CatBoost,Multi-output,top_256,Row-weighted BCE,1
+CatBoost,Multi-output,top_256,Smoothed BCE,1
+CatBoost,Multi-output,top_64,BCE,1
+CatBoost,Multi-output,top_64,Row-weighted BCE,1
+CatBoost,Multi-output,top_64,Smoothed BCE,1
+LightGBM,Independent heads,correlation_pruned,BCE,2
+LightGBM,Independent heads,correlation_pruned,Class-weighted BCE,1
+LightGBM,Independent heads,correlation_pruned,Focal loss,1
+LightGBM,Independent heads,log_standard_all,BCE,2
+LightGBM,Independent heads,log_standard_all,Class-weighted BCE,1
+LightGBM,Independent heads,log_standard_all,Focal loss,1
+LightGBM,Independent heads,pca_90,BCE,2
+LightGBM,Independent heads,pca_90,Class-weighted BCE,1
+LightGBM,Independent heads,pca_90,Focal loss,1
+LightGBM,Independent heads,pca_95,BCE,2
+LightGBM,Independent heads,pca_95,Class-weighted BCE,1
+LightGBM,Independent heads,pca_95,Focal loss,2
+LightGBM,Independent heads,pca_99,BCE,2
+LightGBM,Independent heads,pca_99,Class-weighted BCE,1
+LightGBM,Independent heads,pca_99,Focal loss,1
+LightGBM,Independent heads,raw_all,BCE,8
+LightGBM,Independent heads,raw_all,Class-weighted BCE,3
+LightGBM,Independent heads,standard_all,BCE,2
+LightGBM,Independent heads,standard_all,Class-weighted BCE,2
+LightGBM,Independent heads,standard_all,Focal loss,1
+LightGBM,Independent heads,top_128,BCE,5
+LightGBM,Independent heads,top_128,Class-weighted BCE,4
+LightGBM,Independent heads,top_128,Focal loss,4
+LightGBM,Independent heads,top_256,BCE,2
+LightGBM,Independent heads,top_256,Class-weighted BCE,1
+LightGBM,Independent heads,top_256,Focal loss,1
+LightGBM,Independent heads,top_64,BCE,5
+LightGBM,Independent heads,top_64,Class-weighted BCE,4
+LightGBM,Independent heads,top_64,Focal loss,4
+LightGBM,OOF chain,correlation_pruned,BCE,1
+LightGBM,OOF chain,correlation_pruned,Class-weighted BCE,1
+LightGBM,OOF chain,correlation_pruned,Focal loss,1
+LightGBM,OOF chain,log_standard_all,BCE,1
+LightGBM,OOF chain,log_standard_all,Class-weighted BCE,1
+LightGBM,OOF chain,log_standard_all,Focal loss,1
+LightGBM,OOF chain,pca_90,BCE,1
+LightGBM,OOF chain,pca_90,Class-weighted BCE,1
+LightGBM,OOF chain,pca_90,Focal loss,1
+LightGBM,OOF chain,pca_95,BCE,2
+LightGBM,OOF chain,pca_95,Class-weighted BCE,1
+LightGBM,OOF chain,pca_95,Focal loss,1
+LightGBM,OOF chain,pca_99,BCE,1
+LightGBM,OOF chain,pca_99,Class-weighted BCE,1
+LightGBM,OOF chain,pca_99,Focal loss,1
+LightGBM,OOF chain,standard_all,BCE,2
+LightGBM,OOF chain,standard_all,Class-weighted BCE,1
+LightGBM,OOF chain,standard_all,Focal loss,1
+LightGBM,OOF chain,top_128,BCE,2
+LightGBM,OOF chain,top_128,Class-weighted BCE,1
+LightGBM,OOF chain,top_128,Focal loss,1
+LightGBM,OOF chain,top_256,BCE,1
+LightGBM,OOF chain,top_256,Class-weighted BCE,1
+LightGBM,OOF chain,top_256,Focal loss,1
+LightGBM,OOF chain,top_64,BCE,1
+LightGBM,OOF chain,top_64,Class-weighted BCE,1
+LightGBM,OOF chain,top_64,Focal loss,1
+LightGBM,Teacher-forced chain,correlation_pruned,BCE,1
+LightGBM,Teacher-forced chain,correlation_pruned,Class-weighted BCE,1
+LightGBM,Teacher-forced chain,correlation_pruned,Focal loss,1
+LightGBM,Teacher-forced chain,log_standard_all,BCE,1
+LightGBM,Teacher-forced chain,log_standard_all,Class-weighted BCE,1
+LightGBM,Teacher-forced chain,log_standard_all,Focal loss,1
+LightGBM,Teacher-forced chain,pca_90,BCE,1
+LightGBM,Teacher-forced chain,pca_90,Class-weighted BCE,1
+LightGBM,Teacher-forced chain,pca_90,Focal loss,1
+LightGBM,Teacher-forced chain,pca_95,BCE,1
+LightGBM,Teacher-forced chain,pca_95,Class-weighted BCE,1
+LightGBM,Teacher-forced chain,pca_95,Focal loss,2
+LightGBM,Teacher-forced chain,pca_99,BCE,1
+LightGBM,Teacher-forced chain,pca_99,Class-weighted BCE,1
+LightGBM,Teacher-forced chain,pca_99,Focal loss,1
+LightGBM,Teacher-forced chain,raw_all,BCE,6
+LightGBM,Teacher-forced chain,standard_all,BCE,2
+LightGBM,Teacher-forced chain,standard_all,Class-weighted BCE,2
+LightGBM,Teacher-forced chain,standard_all,Focal loss,1
+LightGBM,Teacher-forced chain,top_128,BCE,1
+LightGBM,Teacher-forced chain,top_128,Class-weighted BCE,1
+LightGBM,Teacher-forced chain,top_128,Focal loss,1
+LightGBM,Teacher-forced chain,top_256,BCE,1
+LightGBM,Teacher-forced chain,top_256,Class-weighted BCE,1
+LightGBM,Teacher-forced chain,top_256,Focal loss,1
+LightGBM,Teacher-forced chain,top_64,BCE,1
+LightGBM,Teacher-forced chain,top_64,Class-weighted BCE,1
+LightGBM,Teacher-forced chain,top_64,Focal loss,1
+Logistic regression,Independent heads,correlation_pruned,BCE,4
+Logistic regression,Independent heads,correlation_pruned,Class-weighted BCE,3
+Logistic regression,Independent heads,correlation_pruned,Focal loss,1
+Logistic regression,Independent heads,log_standard_all,BCE,3
+Logistic regression,Independent heads,log_standard_all,Class-weighted BCE,3
+Logistic regression,Independent heads,log_standard_all,Focal loss,1
+Logistic regression,Independent heads,pca_90,BCE,3
+Logistic regression,Independent heads,pca_90,Class-weighted BCE,3
+Logistic regression,Independent heads,pca_90,Focal loss,1
+Logistic regression,Independent heads,pca_95,BCE,3
+Logistic regression,Independent heads,pca_95,Class-weighted BCE,3
+Logistic regression,Independent heads,pca_95,Focal loss,1
+Logistic regression,Independent heads,pca_99,BCE,3
+Logistic regression,Independent heads,pca_99,Class-weighted BCE,3
+Logistic regression,Independent heads,pca_99,Focal loss,1
+Logistic regression,Independent heads,standard_all,BCE,4
+Logistic regression,Independent heads,standard_all,Class-weighted BCE,4
+Logistic regression,Independent heads,standard_all,Focal loss,2
+Logistic regression,Independent heads,top_128,BCE,3
+Logistic regression,Independent heads,top_128,Class-weighted BCE,3
+Logistic regression,Independent heads,top_128,Focal loss,1
+Logistic regression,Independent heads,top_256,BCE,3
+Logistic regression,Independent heads,top_256,Class-weighted BCE,3
+Logistic regression,Independent heads,top_256,Focal loss,1
+Logistic regression,Independent heads,top_64,BCE,3
+Logistic regression,Independent heads,top_64,Class-weighted BCE,3
+Logistic regression,Independent heads,top_64,Focal loss,1
+Logistic regression,OOF chain,correlation_pruned,BCE,1
+Logistic regression,OOF chain,correlation_pruned,Class-weighted BCE,1
+Logistic regression,OOF chain,correlation_pruned,Focal loss,1
+Logistic regression,OOF chain,log_standard_all,BCE,1
+Logistic regression,OOF chain,log_standard_all,Class-weighted BCE,1
+Logistic regression,OOF chain,log_standard_all,Focal loss,1
+Logistic regression,OOF chain,pca_90,BCE,1
+Logistic regression,OOF chain,pca_90,Class-weighted BCE,1
+Logistic regression,OOF chain,pca_90,Focal loss,1
+Logistic regression,OOF chain,pca_95,BCE,2
+Logistic regression,OOF chain,pca_95,Class-weighted BCE,1
+Logistic regression,OOF chain,pca_95,Focal loss,1
+Logistic regression,OOF chain,pca_99,BCE,1
+Logistic regression,OOF chain,pca_99,Class-weighted BCE,1
+Logistic regression,OOF chain,pca_99,Focal loss,1
+Logistic regression,OOF chain,standard_all,BCE,2
+Logistic regression,OOF chain,standard_all,Class-weighted BCE,1
+Logistic regression,OOF chain,standard_all,Focal loss,1
+Logistic regression,OOF chain,top_128,BCE,2
+Logistic regression,OOF chain,top_128,Class-weighted BCE,1
+Logistic regression,OOF chain,top_128,Focal loss,1
+Logistic regression,OOF chain,top_256,BCE,1
+Logistic regression,OOF chain,top_256,Class-weighted BCE,1
+Logistic regression,OOF chain,top_256,Focal loss,1
+Logistic regression,OOF chain,top_64,BCE,1
+Logistic regression,OOF chain,top_64,Class-weighted BCE,1
+Logistic regression,OOF chain,top_64,Focal loss,1
+Logistic regression,Teacher-forced chain,correlation_pruned,BCE,2
+Logistic regression,Teacher-forced chain,correlation_pruned,Class-weighted BCE,1
+Logistic regression,Teacher-forced chain,correlation_pruned,Focal loss,1
+Logistic regression,Teacher-forced chain,log_standard_all,BCE,1
+Logistic regression,Teacher-forced chain,log_standard_all,Class-weighted BCE,1
+Logistic regression,Teacher-forced chain,log_standard_all,Focal loss,1
+Logistic regression,Teacher-forced chain,pca_90,BCE,1
+Logistic regression,Teacher-forced chain,pca_90,Class-weighted BCE,1
+Logistic regression,Teacher-forced chain,pca_90,Focal loss,1
+Logistic regression,Teacher-forced chain,pca_95,BCE,1
+Logistic regression,Teacher-forced chain,pca_95,Class-weighted BCE,1
+Logistic regression,Teacher-forced chain,pca_95,Focal loss,1
+Logistic regression,Teacher-forced chain,pca_99,BCE,1
+Logistic regression,Teacher-forced chain,pca_99,Class-weighted BCE,1
+Logistic regression,Teacher-forced chain,pca_99,Focal loss,1
+Logistic regression,Teacher-forced chain,standard_all,BCE,7
+Logistic regression,Teacher-forced chain,standard_all,Class-weighted BCE,2
+Logistic regression,Teacher-forced chain,standard_all,Focal loss,2
+Logistic regression,Teacher-forced chain,top_128,BCE,1
+Logistic regression,Teacher-forced chain,top_128,Class-weighted BCE,1
+Logistic regression,Teacher-forced chain,top_128,Focal loss,1
+Logistic regression,Teacher-forced chain,top_256,BCE,1
+Logistic regression,Teacher-forced chain,top_256,Class-weighted BCE,1
+Logistic regression,Teacher-forced chain,top_256,Focal loss,1
+Logistic regression,Teacher-forced chain,top_64,BCE,1
+Logistic regression,Teacher-forced chain,top_64,Class-weighted BCE,1
+Logistic regression,Teacher-forced chain,top_64,Focal loss,1
+MLP,Multi-output,correlation_pruned,Asymmetric loss,1
+MLP,Multi-output,correlation_pruned,BCE,1
+MLP,Multi-output,correlation_pruned,Class-weighted BCE,1
+MLP,Multi-output,correlation_pruned,Focal loss,1
+MLP,Multi-output,log_standard_all,Asymmetric loss,1
+MLP,Multi-output,log_standard_all,BCE,1
+MLP,Multi-output,log_standard_all,Class-weighted BCE,1
+MLP,Multi-output,log_standard_all,Focal loss,1
+MLP,Multi-output,pca_90,Asymmetric loss,1
+MLP,Multi-output,pca_90,BCE,1
+MLP,Multi-output,pca_90,Class-weighted BCE,1
+MLP,Multi-output,pca_90,Focal loss,1
+MLP,Multi-output,pca_95,Asymmetric loss,1
+MLP,Multi-output,pca_95,BCE,4
+MLP,Multi-output,pca_95,Class-weighted BCE,1
+MLP,Multi-output,pca_95,Focal loss,1
+MLP,Multi-output,pca_99,Asymmetric loss,1
+MLP,Multi-output,pca_99,BCE,1
+MLP,Multi-output,pca_99,Class-weighted BCE,1
+MLP,Multi-output,pca_99,Focal loss,1
+MLP,Multi-output,standard_all,Asymmetric loss,1
+MLP,Multi-output,standard_all,BCE,4
+MLP,Multi-output,standard_all,Class-weighted BCE,1
+MLP,Multi-output,standard_all,Focal loss,1
+MLP,Multi-output,top_128,Asymmetric loss,1
+MLP,Multi-output,top_128,BCE,4
+MLP,Multi-output,top_128,Class-weighted BCE,1
+MLP,Multi-output,top_128,Focal loss,1
+MLP,Multi-output,top_256,Asymmetric loss,1
+MLP,Multi-output,top_256,BCE,1
+MLP,Multi-output,top_256,Class-weighted BCE,1
+MLP,Multi-output,top_256,Focal loss,1
+MLP,Multi-output,top_64,Asymmetric loss,1
+MLP,Multi-output,top_64,BCE,1
+MLP,Multi-output,top_64,Class-weighted BCE,1
+MLP,Multi-output,top_64,Focal loss,1

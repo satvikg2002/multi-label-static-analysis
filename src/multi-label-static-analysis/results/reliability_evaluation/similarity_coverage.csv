@@ -1,0 +1,4 @@
+cohort,reference_rows,query_rows,valid_query_hashes,near_rows,exact_comparisons
+validation,400000,59945,59945,27017,30009
+calibration,459945,59929,59929,26368,29723
+test_and_challenge,519874,126205,126205,47202,52782

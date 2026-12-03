@@ -1,0 +1,11 @@
+oof_logit__standard_all__weighted_bce__probability__matched_teacher teacher stage 1: 48 iterations, 2.7s
+oof_logit__standard_all__weighted_bce__probability__matched_teacher teacher stage 2: 38 iterations, 1.4s
+oof_logit__standard_all__weighted_bce__probability__matched_teacher teacher stage 3: 55 iterations, 2.2s
+oof_logit__standard_all__weighted_bce__probability__matched_teacher teacher stage 4: 57 iterations, 2.3s
+oof_logit__standard_all__weighted_bce__probability__matched_teacher teacher stage 5: 63 iterations, 2.6s
+oof_logit__standard_all__weighted_bce__probability__matched_teacher teacher stage 6: 82 iterations, 3.5s
+oof_logit__standard_all__weighted_bce__probability__matched_teacher teacher stage 7: 24 iterations, 0.9s
+oof_logit__standard_all__weighted_bce__probability__matched_teacher teacher stage 8: 30 iterations, 1.2s
+oof_logit__standard_all__weighted_bce__probability__matched_teacher teacher stage 9: 65 iterations, 2.5s
+oof_logit__standard_all__weighted_bce__probability__matched_teacher teacher stage 10: 55 iterations, 2.2s
+PASS: oof_logit__standard_all__weighted_bce__probability__matched_teacher: validation AP=0.5260; pipeline=50.1s

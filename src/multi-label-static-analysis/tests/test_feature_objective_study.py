@@ -215,7 +215,7 @@ class FeatureObjectiveTests(unittest.TestCase):
         import nbformat
         from multi_label_static_analysis.config import project_paths
         from multi_label_static_analysis.feature_objective_study import freeze
-        from multi_label_static_analysis.notebook_builders.build_feature_objective_study import (
+        from multi_label_static_analysis.notebook_builders.build_all_model_study import (
             build,
         )
 

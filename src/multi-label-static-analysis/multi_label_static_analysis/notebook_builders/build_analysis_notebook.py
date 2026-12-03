@@ -439,6 +439,6 @@ The historical baseline comparison is retained with a checksum under `results/hi
 assert_no_models(ART); verify_score_reference(P.historical)
 print('PASS: primary analysis complete; zero classifier fits, zero saved models, baseline reference verified.')
 ''','11_findings_reference')
-from multi_label_static_analysis.notebook_readability import readable_notebook
+from multi_label_static_analysis.notebook_readability import readable_notebook, compact_notebook
 nb.cells=cells
-nb=readable_notebook(nb,kind='analysis'); out.parent.mkdir(parents=True,exist_ok=True); nbf.write(nb,out); print(out)
+nb=compact_notebook(readable_notebook(nb,kind='analysis')); out.parent.mkdir(parents=True,exist_ok=True); nbf.write(nb,out); print(out)

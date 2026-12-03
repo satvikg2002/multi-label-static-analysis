@@ -1,0 +1,11 @@
+oof_logit__pca_95__bce__hard oof stage 1: 36 iterations, 1.9s
+oof_logit__pca_95__bce__hard oof stage 2: 27 iterations, 0.8s
+oof_logit__pca_95__bce__hard oof stage 3: 37 iterations, 1.9s
+oof_logit__pca_95__bce__hard oof stage 4: 31 iterations, 1.1s
+oof_logit__pca_95__bce__hard oof stage 5: 14 iterations, 0.4s
+oof_logit__pca_95__bce__hard oof stage 6: 39 iterations, 1.1s
+oof_logit__pca_95__bce__hard oof stage 7: 15 iterations, 0.5s
+oof_logit__pca_95__bce__hard oof stage 8: 20 iterations, 0.7s
+oof_logit__pca_95__bce__hard oof stage 9: 20 iterations, 1.6s
+oof_logit__pca_95__bce__hard oof stage 10: 14 iterations, 0.5s
+PASS: oof_logit__pca_95__bce__hard: validation AP=0.4881; pipeline=111.6s

@@ -1,0 +1,43 @@
+label_index,positives,negatives,threshold,reason,tag
+0,133,36130,1.0,calibration F1 maximum; highest threshold on ties,adware
+1,6,36257,0.5,insufficient calibration support,antiav
+2,36,36227,1.0,calibration F1 maximum; highest threshold on ties,autorun
+3,177,36086,1.0,calibration F1 maximum; highest threshold on ties,backdoor
+4,12,36251,0.5,insufficient calibration support,banker
+5,3,36260,0.5,insufficient calibration support,blocker
+6,38,36225,0.00011944648576900363,calibration F1 maximum; highest threshold on ties,bypassuac
+7,1976,34287,0.3303031921386719,calibration F1 maximum; highest threshold on ties,coinminer
+8,20,36243,0.34814536571502686,calibration F1 maximum; highest threshold on ties,cracktool
+9,8,36255,0.5,insufficient calibration support,cryptor
+10,1,36262,0.5,insufficient calibration support,ddos
+11,1,36262,0.5,insufficient calibration support,delfiles
+12,3,36260,0.5,insufficient calibration support,disabler
+13,27,36236,1.0,calibration F1 maximum; highest threshold on ties,dllhijack
+14,6,36257,0.5,insufficient calibration support,dllhijacker
+15,325,35938,0.8005184531211853,calibration F1 maximum; highest threshold on ties,downloader
+16,108,36155,1.0,calibration F1 maximum; highest threshold on ties,dropper
+17,222,36041,0.9999793171882629,calibration F1 maximum; highest threshold on ties,encoder
+18,39,36224,1.0,calibration F1 maximum; highest threshold on ties,exploit
+19,226,36037,1.0,calibration F1 maximum; highest threshold on ties,gamehack
+20,0,36263,0.5,insufficient calibration support,gametool
+21,200,36063,1.0,calibration F1 maximum; highest threshold on ties,hacktool
+22,143,36120,1.0,calibration F1 maximum; highest threshold on ties,injector
+23,7,36256,0.5,insufficient calibration support,joke
+24,42,36221,1.0,calibration F1 maximum; highest threshold on ties,keylogger
+25,37,36226,0.0006187776452861726,calibration F1 maximum; highest threshold on ties,loader
+26,51,36212,0.0020036089699715376,calibration F1 maximum; highest threshold on ties,packed
+27,269,35994,0.7495883703231812,calibration F1 maximum; highest threshold on ties,passwordstealer
+28,5,36258,0.5,insufficient calibration support,patcher
+29,0,36263,0.5,insufficient calibration support,psdownload
+30,98,36165,1.0,calibration F1 maximum; highest threshold on ties,pua
+31,161,36102,1.0,calibration F1 maximum; highest threshold on ties,ransom
+32,118,36145,1.0,calibration F1 maximum; highest threshold on ties,remoteshell
+33,117,36146,1.0,calibration F1 maximum; highest threshold on ties,riskware
+34,37,36226,1.0,calibration F1 maximum; highest threshold on ties,rootkit
+35,1,36262,0.5,insufficient calibration support,runner
+36,51,36212,0.9998837113380432,calibration F1 maximum; highest threshold on ties,selfdel
+37,287,35976,0.9996629953384399,calibration F1 maximum; highest threshold on ties,spyware
+38,174,36089,0.6771315336227417,calibration F1 maximum; highest threshold on ties,stealer
+39,1579,34684,0.6683351397514343,calibration F1 maximum; highest threshold on ties,virus
+40,6,36257,0.5,insufficient calibration support,wiper
+41,46,36217,1.0,calibration F1 maximum; highest threshold on ties,worm

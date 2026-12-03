@@ -1,0 +1,11 @@
+oof_boosted__top_256__bce__probability oof stage 1: 100 iterations, 8.5s
+oof_boosted__top_256__bce__probability oof stage 2: 100 iterations, 6.2s
+oof_boosted__top_256__bce__probability oof stage 3: 100 iterations, 5.9s
+oof_boosted__top_256__bce__probability oof stage 4: 37 iterations, 3.0s
+oof_boosted__top_256__bce__probability oof stage 5: 100 iterations, 6.5s
+oof_boosted__top_256__bce__probability oof stage 6: 99 iterations, 6.1s
+oof_boosted__top_256__bce__probability oof stage 7: 99 iterations, 4.8s
+oof_boosted__top_256__bce__probability oof stage 8: 100 iterations, 4.8s
+oof_boosted__top_256__bce__probability oof stage 9: 95 iterations, 7.6s
+oof_boosted__top_256__bce__probability oof stage 10: 100 iterations, 6.2s
+PASS: oof_boosted__top_256__bce__probability: validation AP=0.7300; pipeline=229.6s

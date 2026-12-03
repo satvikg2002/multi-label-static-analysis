@@ -1,0 +1,11 @@
+oof_boosted__pca_95__bce__hard oof stage 1: 100 iterations, 12.6s
+oof_boosted__pca_95__bce__hard oof stage 2: 98 iterations, 9.3s
+oof_boosted__pca_95__bce__hard oof stage 3: 42 iterations, 5.3s
+oof_boosted__pca_95__bce__hard oof stage 4: 21 iterations, 4.3s
+oof_boosted__pca_95__bce__hard oof stage 5: 100 iterations, 9.3s
+oof_boosted__pca_95__bce__hard oof stage 6: 99 iterations, 9.1s
+oof_boosted__pca_95__bce__hard oof stage 7: 100 iterations, 7.2s
+oof_boosted__pca_95__bce__hard oof stage 8: 4 iterations, 3.7s
+oof_boosted__pca_95__bce__hard oof stage 9: 73 iterations, 9.3s
+oof_boosted__pca_95__bce__hard oof stage 10: 100 iterations, 8.6s
+PASS: oof_boosted__pca_95__bce__hard: validation AP=0.7280; pipeline=276.5s

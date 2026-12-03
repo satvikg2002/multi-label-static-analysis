@@ -1,0 +1,5 @@
+configuration,split,available,rows,observed_rows,reason
+advanced_multilabel/mlp::mlp__pca_95__bce__wide,validation,True,38221,38221.0,Exact archived identities and label columns verified
+advanced_multilabel/mlp::mlp__pca_95__bce__wide,test,False,0,,Raw predictions not retained; no fabricated or aggregate-reconstructed subset metrics
+advanced_multilabel/mlp::mlp__pca_95__bce__wide,challenge,False,0,,Raw predictions not retained; no fabricated or aggregate-reconstructed subset metrics
+advanced_multilabel/mlp::mlp__pca_95__bce__wide,challenge_win64,False,0,,Raw predictions not retained; no fabricated or aggregate-reconstructed subset metrics

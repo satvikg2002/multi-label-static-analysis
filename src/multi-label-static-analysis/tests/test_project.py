@@ -6,6 +6,23 @@ from multi_label_static_analysis.config import project_paths
 from multi_label_static_analysis.data_analysis import binary_anova,feature_dictionary,common_extractors,vectorize_record,assert_no_models,verify_score_reference,stream_metadata
 P=project_paths(Path(__file__)); ROOT=P.root
 class AnalysisTests(unittest.TestCase):
+    def test_all_notebooks_keep_the_primary_code_first_style(self):
+        import nbformat
+        for path in sorted((P.project/'notebooks').glob('*.ipynb')):
+            notebook=nbformat.read(path,4)
+            nbformat.validate(notebook)
+            code=[c for c in notebook.cells if c.cell_type=='code']
+            markdown=[c for c in notebook.cells if c.cell_type=='markdown']
+            stages={c.metadata['stage'] for c in code}
+            self.assertLessEqual(len(markdown),len(stages)+1,path.name)
+            for cell in code:
+                self.assertTrue(cell.source.startswith('# '),path.name)
+                self.assertLessEqual(len(cell.source.splitlines()),27,path.name)
+                compile(cell.source,path.name,'exec')
+                self.assertFalse(any(o.output_type=='error' for o in cell.outputs),path.name)
+            for cell in markdown:
+                self.assertLessEqual(len(cell.source.split()),55,path.name)
+
     def test_later_studies_do_not_hide_modified_or_deleted_recorded_files(self):
         import hashlib
         from multi_label_static_analysis.data_analysis import recorded_files_unchanged
@@ -79,11 +96,11 @@ class AnalysisTests(unittest.TestCase):
             self.assertEqual(sum(bool(c.metadata['stage_end']) for c in code), 11)
             for cell in n.cells:
                 if cell.cell_type == 'markdown':
-                    self.assertLessEqual(len(cell.source.split()), 70)
+                    self.assertLessEqual(len(cell.source.split()), 55)
             for c in code:
                 compile(c.source,c.metadata['stage'],'exec')
                 self.assertTrue(c.source.startswith('# '))
-                self.assertLessEqual(len(c.source.splitlines()), 35)
+                self.assertLessEqual(len(c.source.splitlines()), 27)
                 self.assertTrue(c.metadata['title'])
                 for token in ['joblib.load','joblib.dump','LGBMClassifier(','LogisticRegression(','MLPClassifier(']: self.assertNotIn(token,c.source)
             before=out.read_bytes(); result=subprocess.run(args,cwd=d,text=True,capture_output=True)

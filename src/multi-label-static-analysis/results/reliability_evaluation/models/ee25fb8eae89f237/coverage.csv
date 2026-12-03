@@ -1,0 +1,5 @@
+configuration,split,available,rows,observed_rows,reason
+feature_objective_study::boosted_independent__pca_95__focal,validation,True,38221,38221.0,Exact archived identities and label columns verified
+feature_objective_study::boosted_independent__pca_95__focal,test,False,0,,Raw predictions not retained; no fabricated or aggregate-reconstructed subset metrics
+feature_objective_study::boosted_independent__pca_95__focal,challenge,False,0,,Raw predictions not retained; no fabricated or aggregate-reconstructed subset metrics
+feature_objective_study::boosted_independent__pca_95__focal,challenge_win64,False,0,,Raw predictions not retained; no fabricated or aggregate-reconstructed subset metrics

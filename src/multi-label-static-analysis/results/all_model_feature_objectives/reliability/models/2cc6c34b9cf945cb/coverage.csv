@@ -1,0 +1,5 @@
+configuration,split,available,rows,observed_rows
+all_model_feature_objectives::logit_independent__top_256__weighted_bce,validation,True,38221,38221.0
+all_model_feature_objectives::logit_independent__top_256__weighted_bce,test,False,0,
+all_model_feature_objectives::logit_independent__top_256__weighted_bce,challenge,False,0,
+all_model_feature_objectives::logit_independent__top_256__weighted_bce,challenge_win64,False,0,

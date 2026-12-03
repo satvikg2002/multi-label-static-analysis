@@ -1,0 +1,11 @@
+oof_boosted__standard_all__bce__probability oof stage 1: 100 iterations, 17.3s
+oof_boosted__standard_all__bce__probability oof stage 2: 100 iterations, 12.5s
+oof_boosted__standard_all__bce__probability oof stage 3: 29 iterations, 6.2s
+oof_boosted__standard_all__bce__probability oof stage 4: 7 iterations, 4.9s
+oof_boosted__standard_all__bce__probability oof stage 5: 100 iterations, 13.1s
+oof_boosted__standard_all__bce__probability oof stage 6: 96 iterations, 11.3s
+oof_boosted__standard_all__bce__probability oof stage 7: 100 iterations, 10.6s
+oof_boosted__standard_all__bce__probability oof stage 8: 10 iterations, 5.3s
+oof_boosted__standard_all__bce__probability oof stage 9: 63 iterations, 10.4s
+oof_boosted__standard_all__bce__probability oof stage 10: 99 iterations, 12.8s
+PASS: oof_boosted__standard_all__bce__probability: validation AP=0.7483; pipeline=257.2s

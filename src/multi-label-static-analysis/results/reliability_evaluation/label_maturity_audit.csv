@@ -1,0 +1,7 @@
+split,scan_date_available,last_scan_after_next_prediction_period,interpretation
+fit,400000,96435.0,Latest scan dates do not identify earliest label availability. Retrospective mature-label benchmark; no strict prospective claim.
+validation,59945,47860.0,Latest scan dates do not identify earliest label availability. Retrospective mature-label benchmark; no strict prospective claim.
+calibration,59929,48614.0,Latest scan dates do not identify earliest label availability. Retrospective mature-label benchmark; no strict prospective claim.
+test,119892,,Latest scan dates do not identify earliest label availability. Retrospective mature-label benchmark; no strict prospective claim.
+challenge,6313,,Latest scan dates do not identify earliest label availability. Retrospective mature-label benchmark; no strict prospective claim.
+challenge_win64,812,,Latest scan dates do not identify earliest label availability. Retrospective mature-label benchmark; no strict prospective claim.

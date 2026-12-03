@@ -1,0 +1,17 @@
+{
+  "completed": true,
+  "configurations": 1130,
+  "configuration_splits": 1360,
+  "confusion_groups": 13932,
+  "reviewed_files": 64,
+  "wall_s": 164.41359108302277,
+  "limitation": "Independent replay supports numerical correctness, not complete annotation truth, absence of every leakage mechanism or confirmatory performance on already-inspected cohorts.",
+  "detector_groups": 42,
+  "refit_finalists": 31,
+  "feedback_items": 7,
+  "strict_legacy_provenance_complete": false,
+  "active_notebooks": 13,
+  "removed_superseded_notebooks": 3,
+  "removed_superseded_builders": 3,
+  "original_execution_records_preserved": true
+}

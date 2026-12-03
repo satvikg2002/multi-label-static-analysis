@@ -1,0 +1,26 @@
+{
+  "reason": "Complete the already-frozen Win64 challenge cohort for the two repository reference views by exact subsetting of retained all-format challenge predictions. Evaluation rules, selections, control fits and prior predictions unchanged.",
+  "previous_protocol_sha256": "8cc2cc30dcdd721f26e50521609ffce2a8046ac23ad635385a6ab1e99143bb23",
+  "updated_protocol_sha256": "6321f2d1485ecc72e74891c40658de73a1472efe116287cbbe6dff26c34e75b0",
+  "original_evaluation_costs": {
+    "repository_baseline::native42": {
+      "configuration": "repository_baseline::native42",
+      "evaluation_wall_s": 16.465128542040475,
+      "evaluation_cpu_s": 16.44290100000012,
+      "peak_process_rss_mib": 2333.25,
+      "timing_scope": "Cached-score evaluation and bootstrap; shared process RSS highwater; not training or measured end-to-end inference",
+      "component_cost_scope": "Same archived 42-head fit; top-ten projection is not a separate trained model",
+      "original_cost": {}
+    },
+    "repository_baseline::top10_projection": {
+      "configuration": "repository_baseline::top10_projection",
+      "evaluation_wall_s": 4.9059001670684665,
+      "evaluation_cpu_s": 4.9017579999999725,
+      "peak_process_rss_mib": 2333.25,
+      "timing_scope": "Cached-score evaluation and bootstrap; shared process RSS highwater; not training or measured end-to-end inference",
+      "component_cost_scope": "Same archived 42-head fit; top-ten projection is not a separate trained model",
+      "original_cost": {}
+    }
+  },
+  "numeric_implementation_unchanged": true
+}

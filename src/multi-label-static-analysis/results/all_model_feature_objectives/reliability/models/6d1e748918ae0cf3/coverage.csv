@@ -1,0 +1,5 @@
+configuration,split,available,rows,observed_rows
+all_model_feature_objectives::mlp__correlation_pruned__weighted_bce__compact,validation,True,38221,38221.0
+all_model_feature_objectives::mlp__correlation_pruned__weighted_bce__compact,test,False,0,
+all_model_feature_objectives::mlp__correlation_pruned__weighted_bce__compact,challenge,False,0,
+all_model_feature_objectives::mlp__correlation_pruned__weighted_bce__compact,challenge_win64,False,0,

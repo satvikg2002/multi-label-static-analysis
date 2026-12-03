@@ -1,0 +1,5 @@
+configuration,split,available,rows,observed_rows,reason
+advanced_multilabel/mlp::mlp__pca_95__focal__compact,validation,True,38221,38221,Exact archived identities and label columns verified
+advanced_multilabel/mlp::mlp__pca_95__focal__compact,test,True,70195,70195,Exact archived identities and label columns verified
+advanced_multilabel/mlp::mlp__pca_95__focal__compact,challenge,True,503,503,Exact archived identities and label columns verified
+advanced_multilabel/mlp::mlp__pca_95__focal__compact,challenge_win64,True,109,109,Exact archived identities and label columns verified

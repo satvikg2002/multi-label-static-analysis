@@ -1,0 +1,11 @@
+oof_logit__top_128__focal__probability oof stage 1: 25 iterations, 0.4s
+oof_logit__top_128__focal__probability oof stage 2: 16 iterations, 0.2s
+oof_logit__top_128__focal__probability oof stage 3: 16 iterations, 0.2s
+oof_logit__top_128__focal__probability oof stage 4: 25 iterations, 0.3s
+oof_logit__top_128__focal__probability oof stage 5: 18 iterations, 0.2s
+oof_logit__top_128__focal__probability oof stage 6: 33 iterations, 0.4s
+oof_logit__top_128__focal__probability oof stage 7: 7 iterations, 0.1s
+oof_logit__top_128__focal__probability oof stage 8: 11 iterations, 0.2s
+oof_logit__top_128__focal__probability oof stage 9: 19 iterations, 0.3s
+oof_logit__top_128__focal__probability oof stage 10: 19 iterations, 0.3s
+PASS: oof_logit__top_128__focal__probability: validation AP=0.4174; pipeline=119.5s

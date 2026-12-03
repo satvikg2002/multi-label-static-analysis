@@ -1,0 +1,11 @@
+oof_logit__correlation_pruned__bce__probability__matched_teacher teacher stage 1: 41 iterations, 2.9s
+oof_logit__correlation_pruned__bce__probability__matched_teacher teacher stage 2: 20 iterations, 0.8s
+oof_logit__correlation_pruned__bce__probability__matched_teacher teacher stage 3: 20 iterations, 0.8s
+oof_logit__correlation_pruned__bce__probability__matched_teacher teacher stage 4: 18 iterations, 0.7s
+oof_logit__correlation_pruned__bce__probability__matched_teacher teacher stage 5: 16 iterations, 0.7s
+oof_logit__correlation_pruned__bce__probability__matched_teacher teacher stage 6: 26 iterations, 1.1s
+oof_logit__correlation_pruned__bce__probability__matched_teacher teacher stage 7: 12 iterations, 0.6s
+oof_logit__correlation_pruned__bce__probability__matched_teacher teacher stage 8: 16 iterations, 0.7s
+oof_logit__correlation_pruned__bce__probability__matched_teacher teacher stage 9: 18 iterations, 0.7s
+oof_logit__correlation_pruned__bce__probability__matched_teacher teacher stage 10: 15 iterations, 0.6s
+PASS: oof_logit__correlation_pruned__bce__probability__matched_teacher: validation AP=0.5286; pipeline=101.7s

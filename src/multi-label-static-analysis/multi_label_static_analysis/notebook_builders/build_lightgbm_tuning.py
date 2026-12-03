@@ -21,16 +21,7 @@ def build(output):
         c.metadata.update(stage=stage, title=title, stage_end=False)
         cells.append(c)
 
-    md(
-        """# LightGBM tuning: quality, training cost and decision thresholds
-
-Compare 18 frozen configurations against the pinned repository behavior-tag configuration. Use the same ten tags and observed fitting/validation populations as logistic regression. Select by validation only. Calibrate thresholds on the reserved calibration period, then evaluate only frozen finalists. Existing holdouts have already been inspected; this is not a new blind benchmark."""
-    )
-    md(
-        """## 1. Freeze the study
-
-The local reference uses 696 shared features, Win64 fitting rows and ten tags. It adapts the [repository configuration](https://github.com/FutureComputing4AI/EMBER2024/blob/0ef753e81d98bf209f71b03cd331dfc190b5b54d/examples/lgbm_config_tag.json); it does not reproduce the paper's full 2,568-feature, multi-format experiment. Compare improvements within this controlled local study."""
-    )
+    md('# LightGBM tuning: quality, training cost and decision thresholds\n\nCompare 18 frozen LightGBM configurations with the local repository reference. Use validation for model selection and reserved calibration for thresholds; held-out comparisons remain exploratory.')
     code(
         "1_scope",
         "Import the study components",
@@ -73,11 +64,7 @@ display(pd.DataFrame([{'id':c['id'],'representation':c['representation'],
 print('PASS: 18-candidate grid frozen before scoring.')
 """,
     )
-    md(
-        """## 2. Verify the learning populations
-
-Reconstruct source identities, chronological partitions and exact similarity controls. Freeze the same ten fitting-frequency tags and reuse the verified 696-column cache. Training and primary evaluation exclude unannotated malware. Other observed tags remain imperfect negatives. Calibration is the final six official training weeks, after the validation window."""
-    )
+    md('## 2. Verify the learning populations\n\nVerify the same ten tags, chronological identities and observed-label fitting cohort. Preserve unknown-annotation masks and prior probabilities.')
     code(
         "2_inputs",
         "Audit source data and feature-cache alignment",
@@ -127,17 +114,7 @@ gc.collect()
 print('PASS: identical fitting/validation populations; calibration and holdouts separated.')
 """,
     )
-    md(
-        """## 3. Configuration hypotheses
-
-Test weighting, AP versus AUC early stopping, bounded leaf updates, tree/leaf size, regularization, learning rate, bin count and thread count. Transfer fitting-only top-64/128/256 and correlation-pruned subsets. PCA at 90/95/99% is refitted on fitting rows; its components are continuous and never marked categorical."""
-    )
-    md(
-        """Trees use raw static inputs, without scaling or median imputation. Only PCA needs fitting-only imputation and standardization. A log-count variant tests whether a monotonic transformation adds value after histogram binning. Saved feature rankings originated from malignancy/proposal-role targets, so transfer to the ten-tag problem is an empirical candidate."""
-    )
-    md(
-        """Each candidate runs in a fresh process. Measure preprocessing, bin construction, boosting, inference, CPU time and peak RSS. Four threads are capped, except an explicit one-thread ablation. Timers exclude interpreter imports; peak RSS includes them. These are single-run local measurements, not statistically established speedups."""
-    )
+    md('## 3. Configuration hypotheses\n\nTest feature subsets/PCA, class weights, learning steps, tree capacity and stopping metrics. A stopping-metric change is not a learning-objective change.')
     code(
         "3_search",
         "Train the frozen grid using validation stopping only",
@@ -149,11 +126,7 @@ display(benchmark.sort_values('macro_average_precision',ascending=False))
 print('PASS: all candidates measured; test and challenge not used for selection.')
 """,
     )
-    md(
-        """## 4. Select quality and efficiency finalists
-
-Choose highest validation macro AP. Also choose the fastest end-to-end candidate within 0.01 absolute AP of that winner. Freeze this tolerance now; never change it after inspecting holdouts. Retain the repository reference. The Pareto frontier identifies non-dominated validation quality/time points; fixed-threshold F1 is a separate diagnostic."""
-    )
+    md('## 4. Select quality and efficiency finalists\n\nSelect validation-quality and near-quality efficient finalists. Report training/preprocessing wall and CPU time, inference and peak memory.')
     code(
         "4_selection",
         "Freeze finalists and compute improvements over the reference",
@@ -193,14 +166,7 @@ fig.savefig(REPORT/'validation_quality_compute.png',dpi=150)
 plt.show()
 """,
     )
-    md(
-        """## 5. Separate threshold selection from model selection
-
-Refit only the frozen finalists and reproduce their validation probabilities. Select per-tag F1 thresholds using calibration labels only, requiring 20 positives and 20 negatives; otherwise retain 0.5. Highest thresholds break ties conservatively. Show default and calibrated policies for every finalist so threshold effects are not mistaken for better ranking."""
-    )
-    md(
-        """Evaluate the frozen finalists on the already-inspected official test and annotated challenge cohorts. Also report Win64 challenge separately. No held-out label changes boosting rounds, feature choices, finalists or thresholds. Challenge annotations cover a small selected subset and do not provide binary detection FPR."""
-    )
+    md('## 5. Separate threshold selection from model selection\n\nReproduce validation after refitting. Calibrate thresholds separately, then compare frozen test/challenge scores on identical cohorts.')
     code(
         "5_evaluation",
         "Calibrate and score only the frozen finalists",
@@ -227,11 +193,7 @@ print('Repository reference probability delta:',reference_delta)
 print('PASS: baseline implementation matches the previous population-matched LightGBM.')
 """,
     )
-    md(
-        """## 6. Interpret improvements and preserve the record
-
-Validation gains describe this bounded local search; repeated use of one validation period can create selection optimism. Training-time differences include binning/preprocessing trade-offs. Calibration can improve threshold metrics without changing AP. Existing test/challenge results are exploratory confirmations, not fresh external evidence of superiority over the paper."""
-    )
+    md('## 6. Interpret improvements and preserve the record\n\nSave paired quality/cost comparisons, per-tag results and plots. Preserve earlier studies and document timing/population differences.')
     code(
         "6_outputs",
         "Visualize the finalists and threshold effects",
@@ -269,9 +231,6 @@ display(Markdown(f"Validation AP: reference **{reference.macro_average_precision
     f"measured total-time ratio **{fast.total_speed_ratio:.2f}×** versus reference."))
 print('PASS: prior files preserved; complete tuning, calibration and holdout audit sealed.')
 """,
-    )
-    md(
-        """References: [LightGBM parameters](https://lightgbm.readthedocs.io/en/stable/Parameters.html), [EMBER2024 paper](https://arxiv.org/abs/2506.05074). AP early stopping aligns the stopping metric with our validation objective; bounded leaf updates and reduced tree/bin sizes are explicit hypotheses rather than assumed improvements."""
     )
     code(
         "6_outputs",

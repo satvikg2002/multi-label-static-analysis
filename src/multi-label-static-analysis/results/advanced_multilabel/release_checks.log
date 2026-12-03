@@ -1,0 +1,5 @@
+PASS: source archive contains all 11 current notebooks, tests, instructions and uv lock. Source bytes match; build-normalized TOML is semantically identical and its original preserved. Generated package metadata validated. Data, results and caches excluded.
+PASS: wheel includes current model orchestration and builder; no data, results or caches.
+.gitignore 1 bytes 684888c0ebb17f374298b65ee2807526c066094c701bcc7ebbe1c1095f494fc1
+multi_label_static_analysis-0.1.0-py3-none-any.whl 197958 bytes ce887e9a8977f16fb4f3bb40f764e37dab64665e0de1ae84fea09be217e5a2bb
+multi_label_static_analysis-0.1.0.tar.gz 2509513 bytes aa6cc0b6b689f2418f87c356991416e2d4a40b007eedad6083801cc462b840fa

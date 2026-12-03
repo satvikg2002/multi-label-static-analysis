@@ -1,0 +1,23 @@
+{
+  "configuration": "all_model_feature_objectives::boosted_chain__pca_99__focal",
+  "source_sha256": "3d6f4c2786e589bd793bb1cfb7c3792140cee9f8c6060083231f6939f5b16e33",
+  "reliability_implementation": {
+    "numeric_code_sha256": "bfff600d7395af20eccdc25742fd68e3489eb1859b164b4845181eb0782e20cb",
+    "inputs_module_sha256": "ac9fd8e6a7d389a86c3b6d88617a883473708e13c3e2914da13174ccfd7a694c",
+    "constants": {
+      "bootstrap_replicates": 200,
+      "seed": 603
+    },
+    "libraries": {
+      "numpy": "2.5.4",
+      "scipy": "1.18.1",
+      "scikit-learn": "1.9.1",
+      "lightgbm": "4.7.0",
+      "py-tlsh": "5.0.0"
+    }
+  },
+  "evaluation_wall_s": 1.0663564580027014,
+  "evaluation_cpu_s": 1.0603830000000016,
+  "peak_process_rss_mib": 709.859375,
+  "timing_scope": "Cached-score reliability evaluation and bootstrap; shared-process RSS highwater; not fitting or end-to-end latency"
+}

@@ -1,0 +1,11 @@
+oof_boosted__top_128__focal__probability oof stage 1: 100 iterations, 5.0s
+oof_boosted__top_128__focal__probability oof stage 2: 97 iterations, 3.8s
+oof_boosted__top_128__focal__probability oof stage 3: 41 iterations, 2.0s
+oof_boosted__top_128__focal__probability oof stage 4: 23 iterations, 1.5s
+oof_boosted__top_128__focal__probability oof stage 5: 100 iterations, 3.8s
+oof_boosted__top_128__focal__probability oof stage 6: 100 iterations, 3.7s
+oof_boosted__top_128__focal__probability oof stage 7: 100 iterations, 3.1s
+oof_boosted__top_128__focal__probability oof stage 8: 100 iterations, 2.9s
+oof_boosted__top_128__focal__probability oof stage 9: 1 iterations, 1.0s
+oof_boosted__top_128__focal__probability oof stage 10: 98 iterations, 3.4s
+PASS: oof_boosted__top_128__focal__probability: validation AP=0.6794; pipeline=169.6s

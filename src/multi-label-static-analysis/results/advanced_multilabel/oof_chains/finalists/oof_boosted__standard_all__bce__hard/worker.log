@@ -1,0 +1,11 @@
+oof_boosted__standard_all__bce__hard oof stage 1: 100 iterations, 18.1s
+oof_boosted__standard_all__bce__hard oof stage 2: 74 iterations, 10.9s
+oof_boosted__standard_all__bce__hard oof stage 3: 37 iterations, 6.8s
+oof_boosted__standard_all__bce__hard oof stage 4: 99 iterations, 11.8s
+oof_boosted__standard_all__bce__hard oof stage 5: 100 iterations, 13.7s
+oof_boosted__standard_all__bce__hard oof stage 6: 100 iterations, 12.8s
+oof_boosted__standard_all__bce__hard oof stage 7: 94 iterations, 9.9s
+oof_boosted__standard_all__bce__hard oof stage 8: 10 iterations, 4.9s
+oof_boosted__standard_all__bce__hard oof stage 9: 93 iterations, 12.5s
+oof_boosted__standard_all__bce__hard oof stage 10: 100 iterations, 11.2s
+PASS: oof_boosted__standard_all__bce__hard: validation AP=0.7840; pipeline=267.3s

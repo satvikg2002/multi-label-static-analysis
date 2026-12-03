@@ -1,0 +1,11 @@
+label_index,positives,negatives,threshold,reason,tag
+0,1579,34684,0.5262501239776611,calibration F1 maximum; highest threshold on ties,virus
+1,1976,34287,0.5515277981758118,calibration F1 maximum; highest threshold on ties,coinminer
+2,269,35994,0.1377193033695221,calibration F1 maximum; highest threshold on ties,passwordstealer
+3,174,36089,0.11661816388368607,calibration F1 maximum; highest threshold on ties,stealer
+4,325,35938,0.12767444550991058,calibration F1 maximum; highest threshold on ties,downloader
+5,287,35976,0.14420126378536224,calibration F1 maximum; highest threshold on ties,spyware
+6,222,36041,0.4510851502418518,calibration F1 maximum; highest threshold on ties,encoder
+7,51,36212,0.5113323330879211,calibration F1 maximum; highest threshold on ties,selfdel
+8,177,36086,0.20062434673309326,calibration F1 maximum; highest threshold on ties,backdoor
+9,226,36037,0.09983322769403458,calibration F1 maximum; highest threshold on ties,gamehack

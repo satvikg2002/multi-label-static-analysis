@@ -1,0 +1,11 @@
+oof_logit__top_128__bce__hard oof stage 1: 35 iterations, 0.4s
+oof_logit__top_128__bce__hard oof stage 2: 23 iterations, 0.2s
+oof_logit__top_128__bce__hard oof stage 3: 17 iterations, 0.2s
+oof_logit__top_128__bce__hard oof stage 4: 16 iterations, 0.2s
+oof_logit__top_128__bce__hard oof stage 5: 7 iterations, 0.1s
+oof_logit__top_128__bce__hard oof stage 6: 20 iterations, 0.2s
+oof_logit__top_128__bce__hard oof stage 7: 9 iterations, 0.1s
+oof_logit__top_128__bce__hard oof stage 8: 12 iterations, 0.1s
+oof_logit__top_128__bce__hard oof stage 9: 8 iterations, 0.1s
+oof_logit__top_128__bce__hard oof stage 10: 11 iterations, 0.1s
+PASS: oof_logit__top_128__bce__hard: validation AP=0.4160; pipeline=115.6s

@@ -1,0 +1,5 @@
+configuration,validation_max_delta
+mlp__standard_all__bce__wide,0.0
+mlp__pca_95__focal__compact,0.0
+mlp__pca_95__weighted_bce__compact,0.0
+mlp__standard_all__asymmetric__compact,0.0

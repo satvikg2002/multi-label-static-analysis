@@ -1,0 +1,5 @@
+configuration,split,available,rows,observed_rows
+all_model_feature_objectives::boosted_independent__correlation_pruned__focal,validation,True,38221,38221
+all_model_feature_objectives::boosted_independent__correlation_pruned__focal,test,True,70195,70195
+all_model_feature_objectives::boosted_independent__correlation_pruned__focal,challenge,True,503,503
+all_model_feature_objectives::boosted_independent__correlation_pruned__focal,challenge_win64,True,109,109

@@ -1,0 +1,11 @@
+oof_logit__standard_all__weighted_bce__probability oof stage 1: 48 iterations, 2.6s
+oof_logit__standard_all__weighted_bce__probability oof stage 2: 38 iterations, 1.4s
+oof_logit__standard_all__weighted_bce__probability oof stage 3: 44 iterations, 1.7s
+oof_logit__standard_all__weighted_bce__probability oof stage 4: 59 iterations, 2.3s
+oof_logit__standard_all__weighted_bce__probability oof stage 5: 46 iterations, 2.1s
+oof_logit__standard_all__weighted_bce__probability oof stage 6: 89 iterations, 3.5s
+oof_logit__standard_all__weighted_bce__probability oof stage 7: 25 iterations, 0.9s
+oof_logit__standard_all__weighted_bce__probability oof stage 8: 27 iterations, 1.3s
+oof_logit__standard_all__weighted_bce__probability oof stage 9: 53 iterations, 2.1s
+oof_logit__standard_all__weighted_bce__probability oof stage 10: 37 iterations, 1.6s
+PASS: oof_logit__standard_all__weighted_bce__probability: validation AP=0.5315; pipeline=133.8s

@@ -1,0 +1,16 @@
+{
+  "rows": 646082,
+  "source_sha256": "dbe242c0a67b976abb8b35e35a4a0fdec648e11a3c3451aaa00e313896f52b16",
+  "feature_cache_key": "131c7ec34335f46371af9b6efe4f750eccec6ff307bbabb06dcf12f2b8560bf2",
+  "metadata_sha256": "e4c187b70c6f6f7e05ce54296fa50fac4194083db74e53dd4046373e617c0bc9",
+  "metadata_exclusion_formats": [
+    "APK",
+    "Dot_Net",
+    "ELF",
+    "PDF",
+    "Win32",
+    "Win64"
+  ],
+  "wall_s": 99.87649770907592,
+  "label_availability": "last_analysis is a scan timestamp, not proof of the first date the label was available"
+}

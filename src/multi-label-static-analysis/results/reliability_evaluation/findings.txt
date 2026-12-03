@@ -1,0 +1,26 @@
+Shared reliability study: 1028 archived configurations/reference views, including 783 frozen blends. 54 have raw test predictions; missing archives are explicitly unavailable for new subset analyses.
+
+All four detector controls completed; shuffled-label validation AUCs: [0.4764, 0.5068, 0.4821]. True refit maximum validation delta: 0. Passing checks is evidence, not a proof of no leakage.
+
+TLSH distance <=30 witnesses by audit period:             cohort  near_rows  query_rows
+        validation      27017       59945
+       calibration      26368       59929
+test_and_challenge      47202      126205. These are evaluation-only filtered cohorts, not retrained strict-split models. Missing TLSH and unknown families are not claimed clean/unseen.
+
+Label/scan-date audit:           split  scan_date_available  last_scan_after_next_prediction_period
+            fit               400000                                 96435.0
+     validation                59945                                 47860.0
+    calibration                59929                                 48614.0
+           test               119892                                     NaN
+      challenge                 6313                                     NaN
+challenge_win64                  812                                     NaN. Latest scan dates do not identify earliest label availability; retain a retrospective mature-label interpretation.
+
+Absent malware tags are unobserved, not confirmed negatives. Current behavior metrics measure agreement with incomplete reference tags. Completely unannotated malware is excluded from primary behavior metrics but retained for binary detection; closed-world all-zero results are a separate sensitivity assumption. Individual tagged-malware zeros are still weak negatives.
+
+Confidence intervals use 200 whole-week bootstrap replicates with identical seeds for matched cohorts. AP/AUC intervals are computed for the direct observed view for every archived model; other views have precision/recall/F1 intervals. Few weeks or rare positives can make intervals undefined. These conditional resampling intervals and single-seed historical fits do not establish deployment reliability.
+
+The shuffled-label bootstrap intervals condition on each fitted random-label model, not the distribution of fitting-label permutations. They need not each include 0.5; all three point AUCs satisfy the preregistered +/-0.03 diagnostic tolerance. This is not a calibrated hypothesis test or proof that leakage is absent. The primary task is ten supported native tags, rather than the original seven mapped roles; no unsupported role is assigned an artificial success score.
+
+Detector-gated outputs use the same reserved-calibration 1% FPR detector and retain all eligible rows; detector misses with observed positive tags remain false negatives. Native-42 and projected ten-tag repository results are distinct reference views of one 400,000-row fit; later OOF heads use fewer rows. Cached evaluation costs and original training/component costs are separate from unmeasured end-to-end inference latency.
+
+No configuration, blend weight or feature set was selected using the new test/challenge scores. Existing holdouts remain exploratory. A new genuinely uninspected cohort is required for confirmatory evaluation; none is fabricated from previously inspected data. Balanced class counts do not prove absence of bias or establish deployment precision. High AUC must be interpreted alongside calibration-only operating thresholds, actual false-positive counts and class prevalence.

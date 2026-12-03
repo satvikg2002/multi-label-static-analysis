@@ -9,6 +9,7 @@ authors = [
 requires-python = ">=3.14"
 dependencies = [
     "black>=26.10.1",
+    "catboost>=1.2.10",
     "huggingface-hub>=2.4.0",
     "ipykernel>=7.4.0",
     "lightgbm>=4.7.0",
@@ -18,10 +19,12 @@ dependencies = [
     "numpy>=2.5.4",
     "pandas>=3.1.1",
     "pefile>=2024.8.26",
+    "py-tlsh>=5.0.0",
     "scikit-learn>=1.9.1",
     "scipy>=1.18.1",
     "signify>=0.9.3",
     "threadpoolctl>=3.6.0",
+    "torch>=2.15.0",
 ]
 
 [project.scripts]

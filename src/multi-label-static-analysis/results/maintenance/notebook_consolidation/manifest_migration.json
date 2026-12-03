@@ -1,0 +1,79 @@
+[
+  {
+    "file": "src/multi-label-static-analysis/results/advanced_multilabel/prior_file_hashes.json",
+    "before_sha256": "7c4171871e813bd958f07ff9c1c089da3a53d869545d430b77ae6d4bd2e84008",
+    "after_sha256": "0e7e3ea49cebcbd301e39e6a52372aa8b8044690dc0a54f772d835f2299ddd95",
+    "original_record": "src/multi-label-static-analysis/results/maintenance/notebook_consolidation/original_manifests/0.json",
+    "reason": "Authorized notebook path relocation / propagated manifest digest only; historical mismatches not rebased."
+  },
+  {
+    "file": "src/multi-label-static-analysis/results/advanced_multilabel/summary.json",
+    "before_sha256": "70cf4f7b63298d038731e0e439cf707f64eb6c78de0ac41588da9175ecd8a7cb",
+    "after_sha256": "9c29eed4685a08ee1d18b9e107185701f49959487525f46a4813adcb3f67e17c",
+    "original_record": "src/multi-label-static-analysis/results/maintenance/notebook_consolidation/original_manifests/1.json",
+    "reason": "Authorized notebook path relocation / propagated manifest digest only; historical mismatches not rebased."
+  },
+  {
+    "file": "src/multi-label-static-analysis/results/classifier_chains/summary.json",
+    "before_sha256": "814c696a58f42ccd9fbb08f0e705102b57a5ab2e4941d0b903ad97d535b3975f",
+    "after_sha256": "d4f956c6a4198f8c2191a073350e1dd62aa03f012e4ef979320fa5e9702a4ad3",
+    "original_record": "src/multi-label-static-analysis/results/maintenance/notebook_consolidation/original_manifests/2.json",
+    "reason": "Authorized notebook path relocation / propagated manifest digest only; historical mismatches not rebased."
+  },
+  {
+    "file": "src/multi-label-static-analysis/results/feature_objective_study/summary.json",
+    "before_sha256": "54a94c8a9c7b016a423a5cf09a2c3fb62c4e938284d0de48099c5e5146b56c75",
+    "after_sha256": "7a0f65fd905b5c0c057606469b1fc1bb59cea689abd3e6f126020188a3748221",
+    "original_record": "src/multi-label-static-analysis/results/maintenance/notebook_consolidation/original_manifests/3.json",
+    "reason": "Authorized notebook path relocation / propagated manifest digest only; historical mismatches not rebased."
+  },
+  {
+    "file": "src/multi-label-static-analysis/results/final_results/prior_file_hashes.json",
+    "before_sha256": "300ab4214ca2b540a076d533ec57496c472b54faeeaef2ec88ff2033b3fd4eb8",
+    "after_sha256": "537f1fec98e9ca137514b9c7799a3619dc6b678a4564816d92eb2244cb12048b",
+    "original_record": "src/multi-label-static-analysis/results/maintenance/notebook_consolidation/original_manifests/4.json",
+    "reason": "Authorized notebook path relocation / propagated manifest digest only; historical mismatches not rebased."
+  },
+  {
+    "file": "src/multi-label-static-analysis/results/final_results/source_hashes.json",
+    "before_sha256": "efdd6ff7e58c75ac68a0a83cfd9a05252d39d7dfa2de7c050278a848597466dd",
+    "after_sha256": "1cf4c1c41b461d6ef48d92022fc6090992d062b93763f592145c5fdec2f66d0e",
+    "original_record": "src/multi-label-static-analysis/results/maintenance/notebook_consolidation/original_manifests/5.json",
+    "reason": "Authorized notebook path relocation / propagated manifest digest only; historical mismatches not rebased."
+  },
+  {
+    "file": "src/multi-label-static-analysis/results/final_results/summary.json",
+    "before_sha256": "03fe685ae0a5d3745d7e9814da7fbdc10ed1cdde356ae03bd8072c5aae48307e",
+    "after_sha256": "065d4d146aad7d47107f970d93b49c11386cbb49520009581e161fc3432a2c59",
+    "original_record": "src/multi-label-static-analysis/results/maintenance/notebook_consolidation/original_manifests/6.json",
+    "reason": "Authorized notebook path relocation / propagated manifest digest only; historical mismatches not rebased."
+  },
+  {
+    "file": "src/multi-label-static-analysis/results/lightgbm_tuning/summary.json",
+    "before_sha256": "451ef481ab57ca638eb9ff2c78e920526fff04fb6884a6b826aff86c26809b6a",
+    "after_sha256": "a53a07cbc1163b4ebfdd28a1f9aa5131aa2c90d74382ee00dacdfe2598f27248",
+    "original_record": "src/multi-label-static-analysis/results/maintenance/notebook_consolidation/original_manifests/7.json",
+    "reason": "Authorized notebook path relocation / propagated manifest digest only; historical mismatches not rebased."
+  },
+  {
+    "file": "src/multi-label-static-analysis/results/maintenance/directory_cleanup.json",
+    "before_sha256": "b9f73d1fc7b7d5bb66bbcafbc5d8b6d6b094bf7d9d871c939dc093ee47276443",
+    "after_sha256": "59d06270cc530acf2e6fd2f5eb675af6022f2b6988773e0cc0055f04e948ffbc",
+    "original_record": "src/multi-label-static-analysis/results/maintenance/notebook_consolidation/original_manifests/8.json",
+    "reason": "Authorized notebook path relocation / propagated manifest digest only; historical mismatches not rebased."
+  },
+  {
+    "file": "src/multi-label-static-analysis/results/reliability_evaluation/prior_file_hashes.json",
+    "before_sha256": "ee23f0d19321348008ece8745104b5321029989e17380dcd9b7c61bc728ff395",
+    "after_sha256": "2aee0dd06d39a88716f49d6077e06d414405736c2843939b9d1335755a976b38",
+    "original_record": "src/multi-label-static-analysis/results/maintenance/notebook_consolidation/original_manifests/9.json",
+    "reason": "Authorized notebook path relocation / propagated manifest digest only; historical mismatches not rebased."
+  },
+  {
+    "file": "src/multi-label-static-analysis/results/reliability_evaluation/summary.json",
+    "before_sha256": "a975ca76682847011a452599a135303d386e0624fc1538977fa9f2823a197128",
+    "after_sha256": "6781fd76245a63793ca09907abf8495cc7755d5a7510eee40df20e0e66395770",
+    "original_record": "src/multi-label-static-analysis/results/maintenance/notebook_consolidation/original_manifests/10.json",
+    "reason": "Authorized notebook path relocation / propagated manifest digest only; historical mismatches not rebased."
+  }
+]

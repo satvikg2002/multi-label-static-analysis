@@ -1,0 +1,9 @@
+{
+  "configuration": "logit_benchmark::top_64_C1_balanced",
+  "evaluation_wall_s": 1.2259535420453176,
+  "evaluation_cpu_s": 1.2240340000000742,
+  "peak_process_rss_mib": 2333.25,
+  "timing_scope": "Cached-score evaluation and bootstrap; shared process RSS highwater; not training or measured end-to-end inference",
+  "component_cost_scope": "Original timings retained in source study",
+  "original_cost": {}
+}

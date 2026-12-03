@@ -1,0 +1,12 @@
+oof_chains: 36 frozen validation candidates. Quality: oof_boosted__standard_all__bce__hard, validation AP 0.7840; standalone pipeline 287.3s. Objective changes improve validation AP in 5/12 matched cases. test AP 0.6991 (n=70195, supported tags=10). challenge AP 0.1972 (n=503, supported tags=7). challenge_win64 AP 0.3393 (n=109, supported tags=6).
+
+The ten tags use sigmoid probabilities and retain observed overlap. Missing native tags are weak negatives. Selection uses validation; thresholds use reserved calibration only. Already-inspected held-outs remain exploratory. Timings are single-run measurements; no classifier weights are saved. Later heads exclude warm-up rows, so direct earlier-study comparisons have different fitting populations. Matched controls use identical per-stage rows and native feature selectors. Generator costs are included even when their probabilities are reused. Teacher-forced generators remain an approximation to final-chain deployment. 
+
+oof_boosted__standard_all__bce__hard: on 12,000 deterministic test diagnostic rows, 3.08% have an erroneous predecessor before the last head (mean 0.0391 preceding errors per row). Target-assisted correction of the first nine predecessor inputs changes AP on the same ten model outputs by +0.0074; it repairs 7 errors and introduces 0, for a net +7. These are sensitivity diagnostics, not deployable predictions or causal effects. Full-test OOF minus matched teacher AP is +0.0156 (same per-stage fitting rows). Full-test OOF minus matched independent AP is -0.0099 (same per-stage fitting rows). 
+
+oof_logit__standard_all__weighted_bce__probability: on 12,000 deterministic test diagnostic rows, 6.88% have an erroneous predecessor before the last head (mean 0.0937 preceding errors per row). Target-assisted correction of the first nine predecessor inputs changes AP on the same ten model outputs by -0.0036; it repairs 192 errors and introduces 193, for a net -1. These are sensitivity diagnostics, not deployable predictions or causal effects. Full-test OOF minus matched teacher AP is -0.0005 (same per-stage fitting rows). Full-test OOF minus matched independent AP is +0.0084 (same per-stage fitting rows). 
+
+          split     n  micro_f1  macro_average_precision  ap_supported_labels
+           test 70195  0.816224                 0.699111                   10
+      challenge   503  0.093385                 0.197216                    7
+challenge_win64   109  0.282353                 0.339260                    6

@@ -1,0 +1,7 @@
+configuration,validation_max_delta
+oof_boosted__standard_all__bce__hard,0.0
+oof_boosted__standard_all__weighted_bce__probability,0.0
+oof_boosted__pca_95__focal__probability,0.0
+oof_logit__standard_all__weighted_bce__probability,0.0
+oof_logit__correlation_pruned__bce__probability,0.0
+oof_logit__standard_all__focal__probability,0.0

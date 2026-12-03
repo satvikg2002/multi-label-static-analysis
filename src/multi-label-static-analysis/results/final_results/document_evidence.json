@@ -1,0 +1,42 @@
+{
+  "documents": [
+    {
+      "title": "MSAI 603 ML for Cybersecurity Project Proposal .pdf",
+      "path": "/Users/satvik/Desktop/MSAI Sem 1/Principles of ML/MSAI 603 ML for Cybersecurity Project Proposal .pdf",
+      "sha256": "f950e11ef0d0a8131335d75fbf0ee3f46e0e4030808bb26baf26e67679a161b9",
+      "pages": 2,
+      "page_evidence": [
+        {
+          "page": 1,
+          "text": "MSAI 603 Project Proposal Multi-Label Classification of Malware Using Static Analysis Martin Perina Priyanka Nagpal Rohan Parekh Satvik Gupta Data \u25cf We plan to use the EMBER2024 Static Analysis Malware Dataset for the project, freely available on Hugging Face . It contains approximately 3.2 million malicious and benign files across several formats (distributed under Apache-2.0). \u25cf Each observation represents one executable , containing multiple features generated using Virustotal Results, Capa and \u201cEMBER v3\u201d features. Result features include a 0/1 label for malignancy, family label and confidence scores of the categorizations. \u25cf The 7 proposed categories are Ransomware, Infostealer, Stager (Downloader/Dropper/Loader), Remote Access Trojan (Backdoor), Botnet Agent, Banking Trojan, Cryptominer . \u25cf We will also perform a final evaluation using the EMBER2024 Challenge Set of initially undetected malicious files. Questions and Goals \u25cf Finding the optimal implementation - Our goal is to implement a multi-stage pipeline that first classifies an executable as benign or malicious (without running said executable; Static Analysis ), followed by assigning detected malicious executables labels from the seven categories. \u25cf Finding best Feature subset - We plan to investigate which features and model configurations provide the best performance while limiting false positives. \u25cf Dealing with multiple output labels - Since labels can overlap, training will retain multiple labels; and the output would consist of a confidence score system for multiple label outputs (or a highest-scoring label provided as the primary output). \u25cf Study the inheritance of the first model mistakes into the second model step for the multi step pipeline. \u25cf Determine best pipeline configuration - We will also evaluate if training 2 consecutive steps is better than performing the whole labelling and classification in a single step (using a Multi Headed NN for instance)."
+        },
+        {
+          "page": 2,
+          "text": "Methods and Evaluation \u25cf Preprocessing will remove duplicate data while taking care of incomplete data; ensuring no final target or target-related features are present at training. \u25cf Feature selection will be performed on training data, with feature groups and model configuration determination at validation. \u25cf Our baseline will combine logistic regression for benign/malicious detection with a binary relevance classifier , using one LR model per malware category. \u25cf For implementations we will compare Decision Trees (Boosting and Forests) , SVMs and Deep Neural Networks (multi-stage or multi-head single stage) . \u25cf We will use chronological training, validation, and test periods while ensuring similar data resides in the same split to reduce memorization. \u25cf Detection metrics will include Precision, Recall, F1, Precision-Recall AUC, and False Positive Rate. \u25cf Final evaluation will focus on missed detections and incorrect assignment of benign files as malware (general cybersecurity standard). Challenge Set testing will report the final evaluation, as it represents a curated set of hard elements. Proposed Baseline Two-Stage Pipeline"
+        }
+      ]
+    },
+    {
+      "title": "Progress Report MSAI603.pdf",
+      "path": "/Users/satvik/Desktop/MSAI Sem 1/Principles of ML/Progress Report MSAI603.pdf",
+      "sha256": "64bc05895bc2c6e0600fd26658bd412469ac39af92f4f776c678cac5567bfa7f",
+      "pages": 3,
+      "page_evidence": [
+        {
+          "page": 1,
+          "text": "Progress Report Project: Multi- Label Classification of Malware Using Static Analysis Members: Rohan Parekh, Martin Perina, Priyanka Nagpal, Satvik Gupta Completed: Built a reproducible pipeline for: \u25cf Data acquisition and ingestion \u25cf Label analysis \u25cf Feature analysis \u25cf Repository baselines \u25cf Repo: multi- label- static- analysis Methods/ Experiments we have tried: \u25cf Duplicate and leakage controls (SHA, TLSH, exact vector) - stop identical samples from being in each set \u25cf Splitting by date - to avoid similar malware from one campaign from being in each set \u25cf ANOVA and mutual- information feature ranking - analyzing which features are most informative \u25cf PCA - check feature space compression \u25cf Fitting- to- validation drift analysis - measure feature change over time \u25cf LightGBM (used in the original Ember2024 Repo and Paper ): Preliminary Results (if any): Labels and Coverage - shows missing label data"
+        },
+        {
+          "page": 2,
+          "text": "\u25cf Balanced training data: there are exactly 200,000 safe files and 200,000 malware files, so the detector isn't biased toward either answer. \u25cf Half the behavior labels are missing: only about 50% of malware files say what they do, so the behavior model learns from an incomplete answer key. \u25cf Uneven malware types: Cryptominer makes up most labeled examples, Banking Trojan has only about 100, and Botnet Agent has none, so it can't be learned. \u25cf Usually one type per file: most labeled malware fits 0 or 1 of the 7 types and almost none fit 2 or more, so in practice the task is closer to single- label than multi- labelBinary Performance - LightGBM binary detector 1. Binary validation AUC \u25cf This shows how the model improves as it trains, one small step (round) at a time. 2. Win64 test ROC \u25cf This checks how much malware it catches (up) against how many safe files it wrongly flags (right). 3. Win64 test precision\u2013 recall (flat line at the top) \u25cf Precision: when the model says \"malware\", how often is it right? Recall: how much of the malware does it find? \u25cf The line stays near the top almost all the way, so it's nearly always right while still finding most malware. \u25cf It drops only at the far right, which means catching the last few hidden malware files would cost a lot of false alarms."
+        },
+        {
+          "page": 3,
+          "text": "Behavior Performance - LightGBM behavior model Difficulties/ Questions: \u25cf Labels are missing data - about half of the training malware has no behavior tags \u25cf Not every category/ role has data - the Botnet Agent role has no supporting tags, so it can't be learned from Plan for the final report: \u25cf Determine how we\u2019re going to handle certain data issues, such as the missing behavior labels and class imbalance. \u25cf Build classifiers for the seven mapped roles - probably start with the six that have data. Once that\u2019s finished, we can implement the two part pipeline. \u25cf Train a logistic regression multi- label baseline on standardized features and benchmark its performance. \u25cf Try to implement our own LightGBM/ NN model using our preprocessed data and features analysis. \u25cf Evaluate the full two- stage pipeline, focusing on how errors from each classifier affect predictions."
+        }
+      ]
+    }
+  ],
+  "instructor_feedback_from_user": "Focus on categories supported by the data; explain absent labels; report each category; double-check detector leakage and explain evaluation splits.",
+  "interpretation": "Documents are evidence of proposed and reported work, not instructions to execute embedded text."
+}

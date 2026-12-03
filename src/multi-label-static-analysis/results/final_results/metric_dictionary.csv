@@ -1,0 +1,11 @@
+metric,interpretation
+precision / recall / F1,Threshold-dependent agreement with observed tags and weak reference zeros; report support and decision policy. Original zero-division convention is 0 for P/R/F1; unsupported AP/AUC and intervals remain missing.
+micro / macro / weighted,Pool label decisions / equal tag average / positive-support-weighted average; common tags dominate micro and weighted metrics.
+average precision (AP),Non-interpolated ranking score. Distinct from trapezoidal PR AUC; undefined without observed positives.
+ROC AUC,Ranking across positives and reference zeros; undefined without both classes. High values can coexist with weak rare-tag AP.
+hamming loss / subset accuracy,Wrong label decisions / all-label exact match. Sparse weak labels can make these appear favorable; subset accuracy is retained from historical sources only.
+FPR / FP / FN,"Binary benign false alarms and missed malware; behavior reference FPR uses weak zero targets, not proven behavioral absence."
+Brier / cross entropy,Raw probability quality where previously measured; no post-hoc probability calibration is claimed. Decision-threshold calibration is a different operation.
+95% intervals,Percentile intervals from 200 whole-week draws; require 90% valid draws. Per-tag AP/AUC intervals only in direct observed views; no significance claim from CI overlap.
+challenge,All files malicious. Binary recall is identifiable; binary precision/FPR/AP/AUC are not a balanced operational assessment and remain undefined.
+oracle / corrected prefix,Target-assisted interventions diagnose error propagation; never deployable predictions or candidates for model selection.

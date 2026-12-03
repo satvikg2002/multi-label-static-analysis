@@ -1,0 +1,5 @@
+configuration,split,available,rows,observed_rows
+advanced_multilabel/mlp::mlp__pca_99__bce__compact,validation,True,38221,38221
+advanced_multilabel/mlp::mlp__pca_99__bce__compact,test,True,70195,70195
+advanced_multilabel/mlp::mlp__pca_99__bce__compact,challenge,True,503,503
+advanced_multilabel/mlp::mlp__pca_99__bce__compact,challenge_win64,True,109,109

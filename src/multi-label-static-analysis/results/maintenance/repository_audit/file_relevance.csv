@@ -1,0 +1,65 @@
+file,kind,relevance,code_cells,unexecuted_cells,status
+src/multi-label-static-analysis/notebooks/ember2024_repository_baseline.ipynb,notebook,"Executed experiment, diagnostic or synthesis",20.0,0.0,RETAIN
+src/multi-label-static-analysis/notebooks/ember2024_lightgbm_tuning.ipynb,notebook,"Executed experiment, diagnostic or synthesis",19.0,0.0,RETAIN
+src/multi-label-static-analysis/notebooks/ember2024_logit_benchmark.ipynb,notebook,"Executed experiment, diagnostic or synthesis",12.0,0.0,RETAIN
+src/multi-label-static-analysis/notebooks/ember2024_all_model_reliability.ipynb,notebook,"Executed experiment, diagnostic or synthesis",8.0,0.0,RETAIN
+src/multi-label-static-analysis/notebooks/ember2024_classifier_chains.ipynb,notebook,"Executed experiment, diagnostic or synthesis",18.0,0.0,RETAIN
+src/multi-label-static-analysis/notebooks/ember2024_oof_chains.ipynb,notebook,"Executed experiment, diagnostic or synthesis",12.0,0.0,RETAIN
+src/multi-label-static-analysis/notebooks/ember2024_final_results.ipynb,notebook,"Executed experiment, diagnostic or synthesis",,0.0,RETAIN
+src/multi-label-static-analysis/notebooks/ember2024_all_model_feature_objectives.ipynb,notebook,"Executed experiment, diagnostic or synthesis",7.0,0.0,RETAIN
+src/multi-label-static-analysis/notebooks/ember2024_primary_analysis.ipynb,notebook,"Executed experiment, diagnostic or synthesis",74.0,0.0,RETAIN
+src/multi-label-static-analysis/notebooks/ember2024_all_model_holdout_comparison.ipynb,notebook,"Executed experiment, diagnostic or synthesis",8.0,0.0,RETAIN
+src/multi-label-static-analysis/notebooks/ember2024_catboost.ipynb,notebook,"Executed experiment, diagnostic or synthesis",9.0,0.0,RETAIN
+src/multi-label-static-analysis/notebooks/ember2024_win64_download.ipynb,notebook,Acquisition provenance,6.0,3.0,RETAIN
+src/multi-label-static-analysis/notebooks/ember2024_mlp.ipynb,notebook,"Executed experiment, diagnostic or synthesis",9.0,0.0,RETAIN
+src/multi-label-static-analysis/tests/test_lightgbm_tuning.py,test,Regression or methodology validation,,,RETAIN
+src/multi-label-static-analysis/tests/test_classifier_chains.py,test,Regression or methodology validation,,,RETAIN
+src/multi-label-static-analysis/tests/test_reliability.py,test,Regression or methodology validation,,,RETAIN
+src/multi-label-static-analysis/tests/test_repository_audit.py,test,Regression or methodology validation,,,RETAIN
+src/multi-label-static-analysis/tests/test_advanced_models.py,test,Regression or methodology validation,,,RETAIN
+src/multi-label-static-analysis/tests/test_all_model_study.py,test,Regression or methodology validation,,,RETAIN
+src/multi-label-static-analysis/tests/test_holdout_comparison.py,test,Regression or methodology validation,,,RETAIN
+src/multi-label-static-analysis/tests/test_logit_benchmark.py,test,Regression or methodology validation,,,RETAIN
+src/multi-label-static-analysis/tests/test_feature_objective_study.py,test,Regression or methodology validation,,,RETAIN
+src/multi-label-static-analysis/tests/test_project.py,test,Regression or methodology validation,,,RETAIN
+src/multi-label-static-analysis/tests/test_final_results.py,test,Regression or methodology validation,,,RETAIN
+src/multi-label-static-analysis/tests/test_repository_baseline.py,test,Regression or methodology validation,,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/all_model_study.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/logit_benchmark.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/advanced_models.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/config.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/reliability.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/advanced_features.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/notebook_readability.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/notebook_steps.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/__init__.py,python,Package marker,,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/holdout_comparison.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/notebook_archive.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/advanced_oof.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/cli.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/all_model_evaluation.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/data_analysis.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/repository_baseline.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/lightgbm_tuning.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/classifier_chains.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/repository_audit.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/reliability_inputs.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/final_results.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/workflow.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/feature_objective_study.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/advanced_learners.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/data_acquisition.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/__main__.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/notebook_builders/build_repository_baseline.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/notebook_builders/build_lightgbm_tuning.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/notebook_builders/build_download_notebook.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/notebook_builders/__init__.py,python,Package marker,,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/notebook_builders/build_classifier_chains.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/notebook_builders/build_analysis_notebook.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/notebook_builders/build_final_results.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/notebook_builders/build_all_model_reports.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/notebook_builders/build_advanced_models.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/notebook_builders/build_logit_notebook.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/notebook_builders/build_all_model_study.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/thrember/__init__.py,python,Package marker,,,RETAIN
+src/multi-label-static-analysis/multi_label_static_analysis/thrember/features.py,python,"Reachable from commands, notebooks, generated cells or tests",,,RETAIN

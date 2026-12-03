@@ -1,0 +1,11 @@
+oof_logit__standard_all__focal__probability__matched_teacher teacher stage 1: 34 iterations, 2.0s
+oof_logit__standard_all__focal__probability__matched_teacher teacher stage 2: 24 iterations, 1.0s
+oof_logit__standard_all__focal__probability__matched_teacher teacher stage 3: 12 iterations, 0.6s
+oof_logit__standard_all__focal__probability__matched_teacher teacher stage 4: 13 iterations, 0.6s
+oof_logit__standard_all__focal__probability__matched_teacher teacher stage 5: 18 iterations, 0.8s
+oof_logit__standard_all__focal__probability__matched_teacher teacher stage 6: 24 iterations, 1.2s
+oof_logit__standard_all__focal__probability__matched_teacher teacher stage 7: 8 iterations, 0.4s
+oof_logit__standard_all__focal__probability__matched_teacher teacher stage 8: 8 iterations, 0.7s
+oof_logit__standard_all__focal__probability__matched_teacher teacher stage 9: 16 iterations, 0.9s
+oof_logit__standard_all__focal__probability__matched_teacher teacher stage 10: 16 iterations, 1.0s
+PASS: oof_logit__standard_all__focal__probability__matched_teacher: validation AP=0.4965; pipeline=36.3s
